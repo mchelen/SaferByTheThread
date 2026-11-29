@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -54100,6 +54100,1104 @@
    ],
    "img": "wee-gallery-organic-forest-playmat",
    "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/organic-play-mat-for-baby-forest-animals-minimal-style-design-playmat_1680x_b4c90848-4c05-4089-b1e6-3b793a0f556d.jpg?v=1746066441"
+  },
+  {
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Closure",
+    "Thread",
+    "Dyes in the print"
+   ],
+   "standards": [],
+   "contains": [],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "id": "acorn-liberty-print-bib",
+   "type": "bibs",
+   "brand": "Handmade by Acorn",
+   "line": "Liberty Print Bib, 8 x 12 in",
+   "uses": [
+    "Pima cotton front (Liberty print)",
+    "Organic cotton terry back"
+   ],
+   "unstated": {
+    "parts": [
+     "Closure",
+     "Thread"
+    ],
+    "color": [
+     "Dyes in the print"
+    ]
+   },
+   "quote": "Pima cotton front, organic cotton terry back",
+   "note": "Long bib handmade in New York for Acorn Toy Shop. Sold out when read.",
+   "products": [
+    {
+     "name": "Handmade by Acorn Liberty Print Bib",
+     "url": "https://www.acorntoyshop.com/products/handmade-by-acorn-liberty-print-bib",
+     "store": "Acorn Toy Shop",
+     "price": "$16.00 (sold out when read)",
+     "ships_from": "US",
+     "shipping": "Orders over $200 ship free!"
+    }
+   ],
+   "read": "2026-11-29",
+   "photos": [
+    {
+     "key": "acorn-liberty-print-bib",
+     "src": "https://cdn.shopify.com/s/files/1/0050/2048/3699/files/AcornLibertyPrintBib.png?v=1787793529"
+    }
+   ],
+   "img": "acorn-liberty-print-bib",
+   "img_src": "https://cdn.shopify.com/s/files/1/0050/2048/3699/files/AcornLibertyPrintBib.png?v=1787793529"
+  },
+  {
+   "free": [],
+   "outside": [
+    "Polyester fill (100%)"
+   ],
+   "unconfirmed": [
+    "Buckles",
+    "Webbing"
+   ],
+   "standards": [],
+   "contains": [],
+   "facts": {
+    "main": "no",
+    "parts": "unknown"
+   },
+   "id": "beco-gemini-baby-carrier",
+   "type": "carriers",
+   "brand": "Beco",
+   "line": "Gemini Baby Carrier with Pocket",
+   "uses": [
+    "Organic cotton shell (100%)"
+   ],
+   "unstated": {
+    "parts": [
+     "Buckles",
+     "Webbing"
+    ]
+   },
+   "age": {
+    "min_months": 0,
+    "text": "Newborn to toddler, 7 to 35 lb"
+   },
+   "quote": "100% organic cotton shell, 100% polyester fill",
+   "note": "Buckle carrier for front, hip and back carries. Made in the USA.",
+   "products": [
+    {
+     "name": "Gemini Baby Carrier with Pocket by Beco",
+     "url": "https://pacifierkids.com/products/geminibabycarrierwithpocketbybeco",
+     "price": "$140.00",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "$5.95 Flat Rate Shipping"
+    }
+   ],
+   "read": "2026-11-29",
+   "photos": [
+    {
+     "key": "beco-gemini-baby-carrier",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-06-03T231546.652.jpg?v=1780499774"
+    },
+    {
+     "key": "beco-gemini-baby-carrier_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/Grey-3_956x956_50990b78-d463-4ab6-b3cf-44ffeabbe5dc.jpg?v=1619539677"
+    },
+    {
+     "key": "beco-gemini-baby-carrier_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/Grey-2_946x946_7fb9ff38-ab6a-429a-8b89-ec823241ff8d.jpg?v=1619539677"
+    },
+    {
+     "key": "beco-gemini-baby-carrier_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/Grey-1_954x954_97d36cd3-f0f6-42b8-a429-25b3390e8d98.jpg?v=1619539677"
+    },
+    {
+     "key": "beco-gemini-baby-carrier_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/Grey-4_816x816_eb5babcb-9343-4253-a0d1-69d5ae70c92d.jpg?v=1619539677"
+    },
+    {
+     "key": "beco-gemini-baby-carrier_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/Amazon_BW_101_Updated_image_and_outlined_1400x1400_551c9f44-5293-42fe-9d87-f30a37544e69.jpg?v=1619539677"
+    },
+    {
+     "key": "beco-gemini-baby-carrier_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/Amazon_GEMINI_POSITIONS_updated_images_1400x1401_0a151a36-4d6b-452c-970d-7db49d8b3491.jpg?v=1619539677"
+    },
+    {
+     "key": "beco-gemini-baby-carrier_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/Amazon_TIPS_TRICKS_updated_image_and_outline_1400x1400_ea68c9a8-bfbd-4783-a05a-de9d5b637d41.jpg?v=1619539677"
+    }
+   ],
+   "img": "beco-gemini-baby-carrier",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-06-03T231546.652.jpg?v=1780499774"
+  },
+  {
+   "free": [
+    "Added flame retardants",
+    "PFAS",
+    "Fluorine",
+    "Phthalates"
+   ],
+   "outside": [
+    "100% polyester fabric (Latte Ziip)",
+    "99% polyester and 1% wool fabric (Railroad and Vintage Ziip)"
+   ],
+   "unconfirmed": [
+    "Shell",
+    "Harness straps and buckle",
+    "Fill of the newborn body support"
+   ],
+   "standards": [],
+   "contains": [],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "flame": "yes",
+    "finish": "yes"
+   },
+   "id": "clek-liingo-infant-car-seat",
+   "type": "car-seats",
+   "brand": "Clek",
+   "line": "Liingo Baseless Infant Car Seat",
+   "unstated": {
+    "parts": [
+     "Harness straps and buckle"
+    ]
+   },
+   "quote": "Fabric Content: Latte Ziip: 100% Polyester Railroad/Vintage Ziip: 99% Polyester + 1% Wool",
+   "note": "Rear-facing infant seat installed with the vehicle belt, no base. Made in Canada; 9-year expiration.",
+   "products": [
+    {
+     "name": "liingo Baseless Infant Car Seat",
+     "url": "https://clekinc.com/products/liingo",
+     "store": "Clek",
+     "price": "$399.99",
+     "ships_from": "US",
+     "shipping": "Free Shipping over $99*"
+    }
+   ],
+   "uses": [],
+   "read": "2026-11-29",
+   "photos": [
+    {
+     "key": "clek-liingo-infant-car-seat",
+     "src": "https://cdn.shopify.com/s/files/1/0740/8875/products/Clek-Liingo-Railroad-Flame-Retardant-Free_920.png?v=1683846961"
+    },
+    {
+     "key": "clek-liingo-infant-car-seat_2",
+     "src": "https://cdn.shopify.com/s/files/1/0740/8875/files/9-clek-liing-railroad-ziip-cover_344a1355-6c3a-4a51-a825-9c14b6dd8073.jpg?v=1755551576"
+    },
+    {
+     "key": "clek-liingo-infant-car-seat_3",
+     "src": "https://cdn.shopify.com/s/files/1/0740/8875/files/Clek-Liingo-LATCH-UAS-Connectors.jpg?v=1755551576"
+    },
+    {
+     "key": "clek-liingo-infant-car-seat_4",
+     "src": "https://cdn.shopify.com/s/files/1/0740/8875/files/Clek-Liingo-Newborn-Body-Support-System.jpg?v=1755551576"
+    },
+    {
+     "key": "clek-liingo-infant-car-seat_5",
+     "src": "https://cdn.shopify.com/s/files/1/0740/8875/files/Clek-Liingo-European-Belt-Path.jpg?v=1755551576"
+    },
+    {
+     "key": "clek-liingo-infant-car-seat_6",
+     "src": "https://cdn.shopify.com/s/files/1/0740/8875/files/Clek-Liingo-Stroller-Compatibility.jpg?v=1755551576"
+    },
+    {
+     "key": "clek-liingo-infant-car-seat_7",
+     "src": "https://cdn.shopify.com/s/files/1/0740/8875/files/Clek-Liing-3-Position-Sun-Canopy.jpg?v=1755551576"
+    },
+    {
+     "key": "clek-liingo-infant-car-seat_8",
+     "src": "https://cdn.shopify.com/s/files/1/0740/8875/files/Clek-Liingo-Flame-Retardant-Free.jpg?v=1755551576"
+    },
+    {
+     "key": "clek-liingo-infant-car-seat_9",
+     "src": "https://cdn.shopify.com/s/files/1/0740/8875/products/Liingo-Carrier-Top.jpg?v=1755551576"
+    },
+    {
+     "key": "clek-liingo-infant-car-seat_10",
+     "src": "https://cdn.shopify.com/s/files/1/0740/8875/products/Liingo-Tag-Closeup.jpg?v=1755551576"
+    }
+   ],
+   "img": "clek-liingo-infant-car-seat",
+   "img_src": "https://cdn.shopify.com/s/files/1/0740/8875/products/Clek-Liingo-Railroad-Flame-Retardant-Free_920.png?v=1683846961"
+  },
+  {
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Share of linen in the fabric",
+    "Padding of the straps and waist belt",
+    "Buckles",
+    "Head support pillow"
+   ],
+   "standards": [],
+   "contains": [],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown"
+   },
+   "id": "ergobaby-omni-deluxe-linen-carrier",
+   "type": "carriers",
+   "brand": "Ergobaby",
+   "line": "Omni Deluxe Linen Carrier",
+   "uses": [
+    "Natural linen"
+   ],
+   "unstated": {
+    "main": [
+     "Share of linen in the fabric",
+     "Padding of the straps and waist belt"
+    ],
+    "parts": [
+     "Buckles"
+    ]
+   },
+   "age": {
+    "min_months": 0,
+    "max_months": 48,
+    "text": "0 to 4 years, 7 to 45 lb"
+   },
+   "quote": "Made with Natural Linen",
+   "note": "Soft structured carrier for front, hip and back carries, with a hood and six storage pockets.",
+   "products": [
+    {
+     "name": "Omni Deluxe Linen Carrier by Ergobaby",
+     "url": "https://pacifierkids.com/products/omni-deluxe-linen-carrier-by-ergobaby",
+     "price": "$220.00",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "$5.95 Flat Rate Shipping"
+    }
+   ],
+   "read": "2026-11-29",
+   "photos": [
+    {
+     "key": "ergobaby-omni-deluxe-linen-carrier",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/img_5607_1.jpg?v=1746593377"
+    },
+    {
+     "key": "ergobaby-omni-deluxe-linen-carrier_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/img_5578.jpg?v=1746593234"
+    },
+    {
+     "key": "ergobaby-omni-deluxe-linen-carrier_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/omni-deluxe-mesh-pearl-grey-lifestyle-04-2000x2000_1__1.jpg?v=1746593234"
+    },
+    {
+     "key": "ergobaby-omni-deluxe-linen-carrier_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/img_5605.jpg?v=1746593234"
+    },
+    {
+     "key": "ergobaby-omni-deluxe-linen-carrier_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/img_5606.jpg?v=1746593234"
+    },
+    {
+     "key": "ergobaby-omni-deluxe-linen-carrier_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/omni_read_for_anything_14.jpg?v=1746593234"
+    },
+    {
+     "key": "ergobaby-omni-deluxe-linen-carrier_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/omni_linen.jpg?v=1746593234"
+    },
+    {
+     "key": "ergobaby-omni-deluxe-linen-carrier_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/omni_box_14.jpg?v=1746593234"
+    }
+   ],
+   "img": "ergobaby-omni-deluxe-linen-carrier",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/img_5607_1.jpg?v=1746593377"
+  },
+  {
+   "free": [
+    "Flame retardants"
+   ],
+   "outside": [
+    "Spandex (5%)",
+    "Microfiber fill"
+   ],
+   "unconfirmed": [
+    "WONDERZiP zipper",
+    "Dyes in the print"
+   ],
+   "standards": [
+    "oeko-tex"
+   ],
+   "contains": [],
+   "facts": {
+    "main": "no",
+    "flame": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "id": "gunamuna-2-5-tog-sleep-bag",
+   "type": "sleep-sacks",
+   "brand": "gunamuna",
+   "line": "2.5 Tog Sleep Bag (long sleeve)",
+   "uses": [
+    "Bamboo viscose (95%)"
+   ],
+   "unstated": {
+    "parts": [
+     "WONDERZiP zipper"
+    ],
+    "color": [
+     "Dyes in the print"
+    ]
+   },
+   "age": {
+    "min_months": 3,
+    "max_months": 36,
+    "text": "Sizes 3-9 months to 24-36 months"
+   },
+   "quote": "Ultra-soft 95% bamboo viscose, 5% spandex",
+   "note": "Wearable blanket with sleeves, 2.5 TOG for rooms around 58–70°F. A two-way zip opens from the bottom for changes. Several prints.",
+   "products": [
+    {
+     "name": "2.5 Tog Sleep Bag - Forest by gunamuna",
+     "url": "https://pacifierkids.com/products/25-tog-sleep-bag-forest-by-gunamuna",
+     "price": "$48.00 (sale; was $60.00)",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "$5.95 Flat Rate Shipping"
+    }
+   ],
+   "read": "2026-11-29",
+   "photos": [
+    {
+     "key": "gunamuna-2-5-tog-sleep-bag",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-08-25T213850.884.jpg?v=1787665141"
+    },
+    {
+     "key": "gunamuna-2-5-tog-sleep-bag_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/4f2f4595ca1b30bd88bae69ddfa39383cc0951730b5d7c348c7fa62f09eef446.jpg?v=1787665142"
+    },
+    {
+     "key": "gunamuna-2-5-tog-sleep-bag_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/2700forest_3copy.jpg?v=1788387879"
+    },
+    {
+     "key": "gunamuna-2-5-tog-sleep-bag_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/2700forest_6copy.jpg?v=1788387885"
+    },
+    {
+     "key": "gunamuna-2-5-tog-sleep-bag_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/2700forest_5copy.jpg?v=1788387892"
+    },
+    {
+     "key": "gunamuna-2-5-tog-sleep-bag_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/2025_Sleep_Bag_3000x_94e1b545-7230-4e04-80c4-4838429d378f.png?v=1788387916"
+    }
+   ],
+   "img": "gunamuna-2-5-tog-sleep-bag",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-08-25T213850.884.jpg?v=1787665141"
+  },
+  {
+   "free": [],
+   "outside": [
+    "Spandex (3%)"
+   ],
+   "unconfirmed": [
+    "Snaps",
+    "Dyes",
+    "Thread"
+   ],
+   "standards": [],
+   "contains": [],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "id": "kyte-baby-short-sleeve-bodysuit",
+   "type": "bodysuits",
+   "brand": "Kyte Baby",
+   "line": "Short Sleeve Bodysuit",
+   "uses": [
+    "Rayon made from bamboo (97%)"
+   ],
+   "unstated": {
+    "parts": [
+     "Snaps",
+     "Thread"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "age": {
+    "min_months": 0,
+    "max_months": 24,
+    "text": "Preemie to 18-24 months"
+   },
+   "quote": "97% Rayon made from Bamboo, 3% Spandex",
+   "note": "Snap-front bodysuit in solid colours.",
+   "products": [
+    {
+     "name": "Short Sleeve Bodysuit - Blush by Kyte Baby",
+     "url": "https://pacifierkids.com/products/short-sleeve-bodysuit-blush-by-kyte-baby",
+     "price": "$14.00 (sale; was $20.00)",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "$5.95 Flat Rate Shipping"
+    }
+   ],
+   "read": "2026-11-29",
+   "photos": [
+    {
+     "key": "kyte-baby-short-sleeve-bodysuit",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-05-14T120414.438.jpg?v=1778731466"
+    },
+    {
+     "key": "kyte-baby-short-sleeve-bodysuit_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/kyte-baby-layette-bodysuit-in-blush-30363981578351_3000x_478f1ef3-bc39-4985-9abf-4383ab3fd3d6.jpg?v=1778731467"
+    },
+    {
+     "key": "kyte-baby-short-sleeve-bodysuit_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/kyte-baby-short-sleeve-bodysuits-bodysuit-in-blush-33856556466287_3000x_5d235c20-09ff-4068-b1cd-7e19a141b2a0.jpg?v=1778731473"
+    }
+   ],
+   "img": "kyte-baby-short-sleeve-bodysuit",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-05-14T120414.438.jpg?v=1778731466"
+  },
+  {
+   "free": [],
+   "outside": [
+    "Spandex"
+   ],
+   "unconfirmed": [
+    "Share of each fibre",
+    "Dyes"
+   ],
+   "standards": [],
+   "contains": [],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "id": "lou-lou-ribbed-swaddle",
+   "type": "sleep-sacks",
+   "brand": "Lou Lou & Company",
+   "line": "Ribbed Swaddle, 48 x 48 in",
+   "uses": [
+    "Rayon"
+   ],
+   "unstated": {
+    "color": [
+     "Dyes"
+    ]
+   },
+   "quote": "Materials: Rayon/Spandex Blend",
+   "note": "Stretchy square swaddle blanket. The page gives no fibre percentages.",
+   "products": [
+    {
+     "name": "Lou Lou & Company Ribbed Swaddle- Sterling",
+     "url": "https://www.thenaturalbabyco.com/products/lou-lou-company-ribbed-swaddle-sterling",
+     "store": "The Natural Baby Co",
+     "price": "$16.80 (sale; was $21.00)",
+     "ships_from": "US",
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2026-11-29",
+   "photos": [
+    {
+     "key": "lou-lou-ribbed-swaddle",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Screenshot2026-10-09at12.24.59PM.png?v=1791580386"
+    },
+    {
+     "key": "lou-lou-ribbed-swaddle_2",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Screenshot2026-10-09at12.24.36PM.png?v=1791595577"
+    },
+    {
+     "key": "lou-lou-ribbed-swaddle_3",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/swaddle.jpg?v=1791595576"
+    }
+   ],
+   "img": "lou-lou-ribbed-swaddle",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Screenshot2026-10-09at12.24.59PM.png?v=1791580386"
+  },
+  {
+   "free": [],
+   "outside": [
+    "Baltic birch plywood bottom rail and legs",
+    "Water-based finishes, type not named"
+   ],
+   "unconfirmed": [
+    "Glue in the plywood",
+    "Hardware"
+   ],
+   "standards": [],
+   "contains": [],
+   "facts": {
+    "main": "unknown",
+    "wood": "no",
+    "color": "no",
+    "parts": "unknown"
+   },
+   "id": "oeuf-crib",
+   "type": "cribs",
+   "brand": "Oeuf",
+   "line": "Crib (birch, white, walnut or natural)",
+   "uses": [
+    "Solid birch"
+   ],
+   "unstated": {
+    "main": [
+     "Glue in the plywood"
+    ],
+    "parts": [
+     "Hardware"
+    ]
+   },
+   "quote": "Made from solid birch with the exception of bottom rail and legs. These are Baltic birch plywood for additional strength",
+   "note": "Fixed-rail crib with three mattress heights; converts to a toddler bed with a kit sold separately. Made in Latvia. The page says it is GREENGUARD Gold certified.",
+   "products": [
+    {
+     "name": "The Oeuf Crib",
+     "url": "https://savvyrest.com/product/the-oeuf-crib/",
+     "store": "Savvy Rest",
+     "price": "$1,030.00",
+     "ships_from": null,
+     "shipping": "Ships from manufacturer, normally within 2 weeks"
+    }
+   ],
+   "read": "2026-11-29",
+   "photos": [
+    {
+     "key": "oeuf-crib",
+     "src": "https://savvyrest.com/wp-content/uploads/2023/03/oeuf-sparrow-birch.jpg"
+    },
+    {
+     "key": "oeuf-crib_2",
+     "src": "https://savvyrest.com/wp-content/uploads/2023/03/oeuf-sparrow-white.jpg"
+    }
+   ],
+   "img": "oeuf-crib",
+   "img_src": "https://savvyrest.com/wp-content/uploads/2023/03/oeuf-sparrow-birch.jpg"
+  },
+  {
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Snap clips",
+    "Elastic in the leg trims",
+    "Dyes in the print",
+    "Thread"
+   ],
+   "standards": [],
+   "contains": [],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "id": "purebaby-2-pack-bodysuit",
+   "type": "bodysuits",
+   "brand": "Purebaby",
+   "line": "2 Pack Bodysuit (printed and striped)",
+   "uses": [
+    "Organic cotton (100%)"
+   ],
+   "unstated": {
+    "parts": [
+     "Snap clips",
+     "Elastic in the leg trims",
+     "Thread"
+    ],
+    "color": [
+     "Dyes in the print"
+    ]
+   },
+   "quote": "Made from soft, breathable 100% Organic Cotton",
+   "note": "Two long sleeve bodysuits with snap clips at the nappy. Three colourways. Purebaby is an Australian brand.",
+   "products": [
+    {
+     "name": "2 Pack Bodysuit - Woodland Print by Purebaby",
+     "url": "https://pacifierkids.com/products/2-pack-bodysuit-woodland-print-by-purebaby",
+     "price": "$31.50 (sale; was $45.00)",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "$5.95 Flat Rate Shipping"
+    }
+   ],
+   "read": "2026-11-29",
+   "photos": [
+    {
+     "key": "purebaby-2-pack-bodysuit",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-16T094115.392.jpg?v=1789522885"
+    },
+    {
+     "key": "purebaby-2-pack-bodysuit_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/7023807_2_2.webp?v=1789522888"
+    },
+    {
+     "key": "purebaby-2-pack-bodysuit_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/7023807_2_3.webp?v=1789522892"
+    },
+    {
+     "key": "purebaby-2-pack-bodysuit_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/7023807_2_4.webp?v=1789522896"
+    },
+    {
+     "key": "purebaby-2-pack-bodysuit_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/7023807_2_5.webp?v=1789522902"
+    },
+    {
+     "key": "purebaby-2-pack-bodysuit_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/7023807_2_6.webp?v=1789522904"
+    }
+   ],
+   "img": "purebaby-2-pack-bodysuit",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-16T094115.392.jpg?v=1789522885"
+  },
+  {
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Dyes in the print",
+    "Thread"
+   ],
+   "standards": [
+    "gots"
+   ],
+   "contains": [],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "id": "quincy-mae-organic-swaddle",
+   "type": "sleep-sacks",
+   "brand": "Quincy Mae",
+   "line": "Swaddle, 42 x 42 in (organic brushed jersey)",
+   "uses": [
+    "Organic cotton (100%)"
+   ],
+   "unstated": {
+    "parts": [
+     "Thread"
+    ],
+    "color": [
+     "Dyes in the print"
+    ]
+   },
+   "quote": "Made from 100% organic cotton for soft, breathable comfort. GOTS certified.",
+   "note": "Square swaddle blanket in brushed jersey. Several prints.",
+   "products": [
+    {
+     "name": "Swaddle - Floret by Quincy Mae",
+     "url": "https://pacifierkids.com/products/swaddle-floret-by-quincy-mae",
+     "price": "$28.80 (sale; was $36.00)",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "$5.95 Flat Rate Shipping"
+    }
+   ],
+   "read": "2026-11-29",
+   "photos": [
+    {
+     "key": "quincy-mae-organic-swaddle",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground_76.jpg?v=1789049885"
+    },
+    {
+     "key": "quincy-mae-organic-swaddle_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/5fd63b7ac7bc43a894eeaed791a020a6.jpg?v=1789119487"
+    },
+    {
+     "key": "quincy-mae-organic-swaddle_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/84348a4f091249adb7051a144da386f8_d2ee357f-1cf2-4bce-adf0-4c65b0bb7463.jpg?v=1789119492"
+    },
+    {
+     "key": "quincy-mae-organic-swaddle_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/d71d3862a8d0461993d1a0b755af1185.jpg?v=1789119497"
+    },
+    {
+     "key": "quincy-mae-organic-swaddle_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/fe417c74d2b343f08ffc2fd5e8c76d25_9c45460d-a5b9-41e4-b996-95ff3b860451.jpg?v=1789119510"
+    },
+    {
+     "key": "quincy-mae-organic-swaddle_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/QMA001LINS-IVORY-3-D.jpg?v=1789049886"
+    },
+    {
+     "key": "quincy-mae-organic-swaddle_7",
+     "src": "https://pacifierkids.com/cdn/shop/files/productphoto-whitebackground-2026-10-19T232249.296.jpg"
+    },
+    {
+     "key": "quincy-mae-organic-swaddle_8",
+     "src": "https://pacifierkids.com/cdn/shop/files/productphoto-whitebackground-2026-10-19T230022.885.jpg"
+    },
+    {
+     "key": "quincy-mae-organic-swaddle_9",
+     "src": "https://pacifierkids.com/cdn/shop/files/productphoto-whitebackground-2026-10-19T225429.339.jpg"
+    },
+    {
+     "key": "quincy-mae-organic-swaddle_10",
+     "src": "https://pacifierkids.com/cdn/shop/files/productphoto-whitebackground_100.jpg"
+    }
+   ],
+   "img": "quincy-mae-organic-swaddle",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground_76.jpg?v=1789049885"
+  },
+  {
+   "free": [],
+   "outside": [
+    "Elastane (5%)"
+   ],
+   "unconfirmed": [
+    "Snaps",
+    "Dyes in the print",
+    "Thread"
+   ],
+   "standards": [],
+   "contains": [],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "id": "quincy-mae-ribbed-bodysuit-2-pack",
+   "type": "bodysuits",
+   "brand": "Quincy Mae",
+   "line": "Ribbed Bodysuit 2 Pack (long sleeve)",
+   "uses": [
+    "Organic cotton rib knit (95%)"
+   ],
+   "unstated": {
+    "parts": [
+     "Snaps",
+     "Thread"
+    ],
+    "color": [
+     "Dyes in the print"
+    ]
+   },
+   "quote": "Made from 95% organic cotton, 5% elastane for breathable, flexible comfort.",
+   "note": "Two long sleeve bodysuits, one striped and one printed, with shoulder and bottom snaps.",
+   "products": [
+    {
+     "name": "Ribbed Bodysuit 2 Pack - Rose Microstripe, Fall Ditsy by Quincy Mae",
+     "url": "https://pacifierkids.com/products/ribbed-bodysuit-2-pack-rose-microstripe-fall-ditsy-by-quincy-mae",
+     "price": "$33.60 (sale; was $48.00)",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "$5.95 Flat Rate Shipping"
+    }
+   ],
+   "read": "2026-11-29",
+   "photos": [
+    {
+     "key": "quincy-mae-ribbed-bodysuit-2-pack",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-07-29T232256.134.jpg?v=1785338704"
+    },
+    {
+     "key": "quincy-mae-ribbed-bodysuit-2-pack_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/QM-AW26-STYLED-FLAT-WEB-017.jpg?v=1785438404"
+    },
+    {
+     "key": "quincy-mae-ribbed-bodysuit-2-pack_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/QM124KNIP-DUSTY-ROSE-3-D.jpg?v=1785338705"
+    },
+    {
+     "key": "quincy-mae-ribbed-bodysuit-2-pack_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/QM124KNIP-DUSTY-ROSE-2-D.jpg?v=1785338706"
+    },
+    {
+     "key": "quincy-mae-ribbed-bodysuit-2-pack_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/QM-AW26-STYLED-FLAT-WEB-019.jpg?v=1785438424"
+    }
+   ],
+   "img": "quincy-mae-ribbed-bodysuit-2-pack",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-07-29T232256.134.jpg?v=1785338704"
+  },
+  {
+   "free": [],
+   "outside": [
+    "Elastane (5%)"
+   ],
+   "unconfirmed": [
+    "Button and snaps",
+    "Dyes in the print",
+    "Thread"
+   ],
+   "standards": [],
+   "contains": [],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "id": "rylee-cru-ruffle-collar-bodysuit",
+   "type": "bodysuits",
+   "brand": "Rylee + Cru",
+   "line": "Ruffle Collar Bodysuit",
+   "uses": [
+    "Cotton (95%)"
+   ],
+   "unstated": {
+    "parts": [
+     "Button and snaps",
+     "Thread"
+    ],
+    "color": [
+     "Dyes in the print"
+    ]
+   },
+   "quote": "Made from 95% cotton, 5% elastane for gentle stretch and all-day comfort.",
+   "note": "Knit bodysuit with a ruffle collar, back keyhole button and bottom snaps.",
+   "products": [
+    {
+     "name": "Ruffle Collar Bodysuit - Natural Ditsy by Rylee + Cru",
+     "url": "https://pacifierkids.com/products/ruffle-collar-bodysuit-natural-ditsy-by-rylee-cru",
+     "price": "$29.40 (sale; was $42.00)",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "$5.95 Flat Rate Shipping"
+    }
+   ],
+   "read": "2026-11-29",
+   "photos": [
+    {
+     "key": "rylee-cru-ruffle-collar-bodysuit",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-08-26T170858.894.jpg?v=1787735347"
+    },
+    {
+     "key": "rylee-cru-ruffle-collar-bodysuit_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/64824afe55e8483fac4f2f467c5de4c5.jpg?v=1787749800"
+    },
+    {
+     "key": "rylee-cru-ruffle-collar-bodysuit_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/d41ca0547ac24ecd9f65fac5612f1400.jpg?v=1787749806"
+    },
+    {
+     "key": "rylee-cru-ruffle-collar-bodysuit_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/RC269LLYD-NATURAL-2-D.jpg?v=1787735356"
+    }
+   ],
+   "img": "rylee-cru-ruffle-collar-bodysuit",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-08-26T170858.894.jpg?v=1787735347"
+  },
+  {
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Dyes and print"
+   ],
+   "standards": [],
+   "contains": [],
+   "facts": {
+    "main": "yes",
+    "color": "unknown"
+   },
+   "id": "sarahs-silks-mini-treasure-map-playsilk",
+   "type": "silks",
+   "brand": "Sarah’s Silks",
+   "line": "Mini Treasure Map Playsilk, 21 x 21 in",
+   "uses": [
+    "Mulberry silk (100%)"
+   ],
+   "unstated": {
+    "color": [
+     "Dyes and print"
+    ]
+   },
+   "quote": "Made from lightweight, 100 percent pure mulberry silk.",
+   "note": "Small playsilk printed with an illustrated map of Neverland. The maker says its playsilks are dyed with \"non-toxic, eco-friendly dyes\". Sold out when read.",
+   "products": [
+    {
+     "name": "Mini Treasure Map Playsilk",
+     "url": "https://www.sarahssilks.com/products/treasure-map-playsilk",
+     "store": "Sarah’s Silks",
+     "price": "$10.00 (sale; was $20.00; sold out when read)",
+     "ships_from": "US",
+     "shipping": "Free Standard Shipping on US Orders $99+"
+    }
+   ],
+   "read": "2026-11-29",
+   "photos": [
+    {
+     "key": "sarahs-silks-mini-treasure-map-playsilk",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/PeterPanCollection13.jpg?v=1767986130"
+    },
+    {
+     "key": "sarahs-silks-mini-treasure-map-playsilk_2",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/PeterPanCollection14.jpg?v=1767986130"
+    },
+    {
+     "key": "sarahs-silks-mini-treasure-map-playsilk_3",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/PeterPanCollection15.jpg?v=1767986130"
+    },
+    {
+     "key": "sarahs-silks-mini-treasure-map-playsilk_4",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/Peter_Pan_Collection_34.jpg?v=1752169830"
+    }
+   ],
+   "img": "sarahs-silks-mini-treasure-map-playsilk",
+   "img_src": "https://cdn.shopify.com/s/files/1/1196/3462/files/PeterPanCollection13.jpg?v=1767986130"
+  },
+  {
+   "free": [],
+   "outside": [
+    "Paint on the wooden tiger, type not named"
+   ],
+   "unconfirmed": [
+    "Dyes in the playsilk",
+    "Kind of wood"
+   ],
+   "standards": [],
+   "contains": [],
+   "facts": {
+    "main": "yes",
+    "color": "no",
+    "wood": "unknown"
+   },
+   "id": "sarahs-silks-tiger-playsilk-set",
+   "type": "silks",
+   "brand": "Sarah’s Silks",
+   "line": "Tiger Playsilk Set (35 x 35 in playsilk and wooden tiger)",
+   "uses": [
+    "Silk playsilk (100%)",
+    "Natural wood tiger"
+   ],
+   "unstated": {
+    "wood": [
+     "Kind of wood"
+    ]
+   },
+   "age": {
+    "min_months": 36,
+    "text": "3 years and up"
+   },
+   "quote": "Tiger Playsilk – 35 x 35-inch square, made from 100% silk Wooden Tiger – 2.4\" tall x 6.5\" long, made of natural wood and hand-painted with non-toxic, eco-friendly paints",
+   "note": "A playsilk paired with a hand-painted wooden tiger. The maker says its playsilks are dyed with \"non-toxic, eco-friendly dyes\". Sold out when read.",
+   "products": [
+    {
+     "name": "Tiger Playsilk Set",
+     "url": "https://www.sarahssilks.com/products/tiger-play-set",
+     "store": "Sarah’s Silks",
+     "price": "$33.00 (sale; was $44.00; sold out when read)",
+     "ships_from": "US",
+     "shipping": "Free Standard Shipping on US Orders $99+"
+    }
+   ],
+   "read": "2026-11-29",
+   "photos": [
+    {
+     "key": "sarahs-silks-tiger-playsilk-set",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Animal_Collection_Flatlays_29.jpg?v=1789157144"
+    },
+    {
+     "key": "sarahs-silks-tiger-playsilk-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/SafariAnimals11copy.jpg?v=1758669540"
+    },
+    {
+     "key": "sarahs-silks-tiger-playsilk-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Animal_Collection_Flatlays_11.jpg?v=1789175975"
+    },
+    {
+     "key": "sarahs-silks-tiger-playsilk-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Animal_Collection_Lifestyles_28.jpg?v=1789157144"
+    },
+    {
+     "key": "sarahs-silks-tiger-playsilk-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Animal_Collection_Lifestyles_27_1.jpg?v=1789157145"
+    },
+    {
+     "key": "sarahs-silks-tiger-playsilk-set_6",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Animal_Collection_Lifestyles_26.jpg?v=1789157144"
+    },
+    {
+     "key": "sarahs-silks-tiger-playsilk-set_7",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Animal_Collection_Lifestyles_25.jpg?v=1789157144"
+    },
+    {
+     "key": "sarahs-silks-tiger-playsilk-set_8",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Animal_Collection_Lifestyles_24.jpg?v=1789157145"
+    }
+   ],
+   "img": "sarahs-silks-tiger-playsilk-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Animal_Collection_Flatlays_29.jpg?v=1789157144"
+  },
+  {
+   "free": [],
+   "outside": [
+    "Polyurethane foam tires",
+    "Water- and stain-resistant fabric sidewalls"
+   ],
+   "unconfirmed": [
+    "Fibre of the fabric",
+    "Seats",
+    "Harness"
+   ],
+   "standards": [],
+   "contains": [],
+   "facts": {
+    "main": "no",
+    "finish": "no",
+    "parts": "unknown"
+   },
+   "id": "veer-cruiser-basket-bundle",
+   "type": "strollers",
+   "brand": "Veer",
+   "line": "Cruiser + Basket Bundle (all-terrain stroller wagon)",
+   "uses": [
+    "Aluminum frame",
+    "Aluminum storage basket frame"
+   ],
+   "unstated": {
+    "parts": [
+     "Harness"
+    ]
+   },
+   "quote": "Robotically Welded Aluminum Frame Large Rugged, Knobby, Polyurethane Foam Tires",
+   "note": "Two-seat wagon that can be pushed or pulled; bundle with a foldable basket and a canopy.",
+   "products": [
+    {
+     "name": "Cruiser + Basket Bundle by Veer",
+     "url": "https://pacifierkids.com/products/cruiser-basket-bundle-by-veer",
+     "price": "$663.00 (sale; was $788.00)",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "$5.95 Flat Rate Shipping"
+    }
+   ],
+   "read": "2026-11-29",
+   "photos": [
+    {
+     "key": "veer-cruiser-basket-bundle",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground-2026-11-24T152444.057.jpg?v=1795505115"
+    },
+    {
+     "key": "veer-cruiser-basket-bundle_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-11-24T152550.330.jpg?v=1795505195"
+    },
+    {
+     "key": "veer-cruiser-basket-bundle_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-11-24T152624.408.jpg?v=1795505196"
+    },
+    {
+     "key": "veer-cruiser-basket-bundle_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-11-24T153224.320.jpg?v=1795505554"
+    },
+    {
+     "key": "veer-cruiser-basket-bundle_5",
+     "src": "https://review-images.judgeme.com/pacifier-kids-boutique/1783439108__photo_2026-07-07_10-09-45__original.jpg?quality=80&width=1024"
+    },
+    {
+     "key": "veer-cruiser-basket-bundle_6",
+     "src": "https://review-images.judgeme.com/pacifier-kids-boutique/1783439109__photo_2026-07-07_10-09-52__original.jpg?quality=80&width=1024"
+    }
+   ],
+   "img": "veer-cruiser-basket-bundle",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground-2026-11-24T152444.057.jpg?v=1795505115"
   }
  ]
 }

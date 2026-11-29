@@ -27344,7 +27344,8 @@
    "type": "pillows",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "not for children: adult pillow in Standard, Queen and King sizes"
   },
   {
    "url": "https://www.greencradle.com/products/childspose-convertible-bassinet-to-crib-combo",
@@ -28100,7 +28101,8 @@
    "type": "pillows",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "duplicate: colour variant of the listed Toki Kids Tutu Organic Cotton Support Pillow"
   },
   {
    "url": "https://tokikids.com/products/cloud-support-pillow-cover-2",
@@ -35514,7 +35516,8 @@
    "type": "cribs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "oeuf-crib"
   },
   {
    "url": "https://savvyrest.com/product/savvy-baby-mattress-pad/",
@@ -74354,7 +74357,8 @@
    "type": "silks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "sarahs-silks-mini-treasure-map-playsilk"
   },
   {
    "url": "https://www.sarahssilks.com/products/the-great-race-digital-print",
@@ -74660,7 +74664,8 @@
    "type": "silks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "sarahs-silks-tiger-playsilk-set"
   },
   {
    "url": "https://www.sarahssilks.com/products/tiger-ears-tail-set",
@@ -105408,7 +105413,8 @@
    "type": "sleep-sacks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "lou-lou-ribbed-swaddle"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/lou-lou-company-sterling-knotted-gown",
@@ -123965,7 +123971,8 @@
    "type": "bodysuits",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "purebaby-2-pack-bodysuit"
   },
   {
    "url": "https://pacifierkids.com/products/bibs-x-liberty-pacifier-boheme-2-pack-chloe-meadow-ivory-mix-by-bibs",
@@ -124120,7 +124127,8 @@
    "type": "sleep-sacks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "quincy-mae-organic-swaddle"
   },
   {
    "url": "https://pacifierkids.com/products/socks-set-midnight-ivory-by-quincy-mae",
@@ -126184,7 +126192,8 @@
    "type": "bodysuits",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "rylee-cru-ruffle-collar-bodysuit"
   },
   {
    "url": "https://pacifierkids.com/products/raglan-dress-foxes-by-rylee-cru",
@@ -126499,7 +126508,8 @@
    "type": "sleep-sacks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "gunamuna-2-5-tog-sleep-bag"
   },
   {
    "url": "https://pacifierkids.com/products/10-tog-swaddle-sleep-sack-posies-by-gunamuna",
@@ -130317,7 +130327,8 @@
    "type": "bibs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "not for children: adult kitchen bib apron, 103 x 105 cm"
   },
   {
    "url": "https://woodlandmod.com/products/handvaerk-bookazine",
@@ -131145,7 +131156,8 @@
    "type": "bibs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "acorn-liberty-print-bib"
   },
   {
    "url": "https://www.acorntoyshop.com/products/go-forage-kids-card-game-deck",
@@ -131946,7 +131958,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "A hardcover picture book, not a rug; the page names no material"
   },
   {
    "url": "https://www.acorntoyshop.com/products/100-writing-and-crafting-papers-of-mushrooms",
@@ -148757,7 +148770,8 @@
    "type": "car-seats",
    "source": "watchlist",
    "first_seen": "2026-10-22",
-   "status": "new"
+   "status": "listed",
+   "listing": "clek-liingo-infant-car-seat"
   },
   {
    "url": "https://clekinc.com/products/car-seat-recycling",
@@ -166163,7 +166177,8 @@
    "type": "bibs",
    "source": "watchlist",
    "first_seen": "2026-10-29",
-   "status": "new"
+   "status": "skipped",
+   "reason": "duplicate: same natural rubber latex Boheme pacifier as the listed BIBS x Liberty Boheme Pacifier"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/bibs-beaded-pacifier-clip",
@@ -214103,7 +214118,8 @@
    "type": "strollers",
    "source": "watchlist",
    "first_seen": "2026-11-19",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Page names no material for the frame, seats or fabric (only leatherette accents on the pushbar)"
   },
   {
    "url": "https://pacifierkids.com/products/trvl-dubl-granite-footmuff-caviar-bundle-by-nuna",
@@ -218765,7 +218781,8 @@
    "type": "strollers",
    "source": "watchlist",
    "first_seen": "2026-11-23",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Page names no material (fabric pages only)"
   },
   {
    "url": "https://woodlandmod.com/products/ainu-pillow",
@@ -219575,7 +219592,8 @@
    "type": "strollers",
    "source": "watchlist",
    "first_seen": "2026-11-25",
-   "status": "new"
+   "status": "listed",
+   "listing": "veer-cruiser-basket-bundle"
   },
   {
    "url": "https://pacifierkids.com/products/rumbll-shake-tumble-ball-by-mobi-games",
