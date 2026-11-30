@@ -586,7 +586,8 @@
    "type": "clothes",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "colored-organics-denver-twill-chore-jacket"
   },
   {
    "url": "https://coloredorganics.com/products/alma-twill-jumper-dress-woodford",
@@ -5203,7 +5204,8 @@
    "type": "pillows",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "avocado-organic-mini-toddler-pillowcase"
   },
   {
    "url": "https://www.avocadogreenmattress.com/products/affordable-eco-organic-kids-mattress",
@@ -7156,7 +7158,8 @@
    "type": "accessories",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "little-green-radicals-knitted-scarf"
   },
   {
    "url": "https://littlegreenradicals.com/products/folk-birds-knitted-organic-baby-blanket",
@@ -7211,7 +7214,7 @@
    "type": "blankets",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "unavailable"
   },
   {
    "url": "https://littlegreenradicals.com/products/little-fox-organic-baby-muslin-comforter",
@@ -9442,7 +9445,8 @@
    "type": "accessories",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Page names no fibre, only the Polylana® brand name"
   },
   {
    "url": "https://crywolfchild.com/products/pom-pom-beanie-olive-speckle",
@@ -9776,7 +9780,8 @@
    "type": "accessories",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "robeez-sweet-bear-baby-socks"
   },
   {
    "url": "https://robeez.com/products/cozy-cutie-3-pack-baby-socks-pastel-rbg20644",
@@ -15845,7 +15850,8 @@
    "type": "blankets",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "beddys-little-roamer-blanket"
   },
   {
    "url": "https://www.simplysori.com/products/ella-beddys",
@@ -21283,7 +21289,8 @@
    "type": "puzzles",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate of mushie-wooden-puzzle (Space is one of its designs)"
   },
   {
    "url": "https://mushie.com/products/suction-spinner-ball",
@@ -24259,7 +24266,7 @@
    "type": "blankets",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "unavailable"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/thirsties-natural-pocket-diaper",
@@ -24286,7 +24293,8 @@
    "type": "blankets",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "disana-honeycomb-wool-baby-blanket"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/newborn-organic-cotton-diaper-setup-kit",
@@ -27316,7 +27324,8 @@
    "type": "changing-pads",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "green-cradle-changing-table-wool-moisture-pad"
   },
   {
    "url": "https://www.greencradle.com/products/gratitude-6-drawer-changing-table",
@@ -27409,7 +27418,8 @@
    "type": "changing-pads",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "green-cradle-organic-cotton-changing-table-pad"
   },
   {
    "url": "https://www.greencradle.com/products/gratitude-slat-crib",
@@ -28472,7 +28482,8 @@
    "type": "pillows",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "toki-kids-support-pillow"
   },
   {
    "url": "https://tokikids.com/products/blue-tile-vegan-leather-mat",
@@ -42314,7 +42325,8 @@
    "type": "changing-pads",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "delta-children-foam-contoured-changing-pad"
   },
   {
    "url": "https://www.deltachildren.com/products/folding-portable-mini-baby-crib-with-1-5-inch-mattress-copy",
@@ -44963,7 +44975,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Page names no pile material (\"soft and durable non-shedding materials\"); sold only at Walmart"
   },
   {
    "url": "https://www.deltachildren.com/products/pearl-dot-rectangle-area-rug-for-kids-53-inch-x-59-inch",
@@ -47210,7 +47223,8 @@
    "type": "puzzles",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "egmont-toys-multi-layered-wooden-puzzle-animal-friends"
   },
   {
    "url": "https://www.bellalunatoys.com/products/grimms-starry-sky-building-set-dawn",
@@ -47517,7 +47531,8 @@
    "type": "puzzles",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "eeboo-petite-pets-20-piece-puzzle"
   },
   {
    "url": "https://www.bellalunatoys.com/products/maileg-my-first-bunny",
@@ -199348,7 +199363,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-11-13",
-   "status": "new"
+   "status": "listed",
+   "listing": "sage-and-wild-playfield-organic-cotton-rug"
   },
   {
    "url": "https://easytot.com/products/girls-horse-smocked-pink-plaid-bow-dress",
@@ -199465,7 +199481,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-11-13",
-   "status": "new"
+   "status": "listed",
+   "listing": "sage-and-wild-confetti-washable-wool-rug"
   },
   {
    "url": "https://easytot.com/products/lemon-bamboo-short-set",
