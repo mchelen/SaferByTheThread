@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -56182,6 +56182,1095 @@
    ],
    "img": "toki-kids-support-pillow",
    "img_src": "https://cdn.shopify.com/s/files/1/1986/4079/files/4_3866fbaf-1507-447f-8117-0ceb18d76306.jpg?v=1732161827"
+  },
+  {
+   "id": "blessed-nest-organic-nesting-pillow",
+   "type": "nursing-pillows",
+   "brand": "Blessed Nest",
+   "line": "Organic Nesting Pillow",
+   "uses": [
+    "100% organic cotton canvas insert",
+    "Organic buckwheat hull filling",
+    "Slipcover of 100% organic cotton French terry and 300 thread count organic cotton sateen"
+   ],
+   "free": [
+    "Pesticides or chemical treatments"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Thread",
+    "Slipcover closure",
+    "Dyes or prints in the slipcover fabrics"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "finish": "yes",
+    "flame": "yes",
+    "organic": "yes"
+   },
+   "unstated": {
+    "parts": [
+     "Thread",
+     "Slipcover closure"
+    ],
+    "color": [
+     "Dyes or prints in the slipcover fabrics"
+    ]
+   },
+   "quote": "The insert is made of 100% organic cotton canvas, and filled with organic buckwheat hulls.",
+   "note": "About 26 x 16 x 5 in and 5 1/2 lb; used for nursing and as pregnancy and back support. Shown here in Vanilla Bean; other slipcover prints are sold on the same site.",
+   "products": [
+    {
+     "name": "Organic Nesting Pillow / Vanilla Bean",
+     "url": "https://blessednest.com/organic-nesting-pillow-vanilla-bean/",
+     "store": "Blessed Nest",
+     "price": "$130.00",
+     "ships_from": null
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-01",
+   "photos": [
+    {
+     "key": "blessed-nest-organic-nesting-pillow",
+     "src": "https://cdn1.bigcommerce.com/n-yp39j5/z78uk0wn/products/470/images/839/237A5125__85583.1719352097.1280.1280.jpg?c=2"
+    }
+   ],
+   "img": "blessed-nest-organic-nesting-pillow",
+   "img_src": "https://cdn1.bigcommerce.com/n-yp39j5/z78uk0wn/products/470/images/839/237A5125__85583.1719352097.1280.1280.jpg?c=2"
+  },
+  {
+   "id": "boppy-nursing-pillow-with-organic-cover",
+   "type": "nursing-pillows",
+   "brand": "Boppy",
+   "line": "Nursing Pillow with Organic Cover",
+   "uses": [
+    "100% organic cotton cover"
+   ],
+   "free": [],
+   "outside": [
+    "100% recycled polyester fill",
+    "100% polyester inner skin",
+    "Water-resistant fabric on the inner pillow"
+   ],
+   "unconfirmed": [
+    "Zipper",
+    "Thread",
+    "Dyes or prints in the cover"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown",
+    "finish": "no"
+   },
+   "unstated": {
+    "parts": [
+     "Zipper",
+     "Thread"
+    ],
+    "color": [
+     "Dyes or prints in the cover"
+    ]
+   },
+   "quote": "Fill: 100% polyester Skin: 100% polyester Cover: 100% organic cotton",
+   "note": "U-shaped pillow with a removable zip-off cover; the page says the pillow is for spot cleaning only. Colours Green Cut Out Leaves, Camel Stitch Stripe and Neutral Forest Floor; the page showed “Only 0 Left” when read.",
+   "products": [
+    {
+     "name": "Boppy Nursing Pillow with Organic Cover",
+     "url": "https://www.boppy.com/products/organic-nursing-pillow",
+     "store": "Boppy",
+     "price": "$60.00",
+     "ships_from": null
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-01",
+   "photos": [
+    {
+     "key": "boppy-nursing-pillow-with-organic-cover",
+     "src": "https://cdn.shopify.com/s/files/1/0039/7043/3094/files/boppy-nursing-pillow-with-organic-cover00066301210490-6339899.png?v=1792024812"
+    },
+    {
+     "key": "boppy-nursing-pillow-with-organic-cover_2",
+     "src": "https://cdn.shopify.com/s/files/1/0039/7043/3094/files/boppy-nursing-pillow-with-organic-cover00066301210490-9491330.jpg?v=1791449115"
+    },
+    {
+     "key": "boppy-nursing-pillow-with-organic-cover_3",
+     "src": "https://cdn.shopify.com/s/files/1/0039/7043/3094/files/boppy-nursing-pillow-with-organic-cover00066301210490-5438299.jpg?v=1791449116"
+    },
+    {
+     "key": "boppy-nursing-pillow-with-organic-cover_4",
+     "src": "https://cdn.shopify.com/s/files/1/0039/7043/3094/files/boppy-nursing-pillow-with-organic-cover00066301210490-2178066.jpg?v=1791449116"
+    },
+    {
+     "key": "boppy-nursing-pillow-with-organic-cover_5",
+     "src": "https://cdn.shopify.com/s/files/1/0039/7043/3094/files/boppy-nursing-pillow-with-organic-cover00066301210490-5222454.jpg?v=1791449116"
+    },
+    {
+     "key": "boppy-nursing-pillow-with-organic-cover_6",
+     "src": "https://cdn.shopify.com/s/files/1/0039/7043/3094/files/boppy-nursing-pillow-with-organic-cover00066301210490-4243952.jpg?v=1791449116"
+    },
+    {
+     "key": "boppy-nursing-pillow-with-organic-cover_7",
+     "src": "https://cdn.shopify.com/s/files/1/0039/7043/3094/files/boppy-nursing-pillow-with-organic-cover00066301210490-6786676.jpg?v=1791449116"
+    },
+    {
+     "key": "boppy-nursing-pillow-with-organic-cover_8",
+     "src": "https://cdn.shopify.com/s/files/1/0039/7043/3094/files/boppy-nursing-pillow-with-organic-cover00066301210490-3562785.jpg?v=1791449116"
+    },
+    {
+     "key": "boppy-nursing-pillow-with-organic-cover_9",
+     "src": "https://cdn.shopify.com/s/files/1/0039/7043/3094/files/boppy-nursing-pillow-with-organic-cover00066301210490-5846232.jpg?v=1791449115"
+    },
+    {
+     "key": "boppy-nursing-pillow-with-organic-cover_10",
+     "src": "https://cdn.shopify.com/s/files/1/0039/7043/3094/files/boppy-nursing-pillow-with-organic-cover00066301210490-2838257.jpg?v=1791449116"
+    }
+   ],
+   "img": "boppy-nursing-pillow-with-organic-cover",
+   "img_src": "https://cdn.shopify.com/s/files/1/0039/7043/3094/files/boppy-nursing-pillow-with-organic-cover00066301210490-6339899.png?v=1792024812"
+  },
+  {
+   "id": "ezpz-ice-tray-for-gumline-feeder",
+   "type": "freezer-trays",
+   "brand": "ezpz",
+   "line": "Ice Tray for the Baby-Led Gumline Feeder",
+   "uses": [
+    "100% food grade silicone"
+   ],
+   "free": [
+    "BPA, BPS, PVC and phthalates"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Pigments in the coloured silicone",
+    "Silicone testing (no LFGB or French test named)"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments in the coloured silicone"
+    ],
+    "silicone": [
+     "Silicone testing (no LFGB or French test named)"
+    ]
+   },
+   "quote": "Details 100% food grade silicone Third-party quality tested (BPA, BPS, PVC, and phthalate free)",
+   "note": "Four-compartment tray for freezing breast milk, formula or purees in strips sized for the ezpz Gumline Feeder’s silicone pouch. Pewter, Sage, Blush or Indigo.",
+   "products": [
+    {
+     "name": "Ice Tray for the Baby-Led Gumline Feeder",
+     "url": "https://ezpzfun.com/products/ice-tray-for-the-baby-led-gumline-feeder",
+     "store": "ezpz",
+     "price": "$9.99",
+     "ships_from": null,
+     "shipping": "Free shipping on orders over $70"
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-01",
+   "photos": [
+    {
+     "key": "ezpz-ice-tray-for-gumline-feeder",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/files/Gumline-Feeder-Ice-Tray-Pewter-1.jpg?v=1759432893"
+    },
+    {
+     "key": "ezpz-ice-tray-for-gumline-feeder_2",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/files/Gumline-Feeder-Ice-Tray-pewter-Package-1.jpg?v=1759714409"
+    },
+    {
+     "key": "ezpz-ice-tray-for-gumline-feeder_3",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/files/ezpz-_0012_Gumline_Feeder-Pewter-Lifestyle-5.jpg?v=1763657047"
+    },
+    {
+     "key": "ezpz-ice-tray-for-gumline-feeder_4",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/files/ezpz-_0007_Gumline_Feeder-Pewter-Lifestyle-10.jpg?v=1763657047"
+    },
+    {
+     "key": "ezpz-ice-tray-for-gumline-feeder_5",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/files/ezpz-_0008_Gumline_Feeder-Pewter-Lifestyle-9.jpg?v=1763657047"
+    },
+    {
+     "key": "ezpz-ice-tray-for-gumline-feeder_6",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/files/ezpz-_0009_Gumline_Feeder-Pewter-Lifestyle-8.jpg?v=1763657047"
+    },
+    {
+     "key": "ezpz-ice-tray-for-gumline-feeder_7",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/files/ezpz-_0010_Gumline_Feeder-Pewter-Lifestyle-7.jpg?v=1763657047"
+    },
+    {
+     "key": "ezpz-ice-tray-for-gumline-feeder_8",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/files/ezpz-_0011_Gumline_Feeder-Pewter-Lifestyle-6.jpg?v=1763657047"
+    },
+    {
+     "key": "ezpz-ice-tray-for-gumline-feeder_9",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/files/ezpz-_0013_Gumline_Feeder-Pewter-Lifestyle-4.jpg?v=1763657047"
+    },
+    {
+     "key": "ezpz-ice-tray-for-gumline-feeder_10",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/files/ezpz-_0018_Gumline_Feeder-Pewter-Lifestyle-16.jpg?v=1763657047"
+    }
+   ],
+   "img": "ezpz-ice-tray-for-gumline-feeder",
+   "img_src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/files/Gumline-Feeder-Ice-Tray-Pewter-1.jpg?v=1759432893"
+  },
+  {
+   "id": "ezpz-tiny-pops",
+   "type": "pop-molds",
+   "brand": "ezpz",
+   "line": "Tiny Pops and Happy Pops",
+   "uses": [
+    "Food grade silicone"
+   ],
+   "free": [
+    "BPA, BPS, PVC and phthalates"
+   ],
+   "outside": [
+    "Nylon",
+    "COPP"
+   ],
+   "unconfirmed": [
+    "Which parts are silicone, nylon or COPP",
+    "Pigments",
+    "Silicone testing (no LFGB or French test named)"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing (no LFGB or French test named)"
+    ]
+   },
+   "age": {
+    "min_months": 4,
+    "text": "Tiny Pops 4+ months; Happy Pops 24+ months"
+   },
+   "quote": "Set includes mold, sleeve, stand and 2 handles with wand Portion size: ½ oz Food grade silicone, nylon and COPP",
+   "note": "Each set is a mold, silicone sleeve, stand and two handles: Tiny Pops make ½ oz pops for babies, Happy Pops 1½ oz pops for toddlers. The page says “Third-party quality tested” and “Dishwasher safe.”",
+   "products": [
+    {
+     "name": "Tiny Pops",
+     "url": "https://ezpzfun.com/products/tiny-pops",
+     "store": "ezpz",
+     "price": "$19.99",
+     "ships_from": null,
+     "shipping": "Free shipping on orders over $70"
+    },
+    {
+     "name": "Happy Pops",
+     "url": "https://ezpzfun.com/products/happy-pops",
+     "store": "ezpz",
+     "price": "$22.99",
+     "ships_from": null,
+     "shipping": "Free shipping on orders over $70"
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-01",
+   "photos": [
+    {
+     "key": "ezpz-tiny-pops",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/files/ezpz_web_1200x_1200_tinypops_1.jpg?v=1720564417"
+    },
+    {
+     "key": "ezpz-tiny-pops_2",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/products/ezpz_web_1200x_1200_tinypops_2.jpg?v=1741804414"
+    },
+    {
+     "key": "ezpz-tiny-pops_3",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/files/Tiny-Pops---Pewter----Alt-2_bd865991-e866-4afb-90cd-db40df036827.jpg?v=1790290587"
+    },
+    {
+     "key": "ezpz-tiny-pops_4",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/products/ezpz_web_1200x_1200_tinypops_packaging.jpg?v=1764106288"
+    },
+    {
+     "key": "ezpz-tiny-pops_5",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/products/hylah-hedgepeth-photography-_U8A0225.jpg?v=1764106288"
+    },
+    {
+     "key": "ezpz-tiny-pops_6",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/products/TinyPops-2.jpg?v=1764106288"
+    },
+    {
+     "key": "ezpz-tiny-pops_7",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/products/CutforTinyPops-6.jpg?v=1764106288"
+    },
+    {
+     "key": "ezpz-tiny-pops_8",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/products/hylah-hedgepeth-photography-_U8A0184.jpg?v=1764106288"
+    },
+    {
+     "key": "ezpz-tiny-pops_9",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/products/CutforTinyPops-4.jpg?v=1764106288"
+    },
+    {
+     "key": "ezpz-tiny-pops_10",
+     "src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/products/CutforTinyPops-8.jpg?v=1764106288"
+    }
+   ],
+   "img": "ezpz-tiny-pops",
+   "img_src": "https://cdn.shopify.com/s/files/1/0033/7772/5509/files/ezpz_web_1200x_1200_tinypops_1.jpg?v=1720564417"
+  },
+  {
+   "id": "klean-kanteen-10oz-kids-cup-with-straw-lid",
+   "type": "cups",
+   "brand": "Klean Kanteen",
+   "line": "10oz Kid Cup with Straw Lid",
+   "uses": [
+    "Cup and straw of certified 90% post-consumer recycled steel",
+    "Food grade silicone straw tip"
+   ],
+   "free": [
+    "BPA",
+    "Lead"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Straw Lid material",
+    "What the Klean Coat finish is made of",
+    "Silicone testing (no LFGB or French test named)"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Straw Lid material"
+    ],
+    "color": [
+     "What the Klean Coat finish is made of"
+    ],
+    "silicone": [
+     "Silicone testing (no LFGB or French test named)"
+    ]
+   },
+   "quote": "Both the cup and straw are made with certified 90% post-consumer recycled steel.",
+   "note": "Stackable 10 oz cup with a splash-proof Straw Lid and matching straw; a Sippy Lid is sold separately. Coloured Klean Coat finish. Sold by Pacifier (Minneapolis).",
+   "products": [
+    {
+     "name": "10oz Stainless Steel Kid's Cup with Straw Lid by Klean Kanteen",
+     "url": "https://pacifierkids.com/products/10oz-stainless-steel-kids-cup-with-straw-lid-by-klean-kanteen",
+     "store": "Pacifier",
+     "price": "$14.36 (sale; was $17.95)",
+     "ships_from": "US",
+     "shipping": "$5.95 Flat Rate Shipping"
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-01",
+   "photos": [
+    {
+     "key": "klean-kanteen-10oz-kids-cup-with-straw-lid",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2025-10-23T164024.792.jpg?v=1761219433"
+    },
+    {
+     "key": "klean-kanteen-10oz-kids-cup-with-straw-lid_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/10oz_kids_cup_straw_kids_outside_square_800x_78ca2c06-1c9c-4642-9d7e-37b4245d28bb.jpg?v=1761218543"
+    },
+    {
+     "key": "klean-kanteen-10oz-kids-cup-with-straw-lid_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/10oz_kids_cup_straw_peach_closeup2_square_800x_57fb24b1-4bfd-4c6a-87db-3a1e73ee96ee.jpg?v=1761218543"
+    },
+    {
+     "key": "klean-kanteen-10oz-kids-cup-with-straw-lid_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/10oz_kids_cups_all6_colors_blanket_square.jpg?v=1783026714"
+    },
+    {
+     "key": "klean-kanteen-10oz-kids-cup-with-straw-lid_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/10oz_cups_bench_tropical_back_square.jpg?v=1783026693"
+    }
+   ],
+   "img": "klean-kanteen-10oz-kids-cup-with-straw-lid",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2025-10-23T164024.792.jpg?v=1761219433"
+  },
+  {
+   "id": "kyte-baby-bib",
+   "type": "bibs",
+   "brand": "Kyte Baby",
+   "line": "Bib",
+   "uses": [
+    "Rayon made from bamboo outer (97%)",
+    "Bamboo terry inner lining"
+   ],
+   "free": [],
+   "outside": [
+    "Spandex (3%) in the outer"
+   ],
+   "unconfirmed": [
+    "Snaps",
+    "Thread",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Snaps",
+     "Thread"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "age": {
+    "min_months": 0,
+    "max_months": 36,
+    "text": "From 0 to 36 months"
+   },
+   "quote": "Outer lining: 97% Rayon made from Bamboo, 3% Spandex Inner lining: 500 msg Bamboo terry",
+   "note": "Bib with adjustable snaps; read in the Home Run print with Fog trim.",
+   "products": [
+    {
+     "name": "Bib - Home Run by Kyte Baby",
+     "url": "https://pacifierkids.com/products/bib-home-run-by-kyte-baby",
+     "store": "Pacifier",
+     "price": "$10.39 (sale; was $12.99)",
+     "ships_from": "US",
+     "shipping": "$5.95 Flat Rate Shipping"
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-01",
+   "photos": [
+    {
+     "key": "kyte-baby-bib",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-04-28T162854.688.jpg?v=1777364954"
+    },
+    {
+     "key": "kyte-baby-bib_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/HomeRun_Bib_01_3000x_a7a067f8-96f6-4c18-926b-d49627ec1fcf.jpg?v=1777364964"
+    },
+    {
+     "key": "kyte-baby-bib_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/1852BBFO_02_3000x_4c643c99-b2ae-4976-87e9-baf966da7377.jpg?v=1777364957"
+    },
+    {
+     "key": "kyte-baby-bib_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/BBFO_SWATCH_3000x_2265d089-f643-48b9-a60e-5d231191bb96.jpg?v=1777364958"
+    }
+   ],
+   "img": "kyte-baby-bib",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-04-28T162854.688.jpg?v=1777364954"
+  },
+  {
+   "id": "loulou-lollipop-wild-teether",
+   "type": "teethers",
+   "brand": "Loulou Lollipop",
+   "line": "Wild Teether",
+   "uses": [
+    "100% premium food-grade silicone"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Pigments in the inks (“water-based and food-safe”, not named)",
+    "Silicone testing (no LFGB or French test named)"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments in the inks (“water-based and food-safe”, not named)"
+    ],
+    "silicone": [
+     "Silicone testing (no LFGB or French test named)"
+    ]
+   },
+   "age": {
+    "min_months": 3,
+    "text": "Babies 3 months and up"
+   },
+   "quote": "featuring 100% water-based and food-safe inks that are injected into the silicone instead of applied on top. 100% premium food-grade silicone",
+   "note": "Fist-sized animal teether with textured ridges; read in the Wolfie (wolf) design.",
+   "products": [
+    {
+     "name": "Wild Teether - Wolfie by Loulou Lollipop",
+     "url": "https://pacifierkids.com/products/wild-teether-wolfie-by-loulou-lollipop",
+     "store": "Pacifier",
+     "price": "$7.96 (sale; was $9.95)",
+     "ships_from": "US",
+     "shipping": "$5.95 Flat Rate Shipping"
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-01",
+   "photos": [
+    {
+     "key": "loulou-lollipop-wild-teether",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_79_4f1b7e78-8b42-41a8-9586-fab493371a17.jpg?v=1791319643"
+    },
+    {
+     "key": "loulou-lollipop-wild-teether_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/WTR-WOF_WildTeether_Wolfie_02.jpg?v=1791290855"
+    }
+   ],
+   "img": "loulou-lollipop-wild-teether",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_79_4f1b7e78-8b42-41a8-9586-fab493371a17.jpg?v=1791319643"
+  },
+  {
+   "id": "marleys-monsters-freeze-pop-mold-set",
+   "type": "pop-molds",
+   "brand": "Marley's Monsters",
+   "line": "Freeze Pop Mold: Set of 4",
+   "uses": [
+    "Silicone freeze pop molds"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Lid material",
+    "Pigments in the coloured silicone",
+    "Silicone testing (no LFGB or French test named)"
+   ],
+   "facts": {
+    "main": "yes",
+    "accessory": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "accessory": [
+     "Lid material"
+    ],
+    "color": [
+     "Pigments in the coloured silicone"
+    ],
+    "silicone": [
+     "Silicone testing (no LFGB or French test named)"
+    ]
+   },
+   "quote": "4 silicone freeze pop molds that allow you to make delicious freeze pops for both children and adults!",
+   "note": "Four 3.4 oz (100 ml) tube molds with leak-proof lids, one each in purple, pink, turquoise and blue; frozen lying on their side. The page doesn’t name the maker.",
+   "products": [
+    {
+     "name": "Freeze Pop Mold: Set of 4",
+     "url": "https://www.marleysmonsters.com/products/freeze-pop-mold-set-of-4",
+     "store": "Marley's Monsters",
+     "price": "$16.00",
+     "ships_from": null
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-01",
+   "photos": [
+    {
+     "key": "marleys-monsters-freeze-pop-mold-set",
+     "src": "https://cdn.shopify.com/s/files/1/1523/4148/files/8661c8f4863059726eafd5784a077bd4c2260c81be3ffe88ffcd1ea5ef921a54.jpg?v=1779646954"
+    },
+    {
+     "key": "marleys-monsters-freeze-pop-mold-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/1523/4148/files/74978f7a312d2d16037bdcc43b25dcb5e5a97f1b451b50c4faaf9fbb08d8efaa.jpg?v=1779646960"
+    },
+    {
+     "key": "marleys-monsters-freeze-pop-mold-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/1523/4148/files/305ac7966c1465607952456b3ea8fdfc0accc3b85bc7ac0c161eb0ece5aa3251.jpg?v=1779646960"
+    },
+    {
+     "key": "marleys-monsters-freeze-pop-mold-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/1523/4148/files/90832c4b38e785214b35b54457a762efd1fef421dbea8ecbf22ef7af9e9fe0e4.jpg?v=1779646960"
+    },
+    {
+     "key": "marleys-monsters-freeze-pop-mold-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/1523/4148/files/5dfc97096caf42de2511368dae8ae873853aac9d5b38c0d39cf500a717254d54.jpg?v=1779646960"
+    }
+   ],
+   "img": "marleys-monsters-freeze-pop-mold-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/1523/4148/files/8661c8f4863059726eafd5784a077bd4c2260c81be3ffe88ffcd1ea5ef921a54.jpg?v=1779646954"
+  },
+  {
+   "id": "marleys-monsters-stainless-steel-ice-cube-tray",
+   "type": "ice-trays",
+   "brand": "Marley's Monsters",
+   "line": "Ice Cube Tray: Stainless Steel",
+   "uses": [
+    "18/8 stainless steel"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [],
+   "facts": {
+    "main": "yes"
+   },
+   "quote": "Crafted from premium 18/8 stainless steel, this durable ice cube tray eliminates single-use plastics",
+   "note": "Two-part tray with a centre lever that releases the cubes. The page doesn’t name the maker.",
+   "products": [
+    {
+     "name": "Ice Cube Tray: Stainless Steel",
+     "url": "https://www.marleysmonsters.com/products/ice-cube-tray-stainless-steel",
+     "store": "Marley's Monsters",
+     "price": "$42.00",
+     "ships_from": null
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-01",
+   "photos": [
+    {
+     "key": "marleys-monsters-stainless-steel-ice-cube-tray",
+     "src": "https://cdn.shopify.com/s/files/1/1523/4148/files/ice-cube-tray-stainless-steel-641941_5bc3ed77-6902-4897-be27-f2230bc29f31.png?v=1774283383"
+    },
+    {
+     "key": "marleys-monsters-stainless-steel-ice-cube-tray_2",
+     "src": "https://cdn.shopify.com/s/files/1/1523/4148/files/RSVP_Ice_Cube_Tray_in_use.png?v=1774283383"
+    },
+    {
+     "key": "marleys-monsters-stainless-steel-ice-cube-tray_3",
+     "src": "https://cdn.shopify.com/s/files/1/1523/4148/files/RSVP_Ice_Cube_Tray.png?v=1774283383"
+    }
+   ],
+   "img": "marleys-monsters-stainless-steel-ice-cube-tray",
+   "img_src": "https://cdn.shopify.com/s/files/1/1523/4148/files/ice-cube-tray-stainless-steel-641941_5bc3ed77-6902-4897-be27-f2230bc29f31.png?v=1774283383"
+  },
+  {
+   "id": "morepeas-chill-chew-freezer-teether",
+   "type": "teethers",
+   "brand": "morepeas",
+   "line": "Chill & Chew Freezer Teether",
+   "uses": [
+    "100% food-grade silicone"
+   ],
+   "free": [
+    "BPA, BPS, PVC and phthalates"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Pigments in the Blue and Gray colours",
+    "Silicone testing (no LFGB or French test named)"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments in the Blue and Gray colours"
+    ],
+    "silicone": [
+     "Silicone testing (no LFGB or French test named)"
+    ]
+   },
+   "age": {
+    "min_months": 3,
+    "text": "Recommended for ages 3 months+"
+   },
+   "quote": "Made from 100% food-grade silicone Dishwasher safe for easy cleaning Recommended for ages 3 months+",
+   "note": "Teether with smooth and textured surfaces, made to be chilled in the freezer. Made in China.",
+   "products": [
+    {
+     "name": "Chill & Chew Freezer Teether by morepeas",
+     "url": "https://pacifierkids.com/products/chill-chew-freezer-teether-by-morepeas",
+     "store": "Pacifier",
+     "price": "$11.99 (sale; was $14.99)",
+     "ships_from": "US",
+     "shipping": "$5.95 Flat Rate Shipping"
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-01",
+   "photos": [
+    {
+     "key": "morepeas-chill-chew-freezer-teether",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-11-17T105851.950.jpg?v=1794884344"
+    },
+    {
+     "key": "morepeas-chill-chew-freezer-teether_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/8132c78a4e7dc75a4d4c08db4b42993eba03db1aa126af0b8b418ea3d434ec7d.jpg?v=1794884350"
+    },
+    {
+     "key": "morepeas-chill-chew-freezer-teether_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/4990efdc5fa5ece3366ee89ee9961592e5a3c1939af870976948e40ac132fc21.jpg?v=1794884355"
+    },
+    {
+     "key": "morepeas-chill-chew-freezer-teether_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/d53443661e30ad5865e8506b133ce5f9fb1e661b31376512dc4211f97b4da478.jpg?v=1794884367"
+    },
+    {
+     "key": "morepeas-chill-chew-freezer-teether_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/1356fd69a32463969756707c87e898cb6925e01d1bdea87bd679febbec8182df.jpg?v=1794884345"
+    },
+    {
+     "key": "morepeas-chill-chew-freezer-teether_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/e7e08d0da6b65ba559506511ce3446eecc7683ab7ac04697a0621ad24ab32039.jpg?v=1794884361"
+    }
+   ],
+   "img": "morepeas-chill-chew-freezer-teether",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-11-17T105851.950.jpg?v=1794884344"
+  },
+  {
+   "id": "oli-carol-carrot-and-radish-spoons",
+   "type": "utensils",
+   "brand": "Oli & Carol",
+   "line": "Carrot and Radish Spoons",
+   "uses": [
+    "Hevea wood spoons"
+   ],
+   "free": [
+    "Phthalates",
+    "Plastic"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Pigments in the paint (“non-toxic, food-safe”, not named)",
+    "Finish or coating on the wood",
+    "Kind of wood, solid or layered"
+   ],
+   "facts": {
+    "main": "yes",
+    "melamine": "yes",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments in the paint (“non-toxic, food-safe”, not named)",
+     "Finish or coating on the wood"
+    ],
+    "wood": [
+     "Kind of wood, solid or layered"
+    ]
+   },
+   "age": {
+    "min_months": 6,
+    "text": "Recommended from 6 months and up"
+   },
+   "quote": "this set includes two spoons handcrafted from Hevea wood",
+   "note": "Two painted 5.5 in spoons shaped like a carrot and a radish (Ramona and Cathy). Made in China.",
+   "products": [
+    {
+     "name": "Carrot and Radish Spoons by Oli & Carol",
+     "url": "https://pacifierkids.com/products/carrot-and-radish-spoons-by-oli-carol",
+     "store": "Pacifier",
+     "price": "$15.99 (sale; was $19.99)",
+     "ships_from": "US",
+     "shipping": "$5.95 Flat Rate Shipping"
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-01",
+   "photos": [
+    {
+     "key": "oli-carol-carrot-and-radish-spoons",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-02-20T094438.631.jpg?v=1771551965"
+    },
+    {
+     "key": "oli-carol-carrot-and-radish-spoons_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/627ad1654442b4366f8bae2a496eec40ffde35d4a1e3ba9fee893f44ca2272d9.jpg?v=1771551965"
+    },
+    {
+     "key": "oli-carol-carrot-and-radish-spoons_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/ce60d79809d8e1cca7b8ed6d32438a6856b992c164a41030bba2aa1791a9492b.jpg?v=1771551965"
+    },
+    {
+     "key": "oli-carol-carrot-and-radish-spoons_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/610643946c06e22ccc2d3bcb5607f8551884304d73271effbb395a88ba378bfb.jpg?v=1771551965"
+    },
+    {
+     "key": "oli-carol-carrot-and-radish-spoons_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/038134fa35ddec8b63c2a9bb36b12ffa9e27c8156f45fc97205589d940a43599.jpg?v=1771551965"
+    },
+    {
+     "key": "oli-carol-carrot-and-radish-spoons_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/fbc12e8056faef88da6d101682faa05aead8f18041e4ec79e0e7269508822980.jpg?v=1771551965"
+    }
+   ],
+   "img": "oli-carol-carrot-and-radish-spoons",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-02-20T094438.631.jpg?v=1771551965"
+  },
+  {
+   "id": "oli-carol-kendall-the-kale-teether",
+   "type": "teethers",
+   "brand": "Oli & Carol",
+   "line": "Kendall the Kale Teether",
+   "uses": [
+    "100% natural latex from Hevea trees"
+   ],
+   "free": [
+    "BPA, PVC, phthalates and nitrosamines"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Hand-painted dyes (“natural food-graded”, not named)"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "yes",
+    "color": "unknown",
+    "rubber": "yes"
+   },
+   "unstated": {
+    "color": [
+     "Hand-painted dyes (“natural food-graded”, not named)"
+    ]
+   },
+   "contains": [
+    "latex"
+   ],
+   "quote": "Made from 100% natural latex taken from Hevea Malaysian trees",
+   "note": "Kale-shaped teether and bath toy made with no holes; hand painted. Designed in Barcelona, made in Morocco.",
+   "products": [
+    {
+     "name": "Kendall the Kale Teether by Oli & Carol",
+     "url": "https://pacifierkids.com/products/kendallthekaleteetherbyolicarol",
+     "store": "Pacifier",
+     "price": "$17.59 (sale; was $21.99)",
+     "ships_from": "US",
+     "shipping": "$5.95 Flat Rate Shipping"
+    }
+   ],
+   "standards": [],
+   "read": "2026-12-01",
+   "photos": [
+    {
+     "key": "oli-carol-kendall-the-kale-teether",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/81S9bvZ9nQL._SL1500.jpg?v=1625527838"
+    },
+    {
+     "key": "oli-carol-kendall-the-kale-teether_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/kendall-the-kale.jpg?v=1625527838"
+    },
+    {
+     "key": "oli-carol-kendall-the-kale-teether_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/kendall-the-kale_ebeeafd9-9a22-4784-9f56-e091bc13af73.jpg?v=1625527838"
+    },
+    {
+     "key": "oli-carol-kendall-the-kale-teether_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/L-KENDALL_THE_KALE_UNIT_4_19.jpg?v=1625527838"
+    }
+   ],
+   "img": "oli-carol-kendall-the-kale-teether",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/products/81S9bvZ9nQL._SL1500.jpg?v=1625527838"
+  },
+  {
+   "id": "onyx-stainless-steel-popsicle-mold-set",
+   "type": "pop-molds",
+   "brand": "Onyx Containers",
+   "line": "Stainless Steel Popsicle Mold Set",
+   "uses": [
+    "18/8 stainless steel molds, lids and stand",
+    "Removable silicone rings",
+    "Reusable bamboo popsicle sticks"
+   ],
+   "free": [
+    "Plastic"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Silicone testing (no LFGB or French test named)"
+   ],
+   "facts": {
+    "main": "yes",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "silicone": [
+     "Silicone testing (no LFGB or French test named)"
+    ]
+   },
+   "quote": "Make plastic free popsicles for pennies! Made from 18/8 stainless steel",
+   "note": "Six molds with lids, a stand, 12 silicone rings that hold the sticks straight and 24 bamboo sticks; one pop can be taken out and refilled at a time. The page says “Made by Onyx Containers.” Sold by Marley’s Monsters as a Single or Double set.",
+   "products": [
+    {
+     "name": "Popsicle Mold Set: Stainless Steel (Single)",
+     "url": "https://www.marleysmonsters.com/products/popsicle-mold-set-stainless-steel",
+     "store": "Marley's Monsters",
+     "price": "$45.00",
+     "ships_from": null
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-01",
+   "photos": [
+    {
+     "key": "onyx-stainless-steel-popsicle-mold-set",
+     "src": "https://cdn.shopify.com/s/files/1/1523/4148/products/popsicle-mold-set-stainless-steel-307117.jpg?v=1697850799"
+    },
+    {
+     "key": "onyx-stainless-steel-popsicle-mold-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/1523/4148/products/popsicle-mold-set-stainless-steel-991368.jpg?v=1697850800"
+    },
+    {
+     "key": "onyx-stainless-steel-popsicle-mold-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/1523/4148/products/popsicle-mold-set-stainless-steel-264155.jpg?v=1697850800"
+    },
+    {
+     "key": "onyx-stainless-steel-popsicle-mold-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/1523/4148/products/popsicle-mold-set-stainless-steel-737822.jpg?v=1697850800"
+    },
+    {
+     "key": "onyx-stainless-steel-popsicle-mold-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/1523/4148/products/popsicle-mold-set-stainless-steel-301474.jpg?v=1697850800"
+    },
+    {
+     "key": "onyx-stainless-steel-popsicle-mold-set_6",
+     "src": "https://cdn.shopify.com/s/files/1/1523/4148/products/popsicle-mold-set-stainless-steel-720280.jpg?v=1697850800"
+    },
+    {
+     "key": "onyx-stainless-steel-popsicle-mold-set_7",
+     "src": "https://cdn.shopify.com/s/files/1/1523/4148/files/Screenshot_2026-09-02_at_2.27.43_PM.png?v=1788384588"
+    }
+   ],
+   "img": "onyx-stainless-steel-popsicle-mold-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/1523/4148/products/popsicle-mold-set-stainless-steel-307117.jpg?v=1697850799"
+  },
+  {
+   "id": "rsvp-stainless-steel-ice-cube-tray",
+   "type": "ice-trays",
+   "brand": "RSVP",
+   "line": "Stainless Steel Ice Cube Tray",
+   "uses": [
+    "18-8 stainless steel"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [],
+   "facts": {
+    "main": "yes"
+   },
+   "quote": "Materials: 18-8 Stainless Steel",
+   "note": "Tray with a lift lever that makes six cubes of about 1.5 x 2 x 2 in; 7.25 x 5 x 2.5 in. Place of origin China. Sold out at the Milk Street store when read.",
+   "products": [
+    {
+     "name": "RSVP Stainless Steel Ice Cube Tray",
+     "url": "https://store.177milkstreet.com/products/rsvp-stainless-steel-ice-cube-tray-large",
+     "store": "Milk Street Store",
+     "price": "$35.95 (sold out when read)",
+     "ships_from": null
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-01",
+   "photos": [
+    {
+     "key": "rsvp-stainless-steel-ice-cube-tray",
+     "src": "https://cdn.shopify.com/s/files/1/0099/5868/6777/files/rsvp-stainless-steel-ice-cube-tray-large-equipment-rsvp-149471.webp?v=1776186186"
+    },
+    {
+     "key": "rsvp-stainless-steel-ice-cube-tray_2",
+     "src": "https://cdn.shopify.com/s/files/1/0099/5868/6777/files/rsvp-stainless-steel-ice-cube-tray-large-equipment-rsvp-276433.jpg?v=1777649475"
+    },
+    {
+     "key": "rsvp-stainless-steel-ice-cube-tray_3",
+     "src": "https://cdn.shopify.com/s/files/1/0099/5868/6777/files/rsvp-stainless-steel-ice-cube-tray-large-equipment-rsvp-200168.webp?v=1776186188"
+    },
+    {
+     "key": "rsvp-stainless-steel-ice-cube-tray_4",
+     "src": "https://cdn.shopify.com/s/files/1/0099/5868/6777/files/rsvp-stainless-steel-ice-cube-tray-large-equipment-rsvp-450017.webp?v=1776186190"
+    },
+    {
+     "key": "rsvp-stainless-steel-ice-cube-tray_5",
+     "src": "https://cdn.shopify.com/s/files/1/0099/5868/6777/files/rsvp-stainless-steel-ice-cube-tray-large-equipment-rsvp-353656.webp?v=1776186192"
+    },
+    {
+     "key": "rsvp-stainless-steel-ice-cube-tray_6",
+     "src": "https://cdn.shopify.com/s/files/1/0099/5868/6777/files/rsvp-stainless-steel-ice-cube-tray-large-equipment-rsvp-687213.webp?v=1776186183"
+    }
+   ],
+   "img": "rsvp-stainless-steel-ice-cube-tray",
+   "img_src": "https://cdn.shopify.com/s/files/1/0099/5868/6777/files/rsvp-stainless-steel-ice-cube-tray-large-equipment-rsvp-149471.webp?v=1776186186"
+  },
+  {
+   "id": "tovolo-pop-molds-with-tray",
+   "type": "pop-molds",
+   "brand": "Tovolo",
+   "line": "Pop Molds with Tray",
+   "uses": [],
+   "free": [],
+   "outside": [
+    "BPA-free nylon"
+   ],
+   "unconfirmed": [
+    "Pigments"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments"
+    ]
+   },
+   "quote": "Materials: BPA-free nylon.",
+   "note": "Six 3.4 fl oz pop molds with fill lines, lids and sticks, held upright in a slimline tray. All three styles (Groovy Classic, Groovy Modern, Wavy) were sold out when read.",
+   "products": [
+    {
+     "name": "Pop Molds with Tray",
+     "url": "https://www.tovolo.com/products/pop-molds-w-tray",
+     "store": "Tovolo",
+     "price": "$14.99 (sold out when read)",
+     "ships_from": null,
+     "shipping": "Free shipping on orders of $40 or more"
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-01",
+   "photos": [
+    {
+     "key": "tovolo-pop-molds-with-tray",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22076-502_03_Groovy-Pop-Mold_new.jpg?v=1794428000"
+    },
+    {
+     "key": "tovolo-pop-molds-with-tray_2",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22076-502_02_Groovy-Pop-Mold_LIFESTYLE-01_1a_a866594b-9432-4c46-9c6e-09d6f5874078.jpg?v=1794425371"
+    },
+    {
+     "key": "tovolo-pop-molds-with-tray_3",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22076-502_01_Groovy-Pop-Mold_SILO-02.png?v=1792258419"
+    },
+    {
+     "key": "tovolo-pop-molds-with-tray_4",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-34518_01_Gem-Pop-Mold_SILO-01_4.jpg?v=1793637195"
+    },
+    {
+     "key": "tovolo-pop-molds-with-tray_5",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22076-502_03_Groovy-Pop-Mold_INFO.jpg?v=1792258419"
+    },
+    {
+     "key": "tovolo-pop-molds-with-tray_6",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22075-400_02_Modern-Pop-Mold_LIFESTYLE-01.jpg?v=1792258419"
+    }
+   ],
+   "img": "tovolo-pop-molds-with-tray",
+   "img_src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22076-502_03_Groovy-Pop-Mold_new.jpg?v=1794428000"
   }
  ]
 }
