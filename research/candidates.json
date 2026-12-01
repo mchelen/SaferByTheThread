@@ -34087,7 +34087,8 @@
    "type": "pop-molds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "tovolo-pop-molds-with-tray"
   },
   {
    "url": "https://www.tovolo.com/products/silicone-utensil-set-of-6",
@@ -90264,7 +90265,8 @@
    "type": "pop-molds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate of mushie-toddler-ice-pop-tray (Mushie product resold by The Baby Penguin)"
   },
   {
    "url": "https://thebabypenguin.com/products/muslin-cotton-washcloth",
@@ -120851,7 +120853,8 @@
    "type": "teethers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "unavailable"
+   "status": "listed",
+   "listing": "loulou-lollipop-wild-teether"
   },
   {
    "url": "https://pacifierkids.com/products/pacifier-clip-teether-set-moose-by-loulou-lollipop",
@@ -210382,7 +210385,8 @@
    "type": "teethers",
    "source": "watchlist",
    "first_seen": "2026-11-17",
-   "status": "unavailable"
+   "status": "listed",
+   "listing": "morepeas-chill-chew-freezer-teether"
   },
   {
    "url": "https://pacifierkids.com/products/when-winter-comes-board-book",
