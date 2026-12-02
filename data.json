@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -57271,6 +57271,1235 @@
    ],
    "img": "tovolo-pop-molds-with-tray",
    "img_src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22076-502_03_Groovy-Pop-Mold_new.jpg?v=1794428000"
+  },
+  {
+   "id": "camden-rose-organic-cotton-sherpa-bunny",
+   "type": "animals",
+   "brand": "Camden Rose",
+   "line": "Organic Cotton Sherpa Bunny",
+   "uses": [
+    "100% organic cotton Sherpa"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Stuffing",
+    "Thread",
+    "Eyes and nose"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "color": "unknown",
+    "organic": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Stuffing"
+    ],
+    "parts": [
+     "Thread",
+     "Eyes and nose"
+    ],
+    "color": [
+     "Eyes and nose"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "quote": "Materials: 100% organic cotton Sherpa Made in the USA",
+   "note": "Sitting bunny, hand sewn in the USA.",
+   "products": [
+    {
+     "name": "Organic Cotton Sherpa Bunny",
+     "url": "https://camdenrose.com/products/organic-cotton-sherpa-bunny",
+     "store": "Camden Rose",
+     "ships_from": "US",
+     "shipping": "Free Standard Domestic Shipping on orders over $150 to contiguous US",
+     "price": "$31.99"
+    }
+   ],
+   "read": "2026-12-02",
+   "photos": [
+    {
+     "key": "camden-rose-organic-cotton-sherpa-bunny",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/3921-bunny-3336.jpg?v=1769182725"
+    },
+    {
+     "key": "camden-rose-organic-cotton-sherpa-bunny_2",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/3921-bunny-3337.jpg?v=1769182725"
+    },
+    {
+     "key": "camden-rose-organic-cotton-sherpa-bunny_3",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/3921-bunny-3338.jpg?v=1769182725"
+    }
+   ],
+   "img": "camden-rose-organic-cotton-sherpa-bunny",
+   "img_src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/3921-bunny-3336.jpg?v=1769182725"
+  },
+  {
+   "id": "camden-rose-wooden-train-set",
+   "type": "cars",
+   "brand": "Camden Rose",
+   "line": "Wooden Train Set (engine, cars, caboose and 4 peg people)",
+   "uses": [
+    "Cherry, walnut and birch hardwoods",
+    "Wooden coupler pegs",
+    "Beeswax polish finish"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Glue"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "yes",
+    "color": "yes",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Glue"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "age": {
+    "min_months": 36,
+    "text": "Recommended for Ages: 3 and up"
+   },
+   "quote": "Materials: Cherry, walnut, and birch hardwoods Finish: Three BEEautiful Bees All Natural Beeswax Polish",
+   "note": "Five-piece train, 28 in long, with a removable mini car and four peg people; made in the USA.",
+   "products": [
+    {
+     "name": "Wooden Train Set",
+     "url": "https://camdenrose.com/products/wooden-train-set",
+     "store": "Camden Rose",
+     "ships_from": "US",
+     "shipping": "Free Standard Domestic Shipping on orders over $150 to contiguous US",
+     "price": "$90.00"
+    }
+   ],
+   "read": "2026-12-02",
+   "photos": [
+    {
+     "key": "camden-rose-wooden-train-set",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/3022-5piece-4122.jpg?v=1790865397"
+    },
+    {
+     "key": "camden-rose-wooden-train-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/3022-5piece-4123.jpg?v=1790865397"
+    },
+    {
+     "key": "camden-rose-wooden-train-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/3022-5piece-4124.jpg?v=1790865397"
+    },
+    {
+     "key": "camden-rose-wooden-train-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/3022-5piece-4125.jpg?v=1790865397"
+    },
+    {
+     "key": "camden-rose-wooden-train-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/3022-5piece-4126.jpg?v=1790865397"
+    },
+    {
+     "key": "camden-rose-wooden-train-set_6",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/3022-5piece-4127.jpg?v=1790865397"
+    }
+   ],
+   "img": "camden-rose-wooden-train-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/3022-5piece-4122.jpg?v=1790865397"
+  },
+  {
+   "id": "cuddle-kind-my-first-baby",
+   "type": "dolls",
+   "brand": "Cuddle + Kind",
+   "line": "My First Baby hand-knit doll",
+   "uses": [
+    "100% natural cotton yarn, hand knit"
+   ],
+   "free": [],
+   "outside": [
+    "Polyfill stuffing"
+   ],
+   "unconfirmed": [
+    "Fibre of the polyfill",
+    "Dyes in the yarn",
+    "Embroidery thread"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes in the yarn"
+    ],
+    "parts": [
+     "Embroidery thread"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "oeko-tex"
+   ],
+   "age": {
+    "min_months": 0,
+    "text": "Safety certified 0+"
+   },
+   "quote": "Hand knit with premium 100% natural cotton yarn Stuffed with hypoallergenic polyfill to be the ideal cuddle weight",
+   "note": "Hand-knit baby doll, about 14 in, made in Peru; the page says \"Recommended for babies approaching 1 year old\". Sold out at Pacifier when read.",
+   "products": [
+    {
+     "name": "My First Baby - Rose by Cuddle + Kind",
+     "url": "https://pacifierkids.com/products/my-first-baby-rose-by-cuddle-kind",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate ground shipping",
+     "price": "$84.00 (sold out when read)"
+    }
+   ],
+   "read": "2026-12-02",
+   "photos": [
+    {
+     "key": "cuddle-kind-my-first-baby",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-29T203204.152.jpg?v=1791325764"
+    },
+    {
+     "key": "cuddle-kind-my-first-baby_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/02MyFirstBaby-Rose.jpg?v=1790685136"
+    },
+    {
+     "key": "cuddle-kind-my-first-baby_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/03MyFirstBaby-Rose.jpg?v=1790685145"
+    },
+    {
+     "key": "cuddle-kind-my-first-baby_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/04MyFirstBaby-Rose.jpg?v=1790685152"
+    },
+    {
+     "key": "cuddle-kind-my-first-baby_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/05MyFirstBaby-Rose.jpg?v=1790685158"
+    },
+    {
+     "key": "cuddle-kind-my-first-baby_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/06MyFirstBaby-Rose.jpg?v=1790685166"
+    },
+    {
+     "key": "cuddle-kind-my-first-baby_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/08MyFirstBaby-Rose.jpg?v=1790685171"
+    },
+    {
+     "key": "cuddle-kind-my-first-baby_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/09MyFirstBaby-Rose.jpg?v=1790685177"
+    },
+    {
+     "key": "cuddle-kind-my-first-baby_9",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/10MyFirstBaby-Rose.jpg?v=1790685183"
+    }
+   ],
+   "img": "cuddle-kind-my-first-baby",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-29T203204.152.jpg?v=1791325764"
+  },
+  {
+   "id": "delta-beautyrest-cooling-crib-mattress-protector",
+   "type": "protectors",
+   "brand": "Delta Children",
+   "line": "Beautyrest Cooling Crib Mattress Protector",
+   "uses": [],
+   "free": [
+    "VOCs",
+    "Chemical flame retardants"
+   ],
+   "outside": [
+    "Stain-resistant fabric",
+    "Antimicrobial odor-control treatment"
+   ],
+   "unconfirmed": [
+    "Fibre of the cool-to-the-touch fabric",
+    "Material of the waterproof backing",
+    "Elastic edges"
+   ],
+   "facts": {
+    "main": "unknown",
+    "finish": "no",
+    "flame": "yes",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Fibre of the cool-to-the-touch fabric",
+     "Material of the waterproof backing"
+    ],
+    "parts": [
+     "Elastic edges"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "oeko-tex"
+   ],
+   "quote": "Made without VOCs or chemical flame retardants, this non-toxic crib mattress protector is OEKO-TEX STANDARD 100 certified",
+   "note": "Fitted protector for standard crib and toddler mattresses, 52 x 28 in. Delta ships only to the contiguous 48 states.",
+   "products": [
+    {
+     "name": "Beautyrest Cooling Crib Mattress Protector",
+     "url": "https://www.deltachildren.com/products/cooling-crib-mattress-protector",
+     "store": "Delta Children",
+     "price": "$49.99",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-02",
+   "photos": [
+    {
+     "key": "delta-beautyrest-cooling-crib-mattress-protector",
+     "src": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/B44000-0001BeautyrestCooling9.jpg?v=1785772153"
+    },
+    {
+     "key": "delta-beautyrest-cooling-crib-mattress-protector_2",
+     "src": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/B44000-0001BeautyrestCoolingCover2.jpg?v=1785772153"
+    },
+    {
+     "key": "delta-beautyrest-cooling-crib-mattress-protector_3",
+     "src": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/B44000-0001BeautyrestCooling3.jpg?v=1785772152"
+    },
+    {
+     "key": "delta-beautyrest-cooling-crib-mattress-protector_4",
+     "src": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/B44000-0001BeautyrestCooling5.jpg?v=1785772153"
+    },
+    {
+     "key": "delta-beautyrest-cooling-crib-mattress-protector_5",
+     "src": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/B44000-0001BeautyrestCooling7.jpg?v=1785772152"
+    },
+    {
+     "key": "delta-beautyrest-cooling-crib-mattress-protector_6",
+     "src": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/B44000-0001BeautyrestCooling4.jpg?v=1785772152"
+    },
+    {
+     "key": "delta-beautyrest-cooling-crib-mattress-protector_7",
+     "src": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/B44000-0001BeautyrestCooling8.jpg?v=1785772152"
+    },
+    {
+     "key": "delta-beautyrest-cooling-crib-mattress-protector_8",
+     "src": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/B44000-0001BeautyrestCooling9x.jpg?v=1785772262"
+    },
+    {
+     "key": "delta-beautyrest-cooling-crib-mattress-protector_9",
+     "src": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/B44000-0001-NO_CoolingBR_White_Silo_07_86027289-515d-4397-adfa-c8f3b1a5f636.jpg?v=1785869287"
+    },
+    {
+     "key": "delta-beautyrest-cooling-crib-mattress-protector_10",
+     "src": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/B44000-0001-NO_CoolingBR_White_Silo_107.jpg?v=1785869319"
+    }
+   ],
+   "img": "delta-beautyrest-cooling-crib-mattress-protector",
+   "img_src": "https://cdn.shopify.com/s/files/1/0522/6912/1736/files/B44000-0001BeautyrestCooling9.jpg?v=1785772153"
+  },
+  {
+   "id": "disana-wool-baby-shoes",
+   "type": "shoes",
+   "brand": "Disana",
+   "line": "Wool Baby Shoes (boiled wool booties)",
+   "uses": [
+    "Organic boiled wool foot section"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Fibre of the elasticated knitted cuff",
+    "Elastic in the cuff",
+    "Dyes",
+    "Thread"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "color": "unknown",
+    "wool": "unknown",
+    "organic": "yes"
+   },
+   "unstated": {
+    "main": [
+     "Fibre of the elasticated knitted cuff"
+    ],
+    "parts": [
+     "Elastic in the cuff",
+     "Thread"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "organic-unnamed"
+   ],
+   "age": {
+    "min_months": 0,
+    "max_months": 6,
+    "text": "Sizes 0-3 months and 3-6 months"
+   },
+   "quote": "The foot section is made entirely from soft Disana boiled wool fabric. The shaft is an extra high, elasticated knitted cuff.",
+   "note": "Raw material from Argentina, spun in Europe, made by Disana in Germany; read at Green Mountain Diapers.",
+   "products": [
+    {
+     "name": "Disana Wool Baby Shoes",
+     "url": "https://www.greenmountaindiapers.com/products/disana-baby-shoes",
+     "store": "Green Mountain Diapers",
+     "price": "$32.95",
+     "ships_from": "US",
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2026-12-02",
+   "photos": [
+    {
+     "key": "disana-wool-baby-shoes",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/disana-shoes-eucalyptus.jpg?v=1760736195"
+    },
+    {
+     "key": "disana-wool-baby-shoes_2",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/disanashoesall2048_d7791bca-ce62-422c-9763-2bbd68e89b8b.jpg?v=1760736195"
+    },
+    {
+     "key": "disana-wool-baby-shoes_3",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/shoesindigo.jpg?v=1760736195"
+    },
+    {
+     "key": "disana-wool-baby-shoes_4",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/39201_Boiled_Wool_Shoeschart.jpg?v=1760736195"
+    }
+   ],
+   "img": "disana-wool-baby-shoes",
+   "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/files/disana-shoes-eucalyptus.jpg?v=1760736195"
+  },
+  {
+   "id": "egmont-toys-push-along-goose",
+   "type": "push",
+   "brand": "Egmont Toys",
+   "line": "Push Along Goose",
+   "uses": [
+    "Natural rubber feet",
+    "Solid wood wheels"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Material of the goose body",
+    "Material of the two-piece push stick",
+    "Wood species",
+    "Paint or finish"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "wood": "unknown",
+    "rubber": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the goose body",
+     "Material of the two-piece push stick"
+    ],
+    "color": [
+     "Paint or finish"
+    ],
+    "wood": [
+     "Material of the two-piece push stick"
+    ]
+   },
+   "contains": [
+    "latex"
+   ],
+   "standards": [],
+   "age": {
+    "min_months": 12,
+    "text": "Recommended for ages 12 months+"
+   },
+   "quote": "his natural rubber feet flap against the floor with each rotation of the wheels! Solid wood wheels make it easy to push",
+   "note": "Push toy whose feet flap as it rolls; 26.4 in tall, the stick comes apart in two pieces. Made in China. Sold out at Pacifier when read.",
+   "products": [
+    {
+     "name": "Push Along Goose Toy by Egmont",
+     "url": "https://pacifierkids.com/products/push-along-goose-toy-by-egmont",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate ground shipping",
+     "price": "$45.99 (sold out when read)"
+    }
+   ],
+   "read": "2026-12-02",
+   "photos": [
+    {
+     "key": "egmont-toys-push-along-goose",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground-2026-08-24T145704.940.jpg?v=1787585247"
+    }
+   ],
+   "img": "egmont-toys-push-along-goose",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground-2026-08-24T145704.940.jpg?v=1787585247"
+  },
+  {
+   "id": "frigg-daisy-natural-rubber-pacifier",
+   "type": "pacifiers",
+   "brand": "FRIGG",
+   "line": "Daisy Natural Rubber Pacifier 2-Pack",
+   "uses": [
+    "Natural rubber latex nipple"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Material of the daisy-shaped shield",
+    "Material of the security handle",
+    "Pigments in the shield"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "color": "unknown",
+    "rubber": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the daisy-shaped shield"
+    ],
+    "parts": [
+     "Material of the security handle"
+    ],
+    "color": [
+     "Pigments in the shield"
+    ]
+   },
+   "contains": [
+    "latex"
+   ],
+   "standards": [],
+   "age": {
+    "min_months": 0,
+    "max_months": 18,
+    "text": "0-6 months and 6-18 months sizes"
+   },
+   "quote": "designed and made in Denmark for your baby's comfort and safety with a natural rubber latex nipple and patented Click-Lock® system",
+   "note": "Two pacifiers with a daisy-shaped shield, air holes and a handle; made in Denmark by FRIGG, read at The Baby Penguin.",
+   "products": [
+    {
+     "name": "FRIGG Daisy Natural Rubber Pacifier 2-Pack",
+     "url": "https://thebabypenguin.com/products/frigg-daisy-natural-rubber-pacifier-2-pack",
+     "store": "The Baby Penguin",
+     "price": "$14.99",
+     "ships_from": "US",
+     "shipping": "Free standard shipping on orders of $50 or more within the contiguous United States"
+    }
+   ],
+   "read": "2026-12-02",
+   "photos": [
+    {
+     "key": "frigg-daisy-natural-rubber-pacifier",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/FRIGG-Daisy-Natural-Rubber-Pacifier-2-Pack-Mushie-126830643.jpg?v=1769140088"
+    },
+    {
+     "key": "frigg-daisy-natural-rubber-pacifier_2",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/FRIGG-Daisy-Natural-Rubber-Pacifier-2-Pack-Mushie-126830842.jpg?v=1769140091"
+    },
+    {
+     "key": "frigg-daisy-natural-rubber-pacifier_3",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/FRIGG-Daisy-Natural-Rubber-Pacifier-2-Pack-Mushie-126830922.jpg?v=1769140092"
+    },
+    {
+     "key": "frigg-daisy-natural-rubber-pacifier_4",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/FRIGG-Daisy-Natural-Rubber-Pacifier-2-Pack-Mushie-126831068.jpg?v=1769140094"
+    },
+    {
+     "key": "frigg-daisy-natural-rubber-pacifier_5",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/FRIGG-Daisy-Natural-Rubber-Pacifier-2-Pack-Mushie-126831133.jpg?v=1769140094"
+    },
+    {
+     "key": "frigg-daisy-natural-rubber-pacifier_6",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/FRIGG-Daisy-Natural-Rubber-Pacifier-2-Pack-Mushie-126831248.jpg?v=1769140097"
+    },
+    {
+     "key": "frigg-daisy-natural-rubber-pacifier_7",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/FRIGG-Daisy-Natural-Rubber-Pacifier-2-Pack-Mushie-126831386.jpg?v=1769140097"
+    },
+    {
+     "key": "frigg-daisy-natural-rubber-pacifier_8",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/FRIGG-Daisy-Natural-Rubber-Pacifier-2-Pack-Mushie-126831433.jpg?v=1769140102"
+    },
+    {
+     "key": "frigg-daisy-natural-rubber-pacifier_9",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/FRIGG-Daisy-Natural-Rubber-Pacifier-2-Pack-Mushie-126831557.jpg?v=1769140101"
+    },
+    {
+     "key": "frigg-daisy-natural-rubber-pacifier_10",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/FRIGG-Daisy-Natural-Rubber-Pacifier-2-Pack-Mushie-126831695.jpg?v=1769140104"
+    }
+   ],
+   "img": "frigg-daisy-natural-rubber-pacifier",
+   "img_src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/FRIGG-Daisy-Natural-Rubber-Pacifier-2-Pack-Mushie-126830643.jpg?v=1769140088"
+  },
+  {
+   "id": "hevea-keeper-case",
+   "type": "pacifiers",
+   "brand": "HEVEA",
+   "line": "Keeper Case (pacifier and nipple case)",
+   "uses": [
+    "100% natural rubber case"
+   ],
+   "free": [
+    "Plastic"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Pigments in the colours"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "yes",
+    "color": "unknown",
+    "rubber": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments in the colours"
+    ]
+   },
+   "contains": [
+    "latex"
+   ],
+   "standards": [],
+   "quote": "Made from 100% natural rubber from the Hevea brasiliensis tree, this plastic-free storage accessory features an integrated loop",
+   "note": "Case with a loop that holds one HEVEA wide-neck bottle nipple or up to two pacifiers.",
+   "products": [
+    {
+     "name": "Keeper Case",
+     "url": "https://us.heveaplanet.com/products/keeper-case",
+     "store": "HEVEA Planet USA",
+     "price": "$17.95",
+     "ships_from": null
+    }
+   ],
+   "read": "2026-12-02",
+   "photos": [
+    {
+     "key": "hevea-keeper-case",
+     "src": "https://cdn.shopify.com/s/files/1/1027/0038/4590/files/HEVEA_Product_Pacifier-Keeper-case_Sandy-nude_5710087436313_1.jpg?v=1777032652"
+    },
+    {
+     "key": "hevea-keeper-case_2",
+     "src": "https://cdn.shopify.com/s/files/1/1027/0038/4590/files/P1013_Sandy_Nude-3.jpg?v=1777032651"
+    },
+    {
+     "key": "hevea-keeper-case_3",
+     "src": "https://cdn.shopify.com/s/files/1/1027/0038/4590/files/HEVEA_Product_Pacifier-Keeper-case_Moss-green_5710087436511_1.jpg?v=1777032652"
+    },
+    {
+     "key": "hevea-keeper-case_4",
+     "src": "https://cdn.shopify.com/s/files/1/1027/0038/4590/files/HEVEA_Product_Pacifier-Keeper-case_Tan-beige_wPackaging_5710087436412.jpg?v=1777032652"
+    },
+    {
+     "key": "hevea-keeper-case_5",
+     "src": "https://cdn.shopify.com/s/files/1/1027/0038/4590/files/P1013_Tan_Beige-4.jpg?v=1777032653"
+    },
+    {
+     "key": "hevea-keeper-case_6",
+     "src": "https://cdn.shopify.com/s/files/1/1027/0038/4590/files/P1013_Sandy_Nude_4.jpg?v=1777032653"
+    },
+    {
+     "key": "hevea-keeper-case_7",
+     "src": "https://cdn.shopify.com/s/files/1/1027/0038/4590/files/P1013_Tan_Beige-5.jpg?v=1777032653"
+    }
+   ],
+   "img": "hevea-keeper-case",
+   "img_src": "https://cdn.shopify.com/s/files/1/1027/0038/4590/files/HEVEA_Product_Pacifier-Keeper-case_Sandy-nude_5710087436313_1.jpg?v=1777032652"
+  },
+  {
+   "id": "konges-slojd-glitter-bouncing-ball-set",
+   "type": "balls",
+   "brand": "Konges Sløjd",
+   "line": "Glitter Bouncing Ball Set (Bunny & Panda)",
+   "uses": [
+    "Rubber ball"
+   ],
+   "free": [],
+   "outside": [
+    "PVC figures inside",
+    "PET glitter"
+   ],
+   "unconfirmed": [
+    "Whether the rubber is natural or synthetic"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "no",
+    "rubber": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Whether the rubber is natural or synthetic"
+    ],
+    "rubber": [
+     "Whether the rubber is natural or synthetic"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "age": {
+    "min_months": 36,
+    "text": "Age: 3y+"
+   },
+   "quote": "Materials: Ball: rubber Figure: PVC Glitter: PET Age: 3y+",
+   "note": "Two clear bouncing balls with a 3D figure and glitter inside; read at Odin Parker, out of stock when read.",
+   "products": [
+    {
+     "name": "Konges Sloejd Glitter Bouncing Ball Set - Bunny & Panda",
+     "url": "https://odinparker.com/products/konges-sloejd-glitter-bouncing-ball-set-bunny-panda-1",
+     "store": "Odin Parker",
+     "price": "$14.00 (out of stock when read)",
+     "ships_from": null
+    }
+   ],
+   "read": "2026-12-02",
+   "photos": [
+    {
+     "key": "konges-slojd-glitter-bouncing-ball-set",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/Unknown_90da7d89-a2b1-4a85-bc6a-0036bb346fd5.jpg?v=1792106892"
+    },
+    {
+     "key": "konges-slojd-glitter-bouncing-ball-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/unnamed-2026-07-31T074319.153_d6236179-7585-42b4-9566-b084cf8a6248.jpg?v=1785509059"
+    }
+   ],
+   "img": "konges-slojd-glitter-bouncing-ball-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/Unknown_90da7d89-a2b1-4a85-bc6a-0036bb346fd5.jpg?v=1792106892"
+  },
+  {
+   "id": "mushie-lunchbox",
+   "type": "food-storage",
+   "brand": "Mushie",
+   "line": "Lunchbox with fork and spoon",
+   "uses": [],
+   "free": [
+    "BPA",
+    "BPS",
+    "PVC",
+    "Phthalates"
+   ],
+   "outside": [
+    "100% food grade PP plastic box, lid, divider, fork and spoon"
+   ],
+   "unconfirmed": [
+    "Seal of the lid",
+    "Pigments"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "us-toy"
+   ],
+   "age": {
+    "min_months": 12,
+    "text": "Recommended age: 1 year+"
+   },
+   "quote": "1 lunchbox, 1 lid, 1 divider, 1 spoon, 1 fork - 100% high-quality food grade PP plastic - Free of BPA, BPS, PVC and phthalates",
+   "note": "16.9 oz lunchbox with compartments; made in Denmark. The page says \"Third-party tested to meet CPSIA, ASTM, and Prop 65 standards\".",
+   "products": [
+    {
+     "name": "Lunchbox",
+     "url": "https://mushie.com/products/lunchbox",
+     "store": "Mushie",
+     "ships_from": null,
+     "shipping": "Free Shipping for US orders $75+",
+     "price": "$26.00"
+    }
+   ],
+   "read": "2026-12-02",
+   "photos": [
+    {
+     "key": "mushie-lunchbox",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Ivory_Lunchbox_Flat_c9f73ad5-5130-42b1-b6a4-f3cbd0a1412c.jpg?v=1755276384"
+    },
+    {
+     "key": "mushie-lunchbox_2",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/lunchbox.infographic.jpg?v=1755276439"
+    },
+    {
+     "key": "mushie-lunchbox_3",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/products/SHOOT_BIG_FLATLAYS-48.jpg?v=1755276439"
+    },
+    {
+     "key": "mushie-lunchbox_4",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/marmar-clothes_2girls-59.jpg?v=1780686384"
+    },
+    {
+     "key": "mushie-lunchbox_5",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/mushie-7.jpg?v=1771366290"
+    },
+    {
+     "key": "mushie-lunchbox_6",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Flat_lays_lastseptember.jpg?v=1780686384"
+    },
+    {
+     "key": "mushie-lunchbox_7",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/products/F_love_val-47.jpg?v=1771366290"
+    },
+    {
+     "key": "mushie-lunchbox_8",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/products/Lisett_shoot-30.jpg?v=1771366384"
+    },
+    {
+     "key": "mushie-lunchbox_9",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/sofiero-36.jpg?v=1791394843"
+    },
+    {
+     "key": "mushie-lunchbox_10",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/picknick_thaks_giving-125_65d9c9b2-f0d4-4016-a2f9-e54adfd9ba1f.jpg?v=1792601693"
+    }
+   ],
+   "img": "mushie-lunchbox",
+   "img_src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Ivory_Lunchbox_Flat_c9f73ad5-5130-42b1-b6a4-f3cbd0a1412c.jpg?v=1755276384"
+  },
+  {
+   "id": "mushie-whale-bath-stackers",
+   "type": "stacking",
+   "brand": "Mushie",
+   "line": "Whale Bath Stackers (set of 5)",
+   "uses": [],
+   "free": [
+    "BPA",
+    "BPS",
+    "PVC",
+    "Phthalates"
+   ],
+   "outside": [
+    "100% food grade PP plastic whales"
+   ],
+   "unconfirmed": [
+    "Pigments in the muted colours"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments in the muted colours"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "us-toy"
+   ],
+   "age": {
+    "min_months": 10,
+    "text": "10 months+"
+   },
+   "quote": "5 whales - 100% high-quality food grade PP plastic - Free of BPA, BPS, PVC and phthalates",
+   "note": "Five floating whale cups to scoop, pour and stack in the bath; made in Denmark. The page says \"Third-party tested to meet CPSIA, ASTM, and Prop 65 standards\".",
+   "products": [
+    {
+     "name": "Whale Bath Stackers",
+     "url": "https://mushie.com/products/whale-bath-stackers",
+     "store": "Mushie",
+     "ships_from": null,
+     "shipping": "Free Shipping for US orders $75+",
+     "price": "$12.99"
+    }
+   ],
+   "read": "2026-12-02",
+   "photos": [
+    {
+     "key": "mushie-whale-bath-stackers",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/WhaleBathStackers_Original.jpg?v=1775061120"
+    },
+    {
+     "key": "mushie-whale-bath-stackers_2",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Whale-Boats-info.jpg?v=1775244270"
+    },
+    {
+     "key": "mushie-whale-bath-stackers_3",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/FLATLays_feb26-55.jpg?v=1775244270"
+    },
+    {
+     "key": "mushie-whale-bath-stackers_4",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/flatlays_june-38-2.jpg?v=1782757191"
+    },
+    {
+     "key": "mushie-whale-bath-stackers_5",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/CA_shoot-108.jpg?v=1782237410"
+    },
+    {
+     "key": "mushie-whale-bath-stackers_6",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/edvin_flatlays-95.jpg?v=1778606608"
+    },
+    {
+     "key": "mushie-whale-bath-stackers_7",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/05_Original_HelloSimonexmushie-75.jpg?v=1777407637"
+    },
+    {
+     "key": "mushie-whale-bath-stackers_8",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/2026_06_04_9999_42.jpg?v=1782237412"
+    },
+    {
+     "key": "mushie-whale-bath-stackers_9",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/edvin_flatlays-69.jpg?v=1778606608"
+    },
+    {
+     "key": "mushie-whale-bath-stackers_10",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/06_Original_HelloSimonexmushie-72.jpg?v=1777407637"
+    }
+   ],
+   "img": "mushie-whale-bath-stackers",
+   "img_src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/WhaleBathStackers_Original.jpg?v=1775061120"
+  },
+  {
+   "id": "nuna-bryn-high-chair",
+   "type": "high-chairs",
+   "brand": "Nuna",
+   "line": "Bryn High Chair",
+   "uses": [
+    "FSC-certified black walnut and maple wood leg and backrest accents"
+   ],
+   "free": [
+    "BPA",
+    "DEHP"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Material of the seat and frame",
+    "Tray",
+    "Fibre of the knit insert",
+    "Seat pad",
+    "Harness and magnetic buckle",
+    "Finish on the wood",
+    "Whether the wood is solid or veneer"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the seat and frame",
+     "Tray",
+     "Fibre of the knit insert"
+    ],
+    "parts": [
+     "Harness and magnetic buckle"
+    ],
+    "color": [
+     "Finish on the wood"
+    ],
+    "wood": [
+     "Whether the wood is solid or veneer"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "fsc"
+   ],
+   "age": {
+    "min_months": 6,
+    "max_months": 72,
+    "text": "When child can sit up unaided to about 6 years old"
+   },
+   "quote": "Wooden leg and backrest accents create a perfect balance of style and warmth Crafted using the highest-quality FSC-certified black walnut and maple woods",
+   "note": "High chair with removable 3-point harness, 3-position footrest and machine-washable seat pad; for children up to about 60 lbs.",
+   "products": [
+    {
+     "name": "Bryn High Chair by Nuna",
+     "url": "https://pacifierkids.com/products/bryn-high-chair-by-nuna",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate ground shipping",
+     "price": "$500.00"
+    }
+   ],
+   "read": "2026-12-02",
+   "photos": [
+    {
+     "key": "nuna-bryn-high-chair",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Nuna_BRYN_Sanderson_Overhead_US_web_777c.jpg?v=1761271284"
+    },
+    {
+     "key": "nuna-bryn-high-chair_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/BRYN_Heritage_LA_US_GL_3144__1100x1100_web_9557.jpg?v=1761226966"
+    },
+    {
+     "key": "nuna-bryn-high-chair_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/BRYN_Heritage_LA_US_GL_3437__1100x1100_web_a915.jpg?v=1761226966"
+    },
+    {
+     "key": "nuna-bryn-high-chair_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/BRYN_Heritage_LA_US_GL_3100__1100x1100_web_9f65.jpg?v=1761226966"
+    },
+    {
+     "key": "nuna-bryn-high-chair_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/BRYN_Heritage_LA_US_GL_4296__1100x1100_web_6434.jpg?v=1761226966"
+    },
+    {
+     "key": "nuna-bryn-high-chair_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/BRYN_Heritage_LA_US_GL_3757__1100x1100_web_01c1.jpg?v=1761226966"
+    },
+    {
+     "key": "nuna-bryn-high-chair_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/BRYN_Heritage_LA_US_GL_3945__1100x1100_web_fa07.jpg?v=1761226966"
+    },
+    {
+     "key": "nuna-bryn-high-chair_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/BRYN_Modes_Lineup_Web_Tray_FF_17f0.jpg?v=1761226966"
+    },
+    {
+     "key": "nuna-bryn-high-chair_9",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Nuna_BRYN_Sanderson_Angle_NT_NB_US_web_9b9c.jpg?v=1761226966"
+    },
+    {
+     "key": "nuna-bryn-high-chair_10",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Nuna_BRYN_Sanderson_Angle_NI_NT_NB_US_web_5e18_82794159-5c07-4f36-9214-30205e338c8f.jpg?v=1761226966"
+    }
+   ],
+   "img": "nuna-bryn-high-chair",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Nuna_BRYN_Sanderson_Overhead_US_web_777c.jpg?v=1761271284"
+  },
+  {
+   "id": "oeuf-perch-toddler-bed",
+   "type": "toddler-beds",
+   "brand": "Oeuf",
+   "line": "Perch Toddler Bed (Birch)",
+   "uses": [],
+   "free": [],
+   "outside": [
+    "Baltic birch plywood",
+    "Eco-MDF",
+    "Water-based finishes, type not named"
+   ],
+   "unconfirmed": [
+    "Glue and resin in the plywood and MDF",
+    "Hardware"
+   ],
+   "facts": {
+    "main": "unknown",
+    "wood": "no",
+    "color": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Glue and resin in the plywood and MDF"
+    ],
+    "parts": [
+     "Hardware"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "quote": "Made of Baltic birch plywood and eco-MDF Finishes are non-toxic, water-based and free of VOC health hazards",
+   "note": "Low toddler bed for a standard crib mattress, for children up to age 6; becomes a child-sized sofa without the security rail. Produced in Europe in an FSC certified facility; the page says it is GREENGUARD Gold certified.",
+   "products": [
+    {
+     "name": "Perch Toddler Bed - Birch by Oeuf",
+     "url": "https://pacifierkids.com/products/perch-toddler-bed-birch-by-oeuf",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate ground shipping",
+     "price": "$620.00 (out of stock when read)"
+    }
+   ],
+   "read": "2026-12-02",
+   "photos": [
+    {
+     "key": "oeuf-perch-toddler-bed",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_434fb6da-fbe9-438a-bfc1-7c91204a845c.png?v=1720742495"
+    },
+    {
+     "key": "oeuf-perch-toddler-bed_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/perch-toddler-bed-furniture-whitebirch_1920x_719c9745-8c13-46b1-a6c7-977114cbf680.jpg?v=1720742523"
+    },
+    {
+     "key": "oeuf-perch-toddler-bed_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_1_f5eed9d5-ea43-4574-a8b8-5ab8031e5f8e.png?v=1720742495"
+    },
+    {
+     "key": "oeuf-perch-toddler-bed_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_2_9ebde7b2-f322-475c-9ea4-bbb74f050686.png?v=1720742500"
+    },
+    {
+     "key": "oeuf-perch-toddler-bed_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_3_c62ad6ab-aeed-42b5-a3dd-0105cb5bc8a1.png?v=1720742502"
+    },
+    {
+     "key": "oeuf-perch-toddler-bed_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_5_ff1162c9-b04a-476f-9ac8-b4a263f1c468.png?v=1720742501"
+    },
+    {
+     "key": "oeuf-perch-toddler-bed_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_6_685f3e87-4504-4bd1-a011-ad1d3e9dca3b.png?v=1720742501"
+    }
+   ],
+   "img": "oeuf-perch-toddler-bed",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_434fb6da-fbe9-438a-bfc1-7c91204a845c.png?v=1720742495"
+  },
+  {
+   "id": "oeuf-sparrow-crib",
+   "type": "cribs",
+   "brand": "Oeuf",
+   "line": "Sparrow Crib (Birch)",
+   "uses": [
+    "FSC solid birch"
+   ],
+   "free": [],
+   "outside": [
+    "FSC Baltic birch plywood",
+    "Water-based finishes, type not named"
+   ],
+   "unconfirmed": [
+    "Glue in the plywood",
+    "Hardware"
+   ],
+   "facts": {
+    "main": "unknown",
+    "wood": "no",
+    "color": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Glue in the plywood"
+    ],
+    "parts": [
+     "Hardware"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "fsc"
+   ],
+   "quote": "Made of FSC solid birch and FSC Baltic birch plywood Finishes are non-toxic, water-based and free of VOC health hazards",
+   "note": "Three mattress positions; converts to a toddler bed with the Sparrow conversion kit. Produced in Europe. The page says it is GREENGUARD Gold certified.",
+   "products": [
+    {
+     "name": "Sparrow Crib - Birch by Oeuf",
+     "url": "https://pacifierkids.com/products/sparrowcribbirchoeuf",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate ground shipping",
+     "price": "$1,030.00 (out of stock when read)"
+    }
+   ],
+   "read": "2026-12-02",
+   "photos": [
+    {
+     "key": "oeuf-sparrow-crib",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_13_b7f12287-2a27-4322-8c3b-deb76e22e9e3.png?v=1720676992"
+    },
+    {
+     "key": "oeuf-sparrow-crib_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_14_1f83bd58-eaa1-4da4-b0a8-efb03e1f83b3.png?v=1720676991"
+    },
+    {
+     "key": "oeuf-sparrow-crib_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_16_267404d5-43af-4262-9afa-0ee6df26ba2a.png?v=1720677250"
+    },
+    {
+     "key": "oeuf-sparrow-crib_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_17_4a1d1dcf-33fc-4d85-b46a-b9a98b1303d5.png?v=1720677250"
+    },
+    {
+     "key": "oeuf-sparrow-crib_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_18_4cc18abf-24d1-41c0-81e4-6df4e9c99f8a.png?v=1720677250"
+    }
+   ],
+   "img": "oeuf-sparrow-crib",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_13_b7f12287-2a27-4322-8c3b-deb76e22e9e3.png?v=1720676992"
+  },
+  {
+   "id": "wildling-ranidae-rain-boot",
+   "type": "rain-boots",
+   "brand": "Wildling",
+   "line": "Ranidae rain boot (kids)",
+   "uses": [],
+   "free": [
+    "PVC",
+    "BPA",
+    "Latex"
+   ],
+   "outside": [
+    "100% SEBS rubber upper and outsole",
+    "100% recycled polyester lining"
+   ],
+   "unconfirmed": [
+    "Pigments"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "quote": "Material Upper / Outsole: 100% SEBS rubber, PVC-free, BPA-free, latex-free",
+   "note": "Minimal rain boot made in Italy; the kids page sells it in yellow, orange and mint. Wildling says it covers US duties and tariffs.",
+   "products": [
+    {
+     "name": "Ranidae yellow",
+     "url": "https://us.wildling.shoes/products/ranidae-yellow",
+     "store": "Wildling",
+     "price": "$69.00 USD",
+     "ships_from": null,
+     "shipping": "Up to 3-5 days (USA)"
+    }
+   ],
+   "read": "2026-12-02",
+   "photos": [
+    {
+     "key": "wildling-ranidae-rain-boot",
+     "src": "https://cdn.shopify.com/s/files/1/0531/1260/2775/files/wildling-shoes-RANIDAE-YELLOW-Kids-01.webp?v=1788252991"
+    },
+    {
+     "key": "wildling-ranidae-rain-boot_2",
+     "src": "https://cdn.shopify.com/s/files/1/0531/1260/2775/files/wildling-shoes-ranidae-yellow-kids-05.jpg?v=1748244842"
+    },
+    {
+     "key": "wildling-ranidae-rain-boot_3",
+     "src": "https://cdn.shopify.com/s/files/1/0531/1260/2775/files/wildling-shoes-ranidae-yellow-kids-06.jpg?v=1748244842"
+    },
+    {
+     "key": "wildling-ranidae-rain-boot_4",
+     "src": "https://cdn.shopify.com/s/files/1/0531/1260/2775/files/wildling-shoes-RANIDAE-yellow-Kids-detail-2.jpg?v=1748244842"
+    },
+    {
+     "key": "wildling-ranidae-rain-boot_5",
+     "src": "https://cdn.shopify.com/s/files/1/0531/1260/2775/files/wildling-shoes-RANIDAE-YELLOW-Kids-02_c6e437b2-2bd0-43c9-85eb-23b9e7ba746e.webp?v=1788276329"
+    },
+    {
+     "key": "wildling-ranidae-rain-boot_6",
+     "src": "https://cdn.shopify.com/s/files/1/0531/1260/2775/files/wildling-shoes-RANIDAE-YELLOW-Kids-03_8f98104f-89a4-4360-bd11-c5c804af11de.webp?v=1788276329"
+    },
+    {
+     "key": "wildling-ranidae-rain-boot_7",
+     "src": "https://cdn.shopify.com/s/files/1/0531/1260/2775/files/wildling-shoes-RANIDAE-yellow-Kids-detail-4.jpg?v=1748244842"
+    }
+   ],
+   "img": "wildling-ranidae-rain-boot",
+   "img_src": "https://cdn.shopify.com/s/files/1/0531/1260/2775/files/wildling-shoes-RANIDAE-YELLOW-Kids-01.webp?v=1788252991"
   }
  ]
 }

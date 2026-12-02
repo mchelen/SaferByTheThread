@@ -1882,7 +1882,8 @@
    "type": "pacifiers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "hevea-keeper-case"
   },
   {
    "url": "https://us.heveaplanet.com/products/natural-rubber-bumibebe-pacifier-two-pack-round-teat-3-36-months",
@@ -11348,7 +11349,8 @@
    "type": "floor-beds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same maker (Purveyor 15) and same clear poplar as the listed Purveyor 15 unfinished poplar beds"
   },
   {
    "url": "https://radchildrensfurniture.com/products/the-everglades-house-bed",
@@ -21309,7 +21311,8 @@
    "type": "stacking",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "mushie-whale-bath-stackers"
   },
   {
    "url": "https://mushie.com/products/training-chopsticks",
@@ -22032,7 +22035,8 @@
    "type": "food-storage",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "mushie-lunchbox"
   },
   {
    "url": "https://mushie.com/products/stretchy-swaddle",
@@ -23490,7 +23494,8 @@
    "type": "shoes",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "disana-wool-baby-shoes"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/disana-merino-wool-beanie",
@@ -34395,7 +34400,8 @@
    "type": "rain-boots",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "wildling-ranidae-rain-boot"
   },
   {
    "url": "https://us.wildling.shoes/products/ranidae-mint",
@@ -39955,7 +39961,8 @@
    "type": "protectors",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "delta-beautyrest-cooling-crib-mattress-protector"
   },
   {
    "url": "https://www.deltachildren.com/products/kendall-6-in-1-convertible-crib-1",
@@ -59129,7 +59136,8 @@
    "type": "cars",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "camden-rose-wooden-train-set"
   },
   {
    "url": "https://camdenrose.com/products/wooden-doll-chairs",
@@ -64951,7 +64959,8 @@
    "type": "animals",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "camden-rose-organic-cotton-sherpa-bunny"
   },
   {
    "url": "https://camdenrose.com/products/once-around-the-sun",
@@ -82137,7 +82146,8 @@
    "type": "balls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "konges-slojd-glitter-bouncing-ball-set"
   },
   {
    "url": "https://odinparker.com/products/handmade-holzwald-bird-redbreast",
@@ -88439,7 +88449,8 @@
    "type": "pacifiers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "frigg-daisy-natural-rubber-pacifier"
   },
   {
    "url": "https://thebabypenguin.com/products/frigg-daisy-night-natural-rubber-pacifier-2-pack",
@@ -121494,7 +121505,8 @@
    "type": "dolls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "cuddle-kind-my-first-baby"
   },
   {
    "url": "https://pacifierkids.com/products/my-first-baby-peach-by-cuddle-kind",
@@ -126852,7 +126864,8 @@
    "type": "push",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "egmont-toys-push-along-goose"
   },
   {
    "url": "https://pacifierkids.com/products/pull-along-walter-toy-by-egmont",
