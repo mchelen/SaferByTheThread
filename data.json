@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -58500,6 +58500,881 @@
    ],
    "img": "wildling-ranidae-rain-boot",
    "img_src": "https://cdn.shopify.com/s/files/1/0531/1260/2775/files/wildling-shoes-RANIDAE-YELLOW-Kids-01.webp?v=1788252991"
+  },
+  {
+   "id": "cocoon-company-kapok-nursing-pillow",
+   "type": "nursing-pillows",
+   "brand": "Cocoon Company",
+   "line": "Nursing Pillow, kapok (pillow only, 67 x 67 cm)",
+   "uses": [
+    "Organic cotton (100%) casing",
+    "Kapok fill (100%)"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Thread",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "organic": "yes"
+   },
+   "unstated": {
+    "parts": [
+     "Thread"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "gots"
+   ],
+   "quote": "Composition: Made from organic cotton (100%), filled with kapok (100%).",
+   "note": "Sold without a cover; the cover is a separate product. Made in India. Sold by Ziloen in the Netherlands, priced in euros.",
+   "products": [
+    {
+     "name": "Nursing pillow - kapok",
+     "url": "https://www.ziloen.nl/en/products/voedingskussen-kapok",
+     "store": "Ziloen",
+     "price": "€44.71",
+     "ships_from": "Netherlands",
+     "shipping": "Shipping from €4,95"
+    }
+   ],
+   "read": "2026-12-03",
+   "photos": [
+    {
+     "key": "cocoon-company-kapok-nursing-pillow",
+     "src": "https://cdn.shopify.com/s/files/1/0899/2499/3357/files/cocoon-company-voedingskussen-biologisch-kapok-hoe.jpg?v=1756849663"
+    },
+    {
+     "key": "cocoon-company-kapok-nursing-pillow_2",
+     "src": "https://cdn.shopify.com/s/files/1/0899/2499/3357/files/cocoon-company-voedingskussen---kapok.jpg?v=1756849663"
+    },
+    {
+     "key": "cocoon-company-kapok-nursing-pillow_3",
+     "src": "https://cdn.shopify.com/s/files/1/0899/2499/3357/files/cocoon-company-voedingskussen---kapok-3.jpg?v=1756849664"
+    },
+    {
+     "key": "cocoon-company-kapok-nursing-pillow_4",
+     "src": "https://cdn.shopify.com/s/files/1/0899/2499/3357/files/cocoon-biologische-voedingskussen.jpg?v=1756849663"
+    },
+    {
+     "key": "cocoon-company-kapok-nursing-pillow_5",
+     "src": "https://cdn.shopify.com/s/files/1/0899/2499/3357/files/cocoon-nursing-pillow-case-organic-cotton-brown.jpg?v=1756849663"
+    },
+    {
+     "key": "cocoon-company-kapok-nursing-pillow_6",
+     "src": "https://cdn.shopify.com/s/files/1/0899/2499/3357/files/cocoon-voedingskussenhoes-biologisch-katoen-wit.jpg?v=1756849664"
+    }
+   ],
+   "img": "cocoon-company-kapok-nursing-pillow",
+   "img_src": "https://cdn.shopify.com/s/files/1/0899/2499/3357/files/cocoon-company-voedingskussen-biologisch-kapok-hoe.jpg?v=1756849663"
+  },
+  {
+   "id": "crywolf-zip-up-towel",
+   "type": "towels",
+   "brand": "Crywolf",
+   "line": "Zip-Up Towel (hooded towel robe, 3-6 or 6-10 years)",
+   "uses": [
+    "100% cotton towelling, 350 gsm"
+   ],
+   "free": [],
+   "outside": [
+    "Silicone Crywolf patch"
+   ],
+   "unconfirmed": [
+    "Full front YKK zip",
+    "Thread",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "organic": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Full front YKK zip",
+     "Thread"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "age": {
+    "min_months": 36,
+    "text": "Size S/M fits approx. 3-6 years (L/XL 6-10 years)"
+   },
+   "quote": "Materials 100% Cotton 350gsm",
+   "note": "Towel worn as a robe, with long sleeves, hood, front pockets and a full front zip. Prices on the store are in New Zealand dollars; backordered when read.",
+   "products": [
+    {
+     "name": "ZIP-UP TOWEL Poolside Colourblock",
+     "url": "https://crywolfchild.com/products/zip-up-towel-poolside-colourblock",
+     "store": "Crywolf",
+     "price": "$79.99 NZD (backordered when read)",
+     "ships_from": "New Zealand"
+    }
+   ],
+   "read": "2026-12-03",
+   "photos": [
+    {
+     "key": "crywolf-zip-up-towel",
+     "src": "https://cdn.shopify.com/s/files/1/2228/8463/files/CRYWOL_4_37bdc15c-da5e-4004-b88c-c70407a4125a.jpg?v=1787283090"
+    },
+    {
+     "key": "crywolf-zip-up-towel_2",
+     "src": "https://cdn.shopify.com/s/files/1/2228/8463/files/CRYWOLF-SS2627-ZipUp-Towel-PoolsideColourblock-Campaign-WEB.jpg?v=1787283093"
+    },
+    {
+     "key": "crywolf-zip-up-towel_3",
+     "src": "https://cdn.shopify.com/s/files/1/2228/8463/files/Red_Fire_Warning_label_for_Website_7dda5c56-d1ce-4f89-911a-267e639b36e4.jpg?v=1788917741"
+    }
+   ],
+   "img": "crywolf-zip-up-towel",
+   "img_src": "https://cdn.shopify.com/s/files/1/2228/8463/files/CRYWOL_4_37bdc15c-da5e-4004-b88c-c70407a4125a.jpg?v=1787283090"
+  },
+  {
+   "id": "eco-kids-watercolors-bamboo-box",
+   "type": "art",
+   "brand": "eco-kids",
+   "line": "Watercolor Set in a Bamboo Box (18 paints)",
+   "uses": [
+    "Bamboo case"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Ingredients of the solid paints (pigments and binder)",
+    "Removable mixing tray",
+    "Finish on the bamboo case"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Ingredients of the solid paints (pigments and binder)",
+     "Removable mixing tray"
+    ],
+    "color": [
+     "Ingredients of the solid paints (pigments and binder)"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "quote": "MATERIALS : Bamboo Case, Solid Paints",
+   "note": "18 solid watercolour paints in a 4.5 x 3.25 x 1.25 in case with a removable mixing tray; brush not included. Made in China.",
+   "products": [
+    {
+     "name": "Watercolor Set in a Bamboo Box",
+     "url": "https://www.bellalunatoys.com/products/eco-kids-watercolors-in-a-bamboo-box",
+     "store": "Bella Luna Toys",
+     "price": "$24.99",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $99 within the contiguous 48 US states"
+    }
+   ],
+   "read": "2026-12-03",
+   "photos": [
+    {
+     "key": "eco-kids-watercolors-bamboo-box",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/WatercolorSetinaBambooBox_LS__0001_EUWatercolorSet-bamboo-w1-sq_1.jpg?v=1790793932"
+    },
+    {
+     "key": "eco-kids-watercolors-bamboo-box_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/elsewhere-eco-kids-bamboo-travel-watercolor-box-set-2_19b536d9-0829-4a9a-9c2d-40b784189782.jpg?v=1739456627"
+    },
+    {
+     "key": "eco-kids-watercolors-bamboo-box_3",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/WatercolorSetinaBambooBox_LS__0000_EUWatercolorSet-bamboo-w3-sq.jpg?v=1790793932"
+    },
+    {
+     "key": "eco-kids-watercolors-bamboo-box_4",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/WatercolorSetinaBambooBox_LS__0002_EUWatercolorSet-bamboo-Ls1-sq.jpg?v=1790793932"
+    }
+   ],
+   "img": "eco-kids-watercolors-bamboo-box",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/files/WatercolorSetinaBambooBox_LS__0001_EUWatercolorSet-bamboo-w1-sq_1.jpg?v=1790793932"
+  },
+  {
+   "id": "little-green-radicals-reversible-corduroy-pocket-dress",
+   "type": "clothes",
+   "brand": "Little Green Radicals",
+   "line": "Sunflower Reversible Corduroy Pocket Dress",
+   "uses": [
+    "100% organic Fairtrade cord cotton and brushed cotton"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Poppers along the back",
+    "Thread",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "organic": "yes"
+   },
+   "unstated": {
+    "parts": [
+     "Poppers along the back",
+     "Thread"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "gots"
+   ],
+   "age": {
+    "min_months": 9,
+    "max_months": 96,
+    "text": "Sizes 9-12 months to 7-8 years"
+   },
+   "quote": "Material: 100% Organic & Fairtrade Cord Cotton & Brushed Cotton",
+   "note": "Long-sleeved, knee-length dress: velvety cord on one side and brushed cotton on the other.",
+   "products": [
+    {
+     "name": "Sunflower Reversible Corduroy Pocket Dress",
+     "url": "https://littlegreenradicals.com/products/sunflower-reversible-corduroy-pocket-dress",
+     "store": "Little Green Radicals",
+     "price": "$66.15 (sale; regular $88.20)",
+     "ships_from": null,
+     "shipping": "USA standard delivery (8-12 working days) $15, free on orders over $125; no duty or sales tax"
+    }
+   ],
+   "read": "2026-12-03",
+   "photos": [
+    {
+     "key": "little-green-radicals-reversible-corduroy-pocket-dress",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-629-SUN_5056890004975_3_2000x2000_94b3b0be-cf34-41e8-bf77-02e1f5362ef0.jpg?v=1785745735"
+    },
+    {
+     "key": "little-green-radicals-reversible-corduroy-pocket-dress_2",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-629-SUN_2_5056890004975_1_2000x2000_6df28d4d-4820-4284-bb94-a073e848f25b.jpg?v=1785745735"
+    },
+    {
+     "key": "little-green-radicals-reversible-corduroy-pocket-dress_3",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-629-SUN_5056890004975_7_2000x2000_9c8fc380-7578-4546-a9db-ce1244ff732e.jpg?v=1785745736"
+    },
+    {
+     "key": "little-green-radicals-reversible-corduroy-pocket-dress_4",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-629-SUN_2_5056890004975_5_2000x2000_d0713719-c5db-46c3-bd08-2ffbf97823f6.jpg?v=1785745736"
+    },
+    {
+     "key": "little-green-radicals-reversible-corduroy-pocket-dress_5",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-629-SUN_5056890004975_2_2000x2000_88e1d00e-4114-4c89-9cd3-7b7cf02bfd16.jpg?v=1785745736"
+    },
+    {
+     "key": "little-green-radicals-reversible-corduroy-pocket-dress_6",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-629-SUN_2_5056890004975_4_2000x2000_b5602602-2146-4a4a-9cc4-9b615af8c4bd.jpg?v=1785745736"
+    },
+    {
+     "key": "little-green-radicals-reversible-corduroy-pocket-dress_7",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-629-SUN_5056890004975_17_2000x2000_b348cb1c-1538-4328-89ec-b1d1886fb3b4.jpg?v=1785745736"
+    },
+    {
+     "key": "little-green-radicals-reversible-corduroy-pocket-dress_8",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-629-SUN_1_5056890004975_5_2000x2000_72367314-14c9-422b-83ff-bb5427af6472.jpg?v=1785745736"
+    },
+    {
+     "key": "little-green-radicals-reversible-corduroy-pocket-dress_9",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-629-SUN_5056890004975_13_2000x2000_cb212a88-e799-4b4d-b9e7-f9f3956174ef.jpg?v=1785745736"
+    },
+    {
+     "key": "little-green-radicals-reversible-corduroy-pocket-dress_10",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-629-SUN_1_5056890004975_4_2000x2000_3c0195e4-bc78-4efb-9d13-7b225684abd3.jpg?v=1785745736"
+    }
+   ],
+   "img": "little-green-radicals-reversible-corduroy-pocket-dress",
+   "img_src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-629-SUN_5056890004975_3_2000x2000_94b3b0be-cf34-41e8-bf77-02e1f5362ef0.jpg?v=1785745735"
+  },
+  {
+   "id": "little-partners-ez-fold-n-grow-learning-tower",
+   "type": "furniture",
+   "brand": "Little Partners",
+   "line": "EZ Fold 'N Grow Learning Tower",
+   "uses": [
+    "Pine wood"
+   ],
+   "free": [
+    "Lead",
+    "Heavy metals",
+    "Phthalates (tested to ASTM F963-17)"
+   ],
+   "outside": [
+    "Paint (type not named; described as \"child-safe, non-toxic\")"
+   ],
+   "unconfirmed": [
+    "Whether any panels are plywood or other composite wood (EPA TSCA Title VI compliance named)",
+    "Chalkboard surface",
+    "Hardware"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "color": "no",
+    "wood": "unknown",
+    "lead": "yes"
+   },
+   "unstated": {
+    "main": [
+     "Chalkboard surface"
+    ],
+    "parts": [
+     "Hardware"
+    ],
+    "wood": [
+     "Whether any panels are plywood or other composite wood (EPA TSCA Title VI compliance named)"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "us-toy"
+   ],
+   "age": {
+    "min_months": 18,
+    "max_months": 72,
+    "text": "Ages 18 months to 6 years"
+   },
+   "quote": "Constructed from the highest-quality pine wood that is EPA TSCA Title VI compliant. Finished in child-safe, non-toxic paints and materials",
+   "note": "Folding kitchen helper tower with adjustable platform height and a two-sided chalkboard; holds up to 75 lbs.",
+   "products": [
+    {
+     "name": "EZ Fold 'N Grow Learning Tower",
+     "url": "https://www.littlepartners.com/products/ez-fold-n-grow-learning-tower%C2%AE",
+     "store": "Little Partners",
+     "price": "$99.99",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $50"
+    }
+   ],
+   "read": "2026-12-03",
+   "photos": [
+    {
+     "key": "little-partners-ez-fold-n-grow-learning-tower",
+     "src": "https://cdn.shopify.com/s/files/1/0007/7545/4838/files/EZFNG_Boy.jpg?v=1770756090"
+    },
+    {
+     "key": "little-partners-ez-fold-n-grow-learning-tower_2",
+     "src": "https://cdn.shopify.com/s/files/1/0007/7545/4838/files/LP017234_1.jpg?v=1770756090"
+    },
+    {
+     "key": "little-partners-ez-fold-n-grow-learning-tower_3",
+     "src": "https://cdn.shopify.com/s/files/1/0007/7545/4838/files/LP017234_-_Features.jpg?v=1782399175"
+    },
+    {
+     "key": "little-partners-ez-fold-n-grow-learning-tower_4",
+     "src": "https://cdn.shopify.com/s/files/1/0007/7545/4838/files/LP017234_-_Lifestyle_Montessori.jpg?v=1770756090"
+    },
+    {
+     "key": "little-partners-ez-fold-n-grow-learning-tower_5",
+     "src": "https://cdn.shopify.com/s/files/1/0007/7545/4838/files/LP017234_4_900e961d-b80a-4445-b985-911b6885a38e.jpg?v=1770756090"
+    },
+    {
+     "key": "little-partners-ez-fold-n-grow-learning-tower_6",
+     "src": "https://cdn.shopify.com/s/files/1/0007/7545/4838/files/LP017234_-_Safety.jpg?v=1782399175"
+    },
+    {
+     "key": "little-partners-ez-fold-n-grow-learning-tower_7",
+     "src": "https://cdn.shopify.com/s/files/1/0007/7545/4838/files/LP017234_-_Lifestyle_Safety_Rails.jpg?v=1770756090"
+    },
+    {
+     "key": "little-partners-ez-fold-n-grow-learning-tower_8",
+     "src": "https://cdn.shopify.com/s/files/1/0007/7545/4838/files/LP017234_8.jpg?v=1770756090"
+    },
+    {
+     "key": "little-partners-ez-fold-n-grow-learning-tower_9",
+     "src": "https://cdn.shopify.com/s/files/1/0007/7545/4838/files/LP017234_-_Feature_Callout_for_Target_no_boxes_or_circles.jpg?v=1770756090"
+    },
+    {
+     "key": "little-partners-ez-fold-n-grow-learning-tower_10",
+     "src": "https://cdn.shopify.com/s/files/1/0007/7545/4838/files/LP017234_9.jpg?v=1770756090"
+    }
+   ],
+   "img": "little-partners-ez-fold-n-grow-learning-tower",
+   "img_src": "https://cdn.shopify.com/s/files/1/0007/7545/4838/files/EZFNG_Boy.jpg?v=1770756090"
+  },
+  {
+   "id": "nuna-exec-next",
+   "type": "car-seats",
+   "brand": "Nuna",
+   "line": "EXEC next All-in-One Car Seat",
+   "uses": [
+    "All-steel frame",
+    "Merino wool infant head and body inserts"
+   ],
+   "free": [
+    "Added fire-retardant chemicals"
+   ],
+   "outside": [
+    "Leatherette accents"
+   ],
+   "unconfirmed": [
+    "Fibre of the seat fabric (\"premium moisture wicking fabric\")",
+    "Material of the seat shell",
+    "Material of the energy-absorbing foam",
+    "Material of the side impact (SIP) pods",
+    "Harness webbing"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "flame": "yes"
+   },
+   "unstated": {
+    "main": [
+     "Fibre of the seat fabric (\"premium moisture wicking fabric\")",
+     "Material of the seat shell",
+     "Material of the energy-absorbing foam"
+    ],
+    "parts": [
+     "Harness webbing"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "age": {
+    "min_months": 0,
+    "text": "Rear facing from 5 lbs, forward facing from 30 lbs, booster 40-110 lbs (4 years+)"
+   },
+   "quote": "Smartly sourced materials contain no added fire-retardant chemicals",
+   "note": "All-in-one seat: rear facing, forward facing with harness, then belt-positioning booster. Removable soft goods are machine washable.",
+   "products": [
+    {
+     "name": "Exec Next by Nuna",
+     "url": "https://pacifierkids.com/products/exec-next-by-nuna",
+     "store": "Pacifier",
+     "price": "$720.00",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate shipping"
+    }
+   ],
+   "read": "2026-12-03",
+   "photos": [
+    {
+     "key": "nuna-exec-next",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-02-06T100841.753.jpg?v=1770344019"
+    },
+    {
+     "key": "nuna-exec-next_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/nuna_execnext_caviar_ny_us_1993_1100x1100_web_2.jpg?v=1770344019"
+    },
+    {
+     "key": "nuna-exec-next_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/nuna_execnext_caviar_ny_us_2113_1100x1100_web_3.jpg?v=1770344019"
+    },
+    {
+     "key": "nuna-exec-next_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/nuna_execnext_caviar_ny_us_2170_1100x1100_web_2.jpg?v=1770344019"
+    },
+    {
+     "key": "nuna-exec-next_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/nuna_execnext_caviar_ny_us_2324_1100x1100_web_2.jpg?v=1770344019"
+    },
+    {
+     "key": "nuna-exec-next_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/nuna_execnext_caviar_ny_us_2336_1100x1100_web.jpg?v=1770344019"
+    },
+    {
+     "key": "nuna-exec-next_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/nuna_execnext_biscotti_overhead_us_web.jpg?v=1770344019"
+    },
+    {
+     "key": "nuna-exec-next_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/nuna_execnext_biscotti_overhead_ni_us_web.jpg?v=1770344019"
+    },
+    {
+     "key": "nuna-exec-next_9",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/nuna_execnext_biscotti_angle_ni_cup_us_web_1.jpg?v=1770344019"
+    },
+    {
+     "key": "nuna-exec-next_10",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/nuna_execnext_biscotti_front-2_us_web.jpg?v=1770344019"
+    }
+   ],
+   "img": "nuna-exec-next",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-02-06T100841.753.jpg?v=1770344019"
+  },
+  {
+   "id": "ruskovilla-wool-nappy-booster",
+   "type": "diapers",
+   "brand": "Ruskovilla",
+   "line": "Wool Nappy Booster (pack of 2)",
+   "uses": [
+    "100% certified organic merino wool, 3 layers"
+   ],
+   "free": [
+    "Dyes",
+    "Mothproofing",
+    "Mulesing"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Thread"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "yes",
+    "wool": "unknown",
+    "organic": "yes"
+   },
+   "unstated": {
+    "parts": [
+     "Thread"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "organic-unnamed"
+   ],
+   "quote": "Made out of 100% certified and breathable organic merino wool.",
+   "note": "Wool layer placed between the absorbent diaper and a wool cover, about 32 x 12 cm. Hand-made in Finland; sold by Green Mountain Diapers.",
+   "products": [
+    {
+     "name": "Ruskovilla Wool Nappy Booster, pack of 2",
+     "url": "https://www.greenmountaindiapers.com/products/ruskovilla-wool-booster",
+     "store": "Green Mountain Diapers",
+     "price": "$24.95",
+     "ships_from": "US",
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2026-12-03",
+   "photos": [
+    {
+     "key": "ruskovilla-wool-nappy-booster",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/products/boosterswarmer2.jpg?v=1678552690"
+    }
+   ],
+   "img": "ruskovilla-wool-nappy-booster",
+   "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/products/boosterswarmer2.jpg?v=1678552690"
+  },
+  {
+   "id": "stonz-rain-suit",
+   "type": "rainwear",
+   "brand": "Stonz",
+   "line": "Rain Suit (one-piece, 12 months to 4T)",
+   "uses": [],
+   "free": [],
+   "outside": [
+    "Body: 100% nylon with PU coating (Heather Grey: 65% polyester, 35% nylon with PU coating)",
+    "Knees and seat: 100% nylon Taslan",
+    "Reflective piping: 100% polyester",
+    "Seam sealing: 100% polyester",
+    "YKK AquaGuard zipper"
+   ],
+   "unconfirmed": [
+    "Thread",
+    "Dyes",
+    "Stirrups and cuff elastic"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "age": {
+    "min_months": 12,
+    "max_months": 60,
+    "text": "Sizes 12-18 months to 4T"
+   },
+   "quote": "Body of Cypress, Yellow, Haze Pink and Navy: 100% Nylon with PU Coating",
+   "note": "Seam-sealed one-piece rain suit with adjustable sleeves, stirrups and reflective piping. The maker calls it \"Safe, chemical-free materials\".",
+   "products": [
+    {
+     "name": "Stonz Rain Suit",
+     "url": "https://www.stonz.com/products/rain-suit",
+     "store": "Stonz",
+     "price": "$49.99 (sale; regular $74.99)",
+     "ships_from": null,
+     "shipping": "Free shipping over $75"
+    }
+   ],
+   "read": "2026-12-03",
+   "photos": [
+    {
+     "key": "stonz-rain-suit",
+     "src": "https://stonz.com/cdn/shop/files/RAINSUIT_HEATHERGREY_01.png?v=1783924299&width=1920"
+    },
+    {
+     "key": "stonz-rain-suit_2",
+     "src": "https://cdn.shopify.com/s/files/1/0031/1413/9707/files/RAINSUIT_HEATHERGREY_01.png?v=1783924299"
+    },
+    {
+     "key": "stonz-rain-suit_3",
+     "src": "https://review-images.judgeme.com/stonz/1731866546__1000005723__original.jpg?quality=80&width=1024"
+    },
+    {
+     "key": "stonz-rain-suit_4",
+     "src": "https://review-images.judgeme.com/stonz/1632619971__4575066E-5D5D-4696-8E1D-DD958AEA507F__original.jpeg?quality=80&width=1024"
+    },
+    {
+     "key": "stonz-rain-suit_5",
+     "src": "https://review-images.judgeme.com/stonz/1632619972__DF8F0FBA-2BB9-40D8-AA05-C7FEFA4CA2E9__original.jpeg?quality=80&width=1024"
+    },
+    {
+     "key": "stonz-rain-suit_6",
+     "src": "https://review-images.judgeme.com/stonz/1632619973__62851B79-D37D-4E3A-8E59-26BF640417FF__original.jpeg?quality=80&width=1024"
+    },
+    {
+     "key": "stonz-rain-suit_7",
+     "src": "https://review-images.judgeme.com/stonz/1625005648__4781AC16-EC01-4A27-9FB2-63F7C37CE3B9__original.jpeg?quality=80&width=1024"
+    },
+    {
+     "key": "stonz-rain-suit_8",
+     "src": "https://review-images.judgeme.com/stonz/1625005654__E41AEC63-F33B-4E7A-A593-901430C911EA__original.jpeg?quality=80&width=1024"
+    },
+    {
+     "key": "stonz-rain-suit_9",
+     "src": "https://stonz.com/cdn/shop/files/RainSuit_HeatherGrey_1.png"
+    },
+    {
+     "key": "stonz-rain-suit_10",
+     "src": "https://stonz.com/cdn/shop/files/RAINSUIT_HEATHERGREY_02.png"
+    }
+   ],
+   "img": "stonz-rain-suit",
+   "img_src": "https://stonz.com/cdn/shop/files/RAINSUIT_HEATHERGREY_01.png?v=1783924299&width=1920"
+  },
+  {
+   "id": "tag-toys-spin-around-glitter-drum",
+   "type": "instruments",
+   "brand": "TAG Toys",
+   "line": "Spin Around Glitter Drum",
+   "uses": [
+    "Birch base and round sides",
+    "Maple or birchwood dowels",
+    "Glitter cardstock (acid-free, lignin-free paper card)"
+   ],
+   "free": [],
+   "outside": [
+    "Masonite (hardboard) panels the glitter cardstock is glued into",
+    "Acrylic mirror"
+   ],
+   "unconfirmed": [
+    "Glue",
+    "Material of the marble inside the drum",
+    "Finish on the wood",
+    "Whether the birch is solid wood or plywood",
+    "Material of the glitter"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown",
+    "wood": "no"
+   },
+   "unstated": {
+    "parts": [
+     "Glue",
+     "Material of the marble inside the drum"
+    ],
+    "color": [
+     "Finish on the wood",
+     "Material of the glitter"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "age": {
+    "min_months": 12,
+    "max_months": 24,
+    "text": "Recommended for ages 1 to 2"
+   },
+   "quote": "It features a Birch base and round sides, with Maple or Birchwood dowels. The glitter patterns consist of acid-free and lignin-free glitter cardstock, glued into masonite. For child safety, the mirror is crafted from acrylic.",
+   "note": "Spinning drum with glitter patterns, a built-in marble that makes a sound and a side mirror. Made by TAG Toys in Los Angeles and sold by RAD Children’s Furniture; out of stock when read.",
+   "products": [
+    {
+     "name": "Spin Around Glitter Drum",
+     "url": "https://radchildrensfurniture.com/products/spin-around-glitter-drum",
+     "store": "RAD Children’s Furniture",
+     "price": "$79.00 (out of stock when read)",
+     "ships_from": "US",
+     "shipping": "Free shipping on domestic orders"
+    }
+   ],
+   "read": "2026-12-03",
+   "photos": [
+    {
+     "key": "tag-toys-spin-around-glitter-drum",
+     "src": "https://cdn.shopify.com/s/files/1/0087/4230/5892/files/montessorispinningdrum_1.jpg?v=1762459480"
+    }
+   ],
+   "img": "tag-toys-spin-around-glitter-drum",
+   "img_src": "https://cdn.shopify.com/s/files/1/0087/4230/5892/files/montessorispinningdrum_1.jpg?v=1762459480"
+  },
+  {
+   "id": "tara-treasures-large-felted-farm-play-mat",
+   "type": "mats",
+   "brand": "Tara Treasures",
+   "line": "Large Felted Farm Play Mat (31.5 x 19.6 in)",
+   "uses": [
+    "Hand-felted 100% New Zealand wool"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Thread",
+    "Button",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "wool": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Thread",
+     "Button"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "quote": "MATERIALS : Ethically hand-felted from 100% New Zealand wool.",
+   "note": "Felt farm playscape for small-world play, rolls up and fastens with a button; figures not included. Handcrafted in Nepal.",
+   "products": [
+    {
+     "name": "Tara Treasures Large Felted Farm Play Mat",
+     "url": "https://www.bellalunatoys.com/products/tara-treasures-large-farm-play-mat-playscape",
+     "store": "Bella Luna Toys",
+     "price": "$99.99",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $99 within the contiguous 48 US states"
+    }
+   ],
+   "read": "2026-12-03",
+   "photos": [
+    {
+     "key": "tara-treasures-large-felted-farm-play-mat",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/tara-treasures-large-farm-play-mat-playscape-bella-luna-toys_3.jpg?v=1690322999"
+    },
+    {
+     "key": "tara-treasures-large-felted-farm-play-mat_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/tara-treasures-large-farm-play-mat-playscape-bella-luna-toys_6.jpg?v=1690322999"
+    },
+    {
+     "key": "tara-treasures-large-felted-farm-play-mat_3",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/tara-treasures-large-farm-play-mat-playscape-bella-luna-toys_4.jpg?v=1690322999"
+    },
+    {
+     "key": "tara-treasures-large-felted-farm-play-mat_4",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/tara-treasures-large-farm-play-mat-playscape-bella-luna-toys_7.jpg?v=1690322999"
+    },
+    {
+     "key": "tara-treasures-large-felted-farm-play-mat_5",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/tara-treasures-large-farm-play-mat-playscape-bella-luna-toys_8.jpg?v=1690322999"
+    },
+    {
+     "key": "tara-treasures-large-felted-farm-play-mat_6",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/tara-treasures-large-farm-play-mat-playscape-bella-luna-toys.jpg?v=1690322999"
+    },
+    {
+     "key": "tara-treasures-large-felted-farm-play-mat_7",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/tara-treasures-large-farm-play-mat-playscape-bella-luna-toys_2.jpg?v=1690322999"
+    }
+   ],
+   "img": "tara-treasures-large-felted-farm-play-mat",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/files/tara-treasures-large-farm-play-mat-playscape-bella-luna-toys_3.jpg?v=1690322999"
+  },
+  {
+   "id": "tovolo-heart-ice-molds",
+   "type": "ice-trays",
+   "brand": "Tovolo",
+   "line": "Heart Ice Molds (set of 2)",
+   "uses": [
+    "Silicone"
+   ],
+   "free": [
+    "BPA in the plastic"
+   ],
+   "outside": [
+    "BPA-free plastic"
+   ],
+   "unconfirmed": [
+    "Which parts are plastic and which silicone",
+    "Silicone testing standard",
+    "Pigments"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Which parts are plastic and which silicone"
+    ],
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "quote": "Materials: Silicone, BPA-free plastic.",
+   "note": "Two molds that each freeze one heart-shaped piece of ice; the silicone portion flexes to release the ice, and lids help limit spills.",
+   "products": [
+    {
+     "name": "Heart Ice Molds - Set of 2",
+     "url": "https://www.tovolo.com/products/heart-ice-mold",
+     "store": "Tovolo",
+     "price": "$9.99",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $50"
+    }
+   ],
+   "read": "2026-12-03",
+   "photos": [
+    {
+     "key": "tovolo-heart-ice-molds",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22089-405_01_Faceted_Heart_Ice_Molds_05591c07-ea5b-43d4-aa95-56516a299871.jpg?v=1793626205"
+    },
+    {
+     "key": "tovolo-heart-ice-molds_2",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22089-405_02_Faceted_Heart_Ice_Molds_Lifestyle.png?v=1792464822"
+    },
+    {
+     "key": "tovolo-heart-ice-molds_3",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22089-405_03_Faceted_Heart_Ice_Molds_INFO.png?v=1792464821"
+    },
+    {
+     "key": "tovolo-heart-ice-molds_4",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22089-405_04_Faceted_Heart_Ice_Molds.png?v=1792464821"
+    }
+   ],
+   "img": "tovolo-heart-ice-molds",
+   "img_src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22089-405_01_Faceted_Heart_Ice_Molds_05591c07-ea5b-43d4-aa95-56516a299871.jpg?v=1793626205"
   }
  ]
 }

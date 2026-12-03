@@ -6170,7 +6170,8 @@
    "type": "clothes",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "little-green-radicals-reversible-corduroy-pocket-dress"
   },
   {
    "url": "https://littlegreenradicals.com/products/berry-reversible-corduroy-pocket-dress",
@@ -8887,7 +8888,8 @@
    "type": "towels",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "crywolf-zip-up-towel"
   },
   {
    "url": "https://crywolfchild.com/products/zip-up-towel-hibiscus-daze",
@@ -11368,7 +11370,8 @@
    "type": "instruments",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "tag-toys-spin-around-glitter-drum"
   },
   {
    "url": "https://radchildrensfurniture.com/products/amazing-tracker-ball-maze",
@@ -23887,7 +23890,8 @@
    "type": "diapers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same 82% cotton / 18% polyester terry as the listed Mother-ease One-Size Fitted Diaper"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/mother-ease-one-size-fitted-diaper",
@@ -24162,7 +24166,8 @@
    "type": "diapers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "ruskovilla-wool-nappy-booster"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/ruskovilla-sleepsack",
@@ -33554,7 +33559,8 @@
    "type": "ice-trays",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "tovolo-heart-ice-molds"
   },
   {
    "url": "https://www.tovolo.com/products/knit-hat-snowman-ice-molds-set-of-2",
@@ -50001,7 +50007,8 @@
    "type": "art",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "eco-kids-watercolors-bamboo-box"
   },
   {
    "url": "https://www.bellalunatoys.com/products/eco-kids-watercolor-pencils-in-canvas-roll",
@@ -52485,7 +52492,8 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "tara-treasures-large-felted-farm-play-mat"
   },
   {
    "url": "https://www.bellalunatoys.com/products/tara-treasures-felt-life-cycle-tray-playmat-earth",
