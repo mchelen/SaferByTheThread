@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -59375,6 +59375,1146 @@
    ],
    "img": "tovolo-heart-ice-molds",
    "img_src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22089-405_01_Faceted_Heart_Ice_Molds_05591c07-ea5b-43d4-aa95-56516a299871.jpg?v=1793626205"
+  },
+  {
+   "id": "avenlur-betula-swedish-ladder",
+   "type": "climbers",
+   "brand": "Avenlur",
+   "line": "Betula Compact Swedish Wall Ladder",
+   "uses": [
+    "Solid wood"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Wood species",
+    "Finish",
+    "Rope ladder",
+    "Rock ramp holds",
+    "Slide surface",
+    "Swing seat and ropes",
+    "Wall-mounting hardware"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "wood": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Rope ladder",
+     "Swing seat and ropes"
+    ],
+    "parts": [
+     "Rock ramp holds"
+    ],
+    "color": [
+     "Finish"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "age": {
+    "min_months": 18,
+    "text": "Suggested age: 18 months to adult"
+   },
+   "quote": "Material: Solid wood",
+   "note": "Wall-mounted Swedish ladder with rope ladder, rock ramp and slide, pull-up bar and swing, 29 inches wide; 95 or 79 inch height. Holds 220 lbs per person.",
+   "products": [
+    {
+     "name": "Betula | Compact Swedish Wall Ladder for Kids and Adults, 2 Heights",
+     "url": "https://avenlur.com/products/betula-swedish-wall-ladder",
+     "store": "Avenlur",
+     "price": "$549.00 (pre-order)",
+     "ships_from": "US",
+     "shipping": "Free shipping within the continental US"
+    }
+   ],
+   "read": "2026-12-04",
+   "photos": [
+    {
+     "key": "avenlur-betula-swedish-ladder",
+     "src": "https://cdn.shopify.com/s/files/1/0611/1520/3803/files/avenlur-betula-95-shopify-01-main.jpg?v=1795582787"
+    },
+    {
+     "key": "avenlur-betula-swedish-ladder_2",
+     "src": "https://cdn.shopify.com/s/files/1/0611/1520/3803/files/avenlur-betula-swedish-wall-ladder-for-kids.png?v=1792609858"
+    },
+    {
+     "key": "avenlur-betula-swedish-ladder_3",
+     "src": "https://cdn.shopify.com/s/files/1/0611/1520/3803/files/avenlur-betula-79-wall-mount-dimensions.jpg?v=1796016183"
+    }
+   ],
+   "img": "avenlur-betula-swedish-ladder",
+   "img_src": "https://cdn.shopify.com/s/files/1/0611/1520/3803/files/avenlur-betula-95-shopify-01-main.jpg?v=1795582787"
+  },
+  {
+   "id": "doona-car-seat-stroller",
+   "type": "strollers",
+   "brand": "Doona",
+   "line": "Doona Infant Car Seat & Stroller",
+   "uses": [
+    "Rust-free aluminum frame"
+   ],
+   "free": [],
+   "outside": [
+    "Fiber reinforced polymers"
+   ],
+   "unconfirmed": [
+    "Fibre of the seat textiles",
+    "Inner foams",
+    "Canopy fabric",
+    "Water-repellent finish on the canopy",
+    "Wheels",
+    "Harness and buckle",
+    "Flame retardants"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "finish": "unknown",
+    "flame": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Wheels",
+     "Harness and buckle"
+    ],
+    "finish": [
+     "Water-repellent finish on the canopy"
+    ],
+    "flame": [
+     "Flame retardants"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "age": {
+    "min_months": 0,
+    "max_months": 24,
+    "text": "Rear-facing infant car seat, 4 to 28.6 lbs"
+   },
+   "quote": "Made from premium grade fiber reinforced polymers, rust-free aluminum, and high durability wheels",
+   "note": "Rear-facing infant car seat with fold-out wheels that turns into a stroller; three modes (car seat, pull along, stroller). Removable, washable textiles.",
+   "products": [
+    {
+     "name": "Doona + Car Seat + Stroller",
+     "url": "https://pacifierkids.com/products/doonacarseatstroller",
+     "store": "Pacifier",
+     "price": "$550.00",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate shipping",
+     "variant": "Blush Pink"
+    }
+   ],
+   "read": "2026-12-04",
+   "photos": [
+    {
+     "key": "doona-car-seat-stroller",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/doona_us_latch_car_seat_stroller_nitro_black_1080x_279fcf7d-998f-414b-abd4-5f5f9e8377b7.jpg?v=1620250742"
+    },
+    {
+     "key": "doona-car-seat-stroller_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/doona_2019_us_evolution_nitro_black_1080x_cb4c3a09-4d7d-4f28-a11d-a54046f3f42f.jpg?v=1750208182"
+    },
+    {
+     "key": "doona-car-seat-stroller_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/doona_us_latch_base_nitro_black_1080x_8f20e98c-910e-4103-9d34-590a6ee0bd69.jpg?v=1750208182"
+    },
+    {
+     "key": "doona-car-seat-stroller_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/doona_2019_us_car_seat_angle_nitro_black_1080x_11db97ce-6994-4897-b461-9ff66a249c5b.jpg?v=1750208182"
+    },
+    {
+     "key": "doona-car-seat-stroller_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/doona_2019_us_transformation_nitro_black_1080x_fa8a2c27-3fd5-46d3-a917-e36d8ade7b63.jpg?v=1750208182"
+    },
+    {
+     "key": "doona-car-seat-stroller_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/doona_2019_us_stroller_angle_open_nitro_black_1080x_73d7c495-d5ea-48aa-a6b2-4543e1cfa6fe.jpg?v=1750208182"
+    },
+    {
+     "key": "doona-car-seat-stroller_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/6_latch_base_us_1_1080x_9e4157ae-a62d-4178-be9f-95e07b4ea208.jpg?v=1750208182"
+    },
+    {
+     "key": "doona-car-seat-stroller_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/car-seat-4897055660640-doona-car-seat-stroller-w-base-storm-grey-special-order-15623500464177_1630x2048_8ba19d15-c81e-4244-aa5e-0a5c370961a1.jpg?v=1750208182"
+    },
+    {
+     "key": "doona-car-seat-stroller_9",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Doona_2018_EU_Evolution_Blush_Pink.webp?v=1750208351"
+    },
+    {
+     "key": "doona-car-seat-stroller_10",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Doona_EU_Blush_Pink_35605.webp?v=1750208351"
+    }
+   ],
+   "img": "doona-car-seat-stroller",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/products/doona_us_latch_car_seat_stroller_nitro_black_1080x_279fcf7d-998f-414b-abd4-5f5f9e8377b7.jpg?v=1620250742"
+  },
+  {
+   "id": "fagus-mini-wooden-pickup-truck",
+   "type": "cars",
+   "brand": "Fagus",
+   "line": "Mini Wooden Pickup Truck (green)",
+   "uses": [
+    "Beech wood body",
+    "Wooden wheels"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Green colour on the side panels",
+    "Wood finish",
+    "Axles"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Green colour on the side panels",
+     "Wood finish"
+    ],
+    "parts": [
+     "Axles"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "age": {
+    "min_months": 18,
+    "text": "Recommended for children ages 18 months and up"
+   },
+   "quote": "MATERIALS : Made from beech wood",
+   "note": "7.48-inch pickup truck with an open cab window as a handhold, made in Germany.",
+   "products": [
+    {
+     "name": "Fagus Mini Green Wooden Pickup Truck",
+     "url": "https://www.bellalunatoys.com/products/fagus-mini-green-wooden-pickup-truck",
+     "store": "Bella Luna Toys",
+     "price": "$47.30 (out of stock)",
+     "ships_from": "US",
+     "shipping": null
+    }
+   ],
+   "read": "2026-12-04",
+   "photos": [
+    {
+     "key": "fagus-mini-wooden-pickup-truck",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/fagus-wooden-mini-truck-green.jpg?v=1794520593"
+    }
+   ],
+   "img": "fagus-mini-wooden-pickup-truck",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/files/fagus-wooden-mini-truck-green.jpg?v=1794520593"
+  },
+  {
+   "id": "fairyshadow-selkie-doll",
+   "type": "dolls",
+   "brand": "Fairyshadow",
+   "line": "Selkie Doll (5 in)",
+   "uses": [
+    "Cotton knit skin",
+    "100% wool stuffing"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Fibre of the gray velour hood and tail",
+    "Thread",
+    "Dyes",
+    "Face embroidery"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Fibre of the gray velour hood and tail"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "age": {
+    "min_months": 36,
+    "text": "Ages 3+"
+   },
+   "quote": "Gray velour hood and tail, cotton knit skin, stuffed with 100% wool.",
+   "note": "Five-inch seal-baby doll with a hood and tail, sewn by hand in Bodega, California; peach, tan or brown skin tone.",
+   "products": [
+    {
+     "name": "Fairyshadow Selkie Doll",
+     "url": "https://mytoywagon.com/products/fairyshadow-selkie-doll",
+     "store": "My Toy Wagon",
+     "price": "$25.00",
+     "ships_from": "US",
+     "shipping": "$10.95, or free on orders $150+ (lower 48)"
+    }
+   ],
+   "read": "2026-12-04",
+   "photos": [
+    {
+     "key": "fairyshadow-selkie-doll",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/FairyshadowSelkieDoll1.png?v=1795384296"
+    },
+    {
+     "key": "fairyshadow-selkie-doll_2",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/FairyshadowSelkieDolltan_711ed9d3-5528-46a0-985f-b92aaa56dae7.png?v=1795384439"
+    },
+    {
+     "key": "fairyshadow-selkie-doll_3",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/FairyshadowSelkieDollDarkorBrown.png?v=1795384455"
+    }
+   ],
+   "img": "fairyshadow-selkie-doll",
+   "img_src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/FairyshadowSelkieDoll1.png?v=1795384296"
+  },
+  {
+   "id": "haba-rainbow-world-baby-ball",
+   "type": "balls",
+   "brand": "HABA",
+   "line": "Rainbow World Baby Ball 4.5\"",
+   "uses": [],
+   "free": [],
+   "outside": [
+    "Plastic cover",
+    "Polyester filling"
+   ],
+   "unconfirmed": [
+    "Printing inks"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Printing inks"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "age": {
+    "min_months": 6,
+    "text": "Great for babies 6 months and up"
+   },
+   "quote": "Easy to clean cover is made of plastic and filling is polyester.",
+   "note": "Soft 4.5-inch ball printed with animals and pictures.",
+   "products": [
+    {
+     "name": "Haba Rainbow World Baby Ball 4.5\"",
+     "url": "https://www.thenaturalbabyco.com/products/haba-rainbow-world-baby-ball-4-5",
+     "store": "The Natural Baby Co",
+     "price": "$4.99",
+     "ships_from": "US",
+     "shipping": null
+    }
+   ],
+   "read": "2026-12-04",
+   "photos": [
+    {
+     "key": "haba-rainbow-world-baby-ball",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Screenshot2024-12-11at11.44.46AM.png?v=1734171146"
+    },
+    {
+     "key": "haba-rainbow-world-baby-ball_2",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Screenshot_2024-12-11_at_11.44.55_AM.png?v=1734790213"
+    }
+   ],
+   "img": "haba-rainbow-world-baby-ball",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Screenshot2024-12-11at11.44.46AM.png?v=1734171146"
+  },
+  {
+   "id": "konges-slojd-magic-water-book",
+   "type": "books",
+   "brand": "Konges Sløjd",
+   "line": "Magic Water Book",
+   "uses": [
+    "100% paper boards"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Refillable water brush pen",
+    "Printing inks"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Refillable water brush pen"
+    ],
+    "parts": [
+     "Refillable water brush pen"
+    ],
+    "color": [
+     "Printing inks"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "fsc"
+   ],
+   "age": {
+    "min_months": 36,
+    "text": "Suitable from 3y+"
+   },
+   "quote": "Materials 100% PAPER",
+   "note": "Seven reusable colouring boards with line drawings that show colours when wet, plus a refillable water brush pen.",
+   "products": [
+    {
+     "name": "Magic Water Book - bunny sweetheart",
+     "url": "https://kongessloejd.com/en-us/products/magic-water-book-creative-play-bunny-sweetheart",
+     "store": "Konges Sløjd",
+     "price": "$28.00 (sold out)",
+     "ships_from": "US",
+     "shipping": "Free standard delivery on orders over $150"
+    }
+   ],
+   "read": "2026-12-04",
+   "photos": [
+    {
+     "key": "konges-slojd-magic-water-book",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS103882_P99008_1_2__250128080314.jpg?v=1753359565"
+    },
+    {
+     "key": "konges-slojd-magic-water-book_2",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS103882_P99008_2_1__250128080314.jpg?v=1753359565"
+    }
+   ],
+   "img": "konges-slojd-magic-water-book",
+   "img_src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS103882_P99008_1_2__250128080314.jpg?v=1753359565"
+  },
+  {
+   "id": "konges-slojd-my-scratch-book",
+   "type": "art",
+   "brand": "Konges Sløjd",
+   "line": "My Scratch Book",
+   "uses": [
+    "100% paper scratch drawings",
+    "Bamboo scratching pen"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Scratch-off coating",
+    "Printing inks"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Scratch-off coating"
+    ],
+    "color": [
+     "Scratch-off coating",
+     "Printing inks"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "fsc"
+   ],
+   "age": {
+    "min_months": 36,
+    "text": "Not suitable for children under 36 months"
+   },
+   "quote": "Scratch book set containing a bamboo pen for scratching and 15 A5 scratch drawings.",
+   "note": "Fifteen A5 scratch drawings with a bamboo pen.",
+   "products": [
+    {
+     "name": "My Scratch Book FSC - multi",
+     "url": "https://kongessloejd.com/en-us/products/my-scratch-book-fsc-creative-play-multi",
+     "store": "Konges Sløjd",
+     "price": "$18.00 (sold out)",
+     "ships_from": "US",
+     "shipping": "Free standard delivery on orders over $150"
+    }
+   ],
+   "read": "2026-12-04",
+   "photos": [
+    {
+     "key": "konges-slojd-my-scratch-book",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS100991_S45064_1_240326083015.jpg?v=1741636673"
+    },
+    {
+     "key": "konges-slojd-my-scratch-book_2",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/MOOD_KS100870_S25036_KS100969_P25002_KS100991_S45064_1_240326085710.jpg?v=1741636673"
+    },
+    {
+     "key": "konges-slojd-my-scratch-book_3",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS100991_S45064_2_240326085459.jpg?v=1741636673"
+    },
+    {
+     "key": "konges-slojd-my-scratch-book_4",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS100991_S45064_4_240326085459.jpg?v=1741636673"
+    }
+   ],
+   "img": "konges-slojd-my-scratch-book",
+   "img_src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS100991_S45064_1_240326083015.jpg?v=1741636673"
+  },
+  {
+   "id": "konges-slojd-roi-rain-boots",
+   "type": "rain-boots",
+   "brand": "Konges Sløjd",
+   "line": "Roi Rain Boots",
+   "uses": [
+    "100% rubber boot"
+   ],
+   "free": [],
+   "outside": [
+    "100% polyester lining"
+   ],
+   "unconfirmed": [
+    "Rubber type (natural or synthetic)",
+    "Insole",
+    "Glue",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown",
+    "rubber": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Insole",
+     "Glue"
+    ],
+    "color": [
+     "Dyes"
+    ],
+    "rubber": [
+     "Rubber type (natural or synthetic)"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "quote": "Materials 100% Rubber 100% Polyester Lining",
+   "note": "Pull-on rain boots with back pull tabs, EU sizes 21 to 32.",
+   "products": [
+    {
+     "name": "Roi Rain Boots - kalamata",
+     "url": "https://kongessloejd.com/en-us/products/roi-rain-boots-rubber-boots-kalamata",
+     "store": "Konges Sløjd",
+     "price": "$82.00 (sold out)",
+     "ships_from": "US",
+     "shipping": "Free standard delivery on orders over $150"
+    }
+   ],
+   "read": "2026-12-04",
+   "photos": [
+    {
+     "key": "konges-slojd-roi-rain-boots",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105053_S20016_1_251216034744_25533429-a4d9-4e00-868c-22af4a0d7f8f.jpg?v=1767609219"
+    },
+    {
+     "key": "konges-slojd-roi-rain-boots_2",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105053_S20016_2_251216034744_ebf35ca7-b799-4cd7-81fa-79d7aa1a2dd0.jpg?v=1767609219"
+    },
+    {
+     "key": "konges-slojd-roi-rain-boots_3",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105053_S20016_3_251216034744_63f01dba-0cf8-426a-8cb8-a2a998ee3828.jpg?v=1767609219"
+    },
+    {
+     "key": "konges-slojd-roi-rain-boots_4",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105053_S20016_4_251216034744_4b1f3957-b763-4165-af43-04f18f3185aa.jpg?v=1767609219"
+    },
+    {
+     "key": "konges-slojd-roi-rain-boots_5",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105053_S20016_5_251216034745_f843df31-e423-4640-b2dc-17b650568a60.jpg?v=1767609219"
+    },
+    {
+     "key": "konges-slojd-roi-rain-boots_6",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105053_S20016_6_251216034745_363c736e-36f6-4bfe-aa7f-fc687e97eb07.jpg?v=1767609219"
+    },
+    {
+     "key": "konges-slojd-roi-rain-boots_7",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105053_S20016_7_251216034745.jpg?v=1767609219"
+    }
+   ],
+   "img": "konges-slojd-roi-rain-boots",
+   "img_src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105053_S20016_1_251216034744_25533429-a4d9-4e00-868c-22af4a0d7f8f.jpg?v=1767609219"
+  },
+  {
+   "id": "maileg-bunny-plush-medium",
+   "type": "animals",
+   "brand": "Maileg",
+   "line": "Bunny Plush, Medium (13 in)",
+   "uses": [],
+   "free": [],
+   "outside": [
+    "Polyester plush",
+    "Recycled polyester filling",
+    "PE pellets"
+   ],
+   "unconfirmed": [
+    "Bow",
+    "Thread",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "quote": "Primary Material Polyester Fillings Recycled Polyester/PE Pellets",
+   "note": "13.39-inch plush bunny with a bow around the neck. The page gives \"ALL AGES\" as the play age.",
+   "products": [
+    {
+     "name": "Maileg Bunny Plush, Medium- Cream Peach",
+     "url": "https://www.thenaturalbabyco.com/products/maileg-bunny-plush-medium-cream-peach",
+     "store": "The Natural Baby Co",
+     "price": "$40.00",
+     "ships_from": "US",
+     "shipping": null
+    }
+   ],
+   "read": "2026-12-04",
+   "photos": [
+    {
+     "key": "maileg-bunny-plush-medium",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/16-5994-01-preview.jpg?v=1772894004"
+    },
+    {
+     "key": "maileg-bunny-plush-medium_2",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/16-5994-00_01-preview.jpg?v=1772894003"
+    }
+   ],
+   "img": "maileg-bunny-plush-medium",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/files/16-5994-01-preview.jpg?v=1772894004"
+  },
+  {
+   "id": "nuna-swiv-stroller",
+   "type": "strollers",
+   "brand": "Nuna",
+   "line": "SWIV Stroller",
+   "uses": [
+    "Carbon fiber reinforced aluminum frame",
+    "Merino wool and TENCEL lyocell seat insert"
+   ],
+   "free": [],
+   "outside": [
+    "EVA foam-filled tires",
+    "Leatherette accents on the pushbar and armbar"
+   ],
+   "unconfirmed": [
+    "Fibre of the seat fabric and mesh",
+    "Canopy fabric",
+    "Water-repellent finish on the canopy",
+    "Harness and MagneTech buckles",
+    "Flame retardants"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "finish": "unknown",
+    "flame": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Fibre of the seat fabric and mesh",
+     "Canopy fabric"
+    ],
+    "parts": [
+     "Harness and MagneTech buckles"
+    ],
+    "finish": [
+     "Water-repellent finish on the canopy"
+    ],
+    "flame": [
+     "Flame retardants"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "quote": "Easily removable Merino wool and TENCEL lyocell insert provides ultra-soft comfort",
+   "note": "Stroller with button-activated 360° rotation on all four wheels and a reversible seat, for children up to 50 lbs. Includes cup holder, rain cover, carry bag and car seat adapter.",
+   "products": [
+    {
+     "name": "SWIV Stroller by Nuna",
+     "url": "https://pacifierkids.com/products/swiv-stroller-by-nuna",
+     "store": "Pacifier",
+     "price": "$1,000.00",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate shipping",
+     "variant": "Caviar/Chocolate"
+    }
+   ],
+   "read": "2026-12-04",
+   "photos": [
+    {
+     "key": "nuna-swiv-stroller",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2025-11-18T231521.438_8739a039-e11e-42b5-892f-9bbbde34fa80.jpg?v=1763479016"
+    },
+    {
+     "key": "nuna-swiv-stroller_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/SWIV_Caviar_Copenhagen_US_6054__1100x1100_web_e7a8.jpg?v=1763479016"
+    },
+    {
+     "key": "nuna-swiv-stroller_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/SWIV_Caviar_Copenhagen_US_5943__1100x1100_web_ab07.jpg?v=1763479016"
+    },
+    {
+     "key": "nuna-swiv-stroller_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/SWIV_Caviar_Copenhagen_US_6730__1100x1100_web_a7cd.jpg?v=1763479016"
+    },
+    {
+     "key": "nuna-swiv-stroller_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/SWIV_Caviar_Copenhagen_US_6325__1100x1100_web_4bca.jpg?v=1763479016"
+    },
+    {
+     "key": "nuna-swiv-stroller_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/SWIV_Caviar_Copenhagen_US_5843__1100x1100_web_f530.jpg?v=1763479016"
+    },
+    {
+     "key": "nuna-swiv-stroller_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/SWIV_Caviar_Copenhagen_US_5330__1100x1100_web_6e93.jpg?v=1763479016"
+    },
+    {
+     "key": "nuna-swiv-stroller_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/SWIV_Caviar_Copenhagen_US_6124__1100x1100_web_d044.jpg?v=1763479016"
+    },
+    {
+     "key": "nuna-swiv-stroller_9",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Nuna_SWIV_Granite_Armbar_Hand_Remove_US_web_ab55.jpg?v=1763479016"
+    },
+    {
+     "key": "nuna-swiv-stroller_10",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Nuna_SWIV_Caviar_Profile_US_web_214d.jpg?v=1763479016"
+    }
+   ],
+   "img": "nuna-swiv-stroller",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2025-11-18T231521.438_8739a039-e11e-42b5-892f-9bbbde34fa80.jpg?v=1763479016"
+  },
+  {
+   "id": "nuna-trvl-stroller",
+   "type": "strollers",
+   "brand": "Nuna",
+   "line": "TRVL Stroller with carry bag",
+   "uses": [],
+   "free": [],
+   "outside": [
+    "Leatherette accents on the push bar and arm bar"
+   ],
+   "unconfirmed": [
+    "Fibre of the seat fabric",
+    "Frame material",
+    "Canopy fabric",
+    "Water-repellent finish on the canopy",
+    "Wheels",
+    "Harness and buckle",
+    "Flame retardants"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "finish": "unknown",
+    "flame": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Fibre of the seat fabric",
+     "Frame material",
+     "Canopy fabric"
+    ],
+    "parts": [
+     "Wheels",
+     "Harness and buckle"
+    ],
+    "finish": [
+     "Water-repellent finish on the canopy"
+    ],
+    "flame": [
+     "Flame retardants"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "quote": "Luxe leatherette accented push bar and arm bar lend style to your strolls",
+   "note": "Self-folding compact travel stroller, 13.6 lbs, for children up to 50 lbs. The page says it is GREENGUARD Gold certified.",
+   "products": [
+    {
+     "name": "TRVL with Carry Bag by Nuna",
+     "url": "https://pacifierkids.com/products/trvl-with-travel-bag",
+     "store": "Pacifier",
+     "price": "$575.00",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate shipping",
+     "variant": "Ocean"
+    }
+   ],
+   "read": "2026-12-04",
+   "photos": [
+    {
+     "key": "nuna-trvl-stroller",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2025-10-17T111828.695.jpg?v=1760671161"
+    },
+    {
+     "key": "nuna-trvl-stroller_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/04688db9_ad24_47b6_b8c0_1e12184b0ab0_c8cb.jpg?v=1760671161"
+    },
+    {
+     "key": "nuna-trvl-stroller_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/e216c61c_fe67_4fcb_9b0e_58f72eb9e97e_50ae.jpg?v=1760671161"
+    },
+    {
+     "key": "nuna-trvl-stroller_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/79c334d6_78cc_4ba0_988c_4e5b9482c161_9c8c.jpg?v=1760671161"
+    },
+    {
+     "key": "nuna-trvl-stroller_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/Nuna_09272021_US_TRVL_TPS9341_web_dd80.jpg?v=1760671161"
+    },
+    {
+     "key": "nuna-trvl-stroller_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/Nuna_09272021_US_TRVL_TPS8968_web_dff1.jpg?v=1760671161"
+    },
+    {
+     "key": "nuna-trvl-stroller_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/008_StrollerNoTAVO_Comparison_Chart_US_Final_LR_0_cf10ca65-6596-4735-baa5-f81dc2bfd8f2.jpg?v=1760671161"
+    },
+    {
+     "key": "nuna-trvl-stroller_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/09c252cf_0220_4780_bfa6_e2f4129eda35_8fee.jpg?v=1760671161"
+    },
+    {
+     "key": "nuna-trvl-stroller_9",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/83427471_a420_4656_90a3_b43c6ac52bf8_9308.jpg?v=1760671161"
+    },
+    {
+     "key": "nuna-trvl-stroller_10",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/Nuna_TRVL_Caviar_Profile_CD_US_shadow_web_892b.jpg?v=1760671161"
+    }
+   ],
+   "img": "nuna-trvl-stroller",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2025-10-17T111828.695.jpg?v=1760671161"
+  },
+  {
+   "id": "tiny-land-wooden-activity-walker",
+   "type": "push",
+   "brand": "Tiny Land",
+   "line": "Premium Natural Wooden Activity Walker",
+   "uses": [
+    "Solid wood",
+    "Metal components",
+    "Varnishes and paints"
+   ],
+   "free": [
+    "Plastic"
+   ],
+   "outside": [
+    "MDF",
+    "Plywood"
+   ],
+   "unconfirmed": [
+    "Wood species",
+    "What the varnishes and paints are made of",
+    "Wheels (material not named)",
+    "Glue in the MDF and plywood"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "yes",
+    "wood": "yes",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "What the varnishes and paints are made of"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "us-toy"
+   ],
+   "age": {
+    "min_months": 12,
+    "text": "Recommended Age: 1yr.+"
+   },
+   "quote": "made from carefully polished natural wood, MDF, and metal components - no plastic",
+   "note": "Push walker with activity panels, four wooden blocks and adjustable wheel resistance. The page lists CPSIA, ASTM F963 and California Proposition 65.",
+   "products": [
+    {
+     "name": "Tiny Land® Premium Natural Wooden Activity Walker",
+     "url": "https://tinylandus.com/products/premium-natural-wooden-baby-walker",
+     "store": "Tiny Land",
+     "price": "$89.99 (sale; regular $99.99)",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $130 within the continental US"
+    }
+   ],
+   "read": "2026-12-04",
+   "photos": [
+    {
+     "key": "tiny-land-wooden-activity-walker",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/1_23356840-b5c6-40dd-983d-d586f3cc7cb0.webp?v=1795501262"
+    },
+    {
+     "key": "tiny-land-wooden-activity-walker_2",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/1_webp.webp?v=1792568933"
+    },
+    {
+     "key": "tiny-land-wooden-activity-walker_3",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/2__webp.webp?v=1792568938"
+    },
+    {
+     "key": "tiny-land-wooden-activity-walker_4",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/TLTGBW001RC-09_3000x_webp_03ebf7b3-1d2e-4ed6-bbcd-8e465f33cd6a.webp?v=1792568938"
+    },
+    {
+     "key": "tiny-land-wooden-activity-walker_5",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/Capture-One-Catalog2677111_7e872b2a-a248-48a0-a0b9-81aec712e188.webp?v=1792568947"
+    },
+    {
+     "key": "tiny-land-wooden-activity-walker_6",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/3__webp.webp?v=1792568933"
+    },
+    {
+     "key": "tiny-land-wooden-activity-walker_7",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/TLTGBW001RC-05_3000x__webp.webp?v=1792568935"
+    },
+    {
+     "key": "tiny-land-wooden-activity-walker_8",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/c__webp.webp?v=1792569080"
+    },
+    {
+     "key": "tiny-land-wooden-activity-walker_9",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/TLTGBW001RC-04_3000x.webp__webp.webp?v=1792568937"
+    },
+    {
+     "key": "tiny-land-wooden-activity-walker_10",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/TLTGBW001RC-01_3000x_e245ec63-be3b-4254-b444-5a89288e2415.webp?v=1792568947"
+    }
+   ],
+   "img": "tiny-land-wooden-activity-walker",
+   "img_src": "https://cdn.shopify.com/s/files/1/1558/2319/files/1_23356840-b5c6-40dd-983d-d586f3cc7cb0.webp?v=1795501262"
+  },
+  {
+   "id": "tiny-land-wooden-play-kitchen",
+   "type": "pretend",
+   "brand": "Tiny Land",
+   "line": "Wooden Play Kitchen with Storage",
+   "uses": [
+    "Gugertree wood",
+    "New Zealand pine",
+    "Water-based paint"
+   ],
+   "free": [],
+   "outside": [
+    "MDF",
+    "Plywood"
+   ],
+   "unconfirmed": [
+    "Cookware set (15 accessories)",
+    "Storage boxes",
+    "Knobs and faucet",
+    "Glue in the MDF and plywood",
+    "What the water-based paint is made of"
+   ],
+   "facts": {
+    "main": "no",
+    "wood": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Cookware set (15 accessories)",
+     "Knobs and faucet"
+    ],
+    "color": [
+     "What the water-based paint is made of"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "us-toy"
+   ],
+   "age": {
+    "min_months": 36,
+    "text": "Recommended Age: 3yr.+"
+   },
+   "quote": "Material: Eco-friendly MDF, plywood, Gugertree, and New Zealand pine with water-based paint.",
+   "note": "Play kitchen with cupboard, sink and storage bins; comes with a cookware set (15 pieces in all). The page lists ASTM F963, CE, EN71 and CPC.",
+   "products": [
+    {
+     "name": "Tiny Land® Wooden Play Kitchen with Storage for Creative Toddlers",
+     "url": "https://tinylandus.com/products/tiny-land-wooden-play-kitchen-with-storage-for-creative-toddlers",
+     "store": "Tiny Land",
+     "price": "$169.99 (sale; regular $204.99)",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $130 within the continental US",
+     "variant": "Cream"
+    }
+   ],
+   "read": "2026-12-04",
+   "photos": [
+    {
+     "key": "tiny-land-wooden-play-kitchen",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/TLTGPK004-1.webp?v=1748920141"
+    },
+    {
+     "key": "tiny-land-wooden-play-kitchen_2",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/2_-_-jpg.webp?v=1786948870"
+    },
+    {
+     "key": "tiny-land-wooden-play-kitchen_3",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/3_74eef665-0ecf-4b7e-93ef-9be12c4f17ac.webp?v=1784011938"
+    },
+    {
+     "key": "tiny-land-wooden-play-kitchen_4",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/TLTGPK004-4.webp?v=1748920172"
+    },
+    {
+     "key": "tiny-land-wooden-play-kitchen_5",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/7_85e8c980-1eca-4d71-b602-b05b3a6a033e.webp?v=1784011914"
+    },
+    {
+     "key": "tiny-land-wooden-play-kitchen_6",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/6_c8f1824a-d4fa-483b-a00e-d9b795192146.webp?v=1784011939"
+    },
+    {
+     "key": "tiny-land-wooden-play-kitchen_7",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/8_5fc4a287-a9b0-4fa8-8004-e1bc572e45a1.jpg?v=1776047029"
+    },
+    {
+     "key": "tiny-land-wooden-play-kitchen_8",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/5_7b1ab573-3b0e-4c11-9a08-5e9e7bb53368.webp?v=1784011942"
+    },
+    {
+     "key": "tiny-land-wooden-play-kitchen_9",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/TLTGPK004GN-01.webp?v=1776047029"
+    },
+    {
+     "key": "tiny-land-wooden-play-kitchen_10",
+     "src": "https://cdn.shopify.com/s/files/1/1558/2319/files/TLTGPK004GN-05_6d276269-a6f6-4b4f-86c0-275282900278.webp?v=1784011901"
+    }
+   ],
+   "img": "tiny-land-wooden-play-kitchen",
+   "img_src": "https://cdn.shopify.com/s/files/1/1558/2319/files/TLTGPK004-1.webp?v=1748920141"
+  },
+  {
+   "id": "uppababy-cruz-v3",
+   "type": "strollers",
+   "brand": "UPPAbaby",
+   "line": "Cruz V3 Stroller",
+   "uses": [
+    "Full-grain leather details"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Fibre of the seat and canopy fabrics",
+    "Frame",
+    "Never-flat tires",
+    "Magnetic buckle and harness",
+    "Basket",
+    "Flame retardants"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "flame": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Fibre of the seat and canopy fabrics",
+     "Frame"
+    ],
+    "parts": [
+     "Never-flat tires",
+     "Magnetic buckle and harness"
+    ],
+    "flame": [
+     "Flame retardants"
+    ]
+   },
+   "contains": [
+    "leather"
+   ],
+   "standards": [],
+   "age": {
+    "min_months": 0,
+    "text": "Suitable from birth to 50 lbs"
+   },
+   "quote": "Premium fabrics and full-grain, REACH-certified leather details",
+   "note": "Full-size single stroller with a reversible Toddler Seat and infant insert; takes a second child with the PiggyBack accessory.",
+   "products": [
+    {
+     "name": "Cruz V3 Stroller by UPPAbaby",
+     "url": "https://pacifierkids.com/products/cruz-v3-stroller-by-uppababy",
+     "store": "Pacifier",
+     "price": "$899.99",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate shipping"
+    }
+   ],
+   "read": "2026-12-04",
+   "photos": [
+    {
+     "key": "uppababy-cruz-v3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/0403-CRZ-CLM_1.webp?v=1755329814"
+    },
+    {
+     "key": "uppababy-cruz-v3_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/0403-CRZ_2.webp?v=1755329819"
+    },
+    {
+     "key": "uppababy-cruz-v3_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/0403-CRZ_3_NA-CN.webp?v=1755329823"
+    },
+    {
+     "key": "uppababy-cruz-v3_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/0403-CRZ-CLM_4.webp?v=1755329827"
+    },
+    {
+     "key": "uppababy-cruz-v3_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/0403-CRZ-CLM_5.webp?v=1755329831"
+    },
+    {
+     "key": "uppababy-cruz-v3_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/0403-CRZ-CLM_6.webp?v=1755329836"
+    },
+    {
+     "key": "uppababy-cruz-v3_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/0403-CRZ-CLM_7_NA-CN.webp?v=1755329842"
+    },
+    {
+     "key": "uppababy-cruz-v3_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/0403-CRZ-CLM_8_NA-CN.webp?v=1755329848"
+    },
+    {
+     "key": "uppababy-cruz-v3_9",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/0403-CRZ-CLM_9.webp?v=1755329852"
+    },
+    {
+     "key": "uppababy-cruz-v3_10",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/0403-CRZ-CLM_10.webp?v=1755329857"
+    }
+   ],
+   "img": "uppababy-cruz-v3",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/0403-CRZ-CLM_1.webp?v=1755329814"
   }
  ]
 }
