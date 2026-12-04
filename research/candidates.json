@@ -11361,7 +11361,8 @@
    "type": "floor-beds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same maker (Purveyor 15) and same clear-grade poplar as the listed Purveyor 15 unfinished poplar beds"
   },
   {
    "url": "https://radchildrensfurniture.com/products/spin-around-glitter-drum",
@@ -19570,7 +19571,8 @@
    "type": "freezer-trays",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same 100% food-grade silicone tray with embedded steel frame as the listed Souper Cubes 2 Tablespoon freezer tray (different portion size)"
   },
   {
    "url": "https://www.soupercubes.com/products/2-tablespoon-food-freezer-tray",
@@ -197344,7 +197346,8 @@
    "type": "freezer-trays",
    "source": "watchlist",
    "first_seen": "2026-11-13",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same LFGB silicone tray and lid with stainless steel wire as the listed Anyday Anytime Freezer Tray set"
   },
   {
    "url": "https://mushie.com/products/training-knife-set",
@@ -219103,7 +219106,8 @@
    "type": "cars",
    "source": "watchlist",
    "first_seen": "2026-11-25",
-   "status": "new"
+   "status": "listed",
+   "listing": "fagus-mini-wooden-pickup-truck"
   },
   {
    "url": "https://www.bellalunatoys.com/products/fagus-mini-yellow-wooden-bus",
@@ -219247,7 +219251,8 @@
    "type": "dolls",
    "source": "watchlist",
    "first_seen": "2026-11-25",
-   "status": "new"
+   "status": "listed",
+   "listing": "fairyshadow-selkie-doll"
   },
   {
    "url": "https://mytoywagon.com/products/fairyshadow-rose-pink-mermaid-doll",
@@ -220202,7 +220207,8 @@
    "type": "animals",
    "source": "watchlist",
    "first_seen": "2026-11-25",
-   "status": "new"
+   "status": "listed",
+   "listing": "maileg-bunny-plush-medium"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/maileg-bunny-size-3-chocolate-brown-knitted-shirt-and-skirt",
@@ -220805,7 +220811,8 @@
    "type": "stacking",
    "source": "watchlist",
    "first_seen": "2026-11-25",
-   "status": "new"
+   "status": "listed",
+   "listing": "haba-rainbow-world-baby-ball"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/haba-kullerbu-green-racer-with-momentum-motor-copy",
@@ -228005,7 +228012,8 @@
    "type": "balls",
    "source": "watchlist",
    "first_seen": "2026-11-28",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Product page redirects to the store home page"
   },
   {
    "url": "https://easytot.com/products/blush-petal-music-box-dress",
