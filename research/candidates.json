@@ -23613,7 +23613,8 @@
    "type": "sheets",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "under-the-nile-playard-sheet"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/under-the-nile-organic-footie",
@@ -23622,7 +23623,8 @@
    "type": "pajamas",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "under-the-nile-organic-footie"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/under-the-nile-girls-undershirt",
@@ -23726,7 +23728,8 @@
    "type": "shoes",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "manymonths-winter-booties"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/mother-ease-uno-all-in-one-diaper",
@@ -24187,7 +24190,8 @@
    "type": "pajamas",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "ruskovilla-wool-body-suit-with-feet"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/ruskovilla-long-leg-nappy-pants",
@@ -50877,7 +50881,8 @@
    "type": "food-storage",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "bella-luna-nature-treasure-hunt-lunch-bag"
   },
   {
    "url": "https://www.bellalunatoys.com/products/around-the-day-waldorf-daily-planner",
@@ -90114,7 +90119,8 @@
    "type": "plates",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "mushie-square-dinnerware-plates"
   },
   {
    "url": "https://thebabypenguin.com/products/snack-cup",
@@ -90616,7 +90622,8 @@
    "type": "shoes",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "ella-bonna-duck-soft-sole-moccasins"
   },
   {
    "url": "https://thebabypenguin.com/products/anti-slip-sole-fleece-baby-booties-newborn-home-booties-sweat-proof-organic-cotton-lining-taba",
@@ -106773,7 +106780,8 @@
    "type": "silks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "page names no material"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/carousel-seek-find-playsilk",
@@ -110912,7 +110920,8 @@
    "type": "silks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "page redirects to the store home page"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/camping-seek-find-playsilk",
