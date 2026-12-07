@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -62593,6 +62593,1073 @@
    ],
    "img": "under-the-nile-playard-sheet",
    "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/files/utn-crib-dino.jpg?v=1754609281"
+  },
+  {
+   "id": "goki-8-tone-xylophone",
+   "type": "instruments",
+   "brand": "Goki",
+   "line": "8-Tone Xylophone",
+   "uses": [
+    "Wooden frame and mallets",
+    "Metal bars"
+   ],
+   "unconfirmed": [
+    "Which metal",
+    "Colour coating on the bars",
+    "Pins or spacers holding the bars",
+    "Wood finish"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Pins or spacers holding the bars"
+    ],
+    "color": [
+     "Colour coating on the bars",
+     "Wood finish"
+    ]
+   },
+   "age": {
+    "min_months": 36,
+    "text": "Ages 3+"
+   },
+   "quote": "Wood and metal 10.25\" x 5\" x 1.30\" Ages 3+",
+   "note": "Eight rainbow-coloured metal bars on a wooden frame, with two wooden mallets; 10.25 x 5 x 1.30 in. Sold out at Acorn Toy Shop when read.",
+   "products": [
+    {
+     "name": "Goki 8-Tone Xylophone",
+     "url": "https://www.acorntoyshop.com/products/xylophone-8-tones",
+     "store": "Acorn Toy Shop",
+     "price": "$36.00",
+     "ships_from": null,
+     "shipping": "Orders over $200 ship free"
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-07",
+   "photos": [
+    {
+     "key": "goki-8-tone-xylophone",
+     "src": "https://cdn.shopify.com/s/files/1/0050/2048/3699/files/Goki_8-Tone_Xylophone.png?v=1792691785"
+    },
+    {
+     "key": "goki-8-tone-xylophone_2",
+     "src": "https://cdn.shopify.com/s/files/1/0050/2048/3699/files/Goki_8-Tone_Xylophone2.png?v=1792691785"
+    }
+   ],
+   "img": "goki-8-tone-xylophone",
+   "img_src": "https://cdn.shopify.com/s/files/1/0050/2048/3699/files/Goki_8-Tone_Xylophone.png?v=1792691785"
+  },
+  {
+   "id": "home-of-wool-basta-kids-wool-mattress-topper",
+   "type": "protectors",
+   "brand": "Basta (Home of Wool)",
+   "line": "Basta Kids Essential Wool Mattress Topper, 1.6 in",
+   "uses": [
+    "GOTS-certified organic virgin wool filling",
+    "GOTS-certified organic cotton cover"
+   ],
+   "free": [
+    "Synthetic foam",
+    "Polyester or synthetic fillers",
+    "Chemical flame retardants",
+    "Dyes and bleach in the cover",
+    "Added glues"
+   ],
+   "unconfirmed": [
+    "Wool treatment",
+    "Thread"
+   ],
+   "facts": {
+    "main": "yes",
+    "flame": "yes",
+    "organic": "yes",
+    "color": "yes",
+    "wool": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "wool": [
+     "Wool treatment"
+    ],
+    "parts": [
+     "Thread"
+    ]
+   },
+   "standards": [
+    "gots",
+    "oeko-tex"
+   ],
+   "quote": "Filled with GOTS-certified organic virgin wool and wrapped in a durable GOTS-certified organic cotton cover",
+   "note": "Kids' sizes 52 x 28 in (132 x 71 cm), 120 x 60 cm, 140 x 70 cm and 132 x 70 cm. Made to order; standard production time 25 business days.",
+   "products": [
+    {
+     "name": "Basta Kids Essential Wool Mattress Topper",
+     "url": "https://homeofwool.com/shop/basta-kids-essential-wool-mattress-topper/",
+     "store": "Home of Wool",
+     "price": "$90 – $111 (sale; was $122 – $150)",
+     "ships_from": null,
+     "shipping": "Free shipping on orders over $150"
+    }
+   ],
+   "outside": [],
+   "contains": [],
+   "read": "2026-12-07",
+   "photos": [
+    {
+     "key": "home-of-wool-basta-kids-wool-mattress-topper",
+     "src": "https://cdn.homeofwool.com/cdn-cgi/imagedelivery/fzSmAVZVUFOKDu5355RCnw/d4cc953a-f015-467c-ca2e-48e434a38600/w=1536,h=1536,fit=crop"
+    },
+    {
+     "key": "home-of-wool-basta-kids-wool-mattress-topper_2",
+     "src": "https://cdn.homeofwool.com/cdn-cgi/imagedelivery/fzSmAVZVUFOKDu5355RCnw/0d4cde91-5a8d-4d79-24c6-380b7f3e0e00/w=1674,h=1674,fit=crop"
+    },
+    {
+     "key": "home-of-wool-basta-kids-wool-mattress-topper_3",
+     "src": "https://cdn.homeofwool.com/cdn-cgi/imagedelivery/fzSmAVZVUFOKDu5355RCnw/14ee51e3-a7a1-45eb-a3c0-8f4a4beeb800/w=1920,h=1536"
+    },
+    {
+     "key": "home-of-wool-basta-kids-wool-mattress-topper_4",
+     "src": "https://cdn.homeofwool.com/cdn-cgi/imagedelivery/fzSmAVZVUFOKDu5355RCnw/a3f9b0e1-136b-4399-1923-11831e46b700/w=1920,h=1536"
+    },
+    {
+     "key": "home-of-wool-basta-kids-wool-mattress-topper_5",
+     "src": "https://cdn.homeofwool.com/cdn-cgi/imagedelivery/fzSmAVZVUFOKDu5355RCnw/488c237c-8755-4ea0-3f64-dbee21f91c00/w=1920,h=1536"
+    },
+    {
+     "key": "home-of-wool-basta-kids-wool-mattress-topper_6",
+     "src": "https://cdn.homeofwool.com/cdn-cgi/imagedelivery/fzSmAVZVUFOKDu5355RCnw/d1e1b08c-50a6-42ac-2002-e37fa847cf00/w=1920,h=1536"
+    },
+    {
+     "key": "home-of-wool-basta-kids-wool-mattress-topper_7",
+     "src": "https://cdn.homeofwool.com/cdn-cgi/imagedelivery/fzSmAVZVUFOKDu5355RCnw/50a96a9a-e33b-442b-81ba-b8e507d90d00/w=1920,h=1536"
+    }
+   ],
+   "img": "home-of-wool-basta-kids-wool-mattress-topper",
+   "img_src": "https://cdn.homeofwool.com/cdn-cgi/imagedelivery/fzSmAVZVUFOKDu5355RCnw/d4cc953a-f015-467c-ca2e-48e434a38600/w=1536,h=1536,fit=crop"
+  },
+  {
+   "id": "maple-landmark-games-to-go-two-sided-animals-puzzle",
+   "type": "puzzles",
+   "brand": "Maple Landmark",
+   "line": "Games To Go Two-Sided Animals Wooden Puzzle, 9 pieces",
+   "outside": [
+    "Hardwood plywood"
+   ],
+   "unconfirmed": [
+    "Printing ink",
+    "Glue in the plywood",
+    "Fibre of the cloth storage bag"
+   ],
+   "facts": {
+    "wood": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Printing ink"
+    ]
+   },
+   "age": {
+    "min_months": 36,
+    "text": "Recommended age: 3 years and up."
+   },
+   "quote": "Made from hardwood plywood with printed animal artwork.",
+   "note": "Reversible 9-piece puzzle, 7 in square and about 1/8 in thick: jungle and safari animals on one side, farm animals on the other, with a cloth storage bag. Made by Maple Landmark in Vermont, USA.",
+   "products": [
+    {
+     "name": "Maple Landmark Games To Go Two-Sided Animals Wooden Puzzle, 9 Pieces",
+     "url": "https://thebabypenguin.com/products/games-to-go-two-sided-animals-wooden-puzzle",
+     "store": "The Baby Penguin",
+     "price": "$16.70",
+     "ships_from": "US",
+     "shipping": "Free standard shipping on orders of $50 or more within the contiguous United States"
+    }
+   ],
+   "uses": [],
+   "free": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-07",
+   "photos": [
+    {
+     "key": "maple-landmark-games-to-go-two-sided-animals-puzzle",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/maple-landmark-42141-01-original-20261010.jpg?v=1791668853"
+    },
+    {
+     "key": "maple-landmark-games-to-go-two-sided-animals-puzzle_2",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/maple-landmark-42141-02-original-20261010.jpg?v=1791668866"
+    },
+    {
+     "key": "maple-landmark-games-to-go-two-sided-animals-puzzle_3",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/maple-landmark-42141-03-original-20261010.jpg?v=1791668916"
+    }
+   ],
+   "img": "maple-landmark-games-to-go-two-sided-animals-puzzle",
+   "img_src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/maple-landmark-42141-01-original-20261010.jpg?v=1791668853"
+  },
+  {
+   "id": "mushie-chunky-knit-beanie",
+   "type": "accessories",
+   "brand": "Mushie",
+   "line": "Chunky Knit Beanie",
+   "uses": [
+    "100% organic cotton"
+   ],
+   "unconfirmed": [
+    "Dyes",
+    "Thread"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "organic": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes"
+    ]
+   },
+   "age": {
+    "min_months": 0,
+    "max_months": 9,
+    "text": "Sizes 0-3 Months, 3-6 Months and 6-9 Months"
+   },
+   "quote": "What's included: 1 beanie - 100% organic cotton",
+   "note": "Chunky knit baby beanie in Beige, Blush and Light Mint. The page says it is “Third-party tested to meet CPSIA, ASTM, and Prop 65 standards”.",
+   "products": [
+    {
+     "name": "Chunky Knit Beanie",
+     "url": "https://mushie.com/products/chunky-knit-beanie",
+     "store": "Mushie",
+     "price": "$21.00",
+     "ships_from": null,
+     "shipping": null
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-07",
+   "photos": [
+    {
+     "key": "mushie-chunky-knit-beanie",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/hat_ivory.jpg?v=1752248561"
+    },
+    {
+     "key": "mushie-chunky-knit-beanie_2",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/FULL_KNIT_SET_Ivory_f5e5734a-e550-47f1-b4cf-c3d5fb9a8f7a.jpg?v=1752248562"
+    },
+    {
+     "key": "mushie-chunky-knit-beanie_3",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/jess-shoot-5.jpg?v=1752248562"
+    },
+    {
+     "key": "mushie-chunky-knit-beanie_4",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/labor_sticker_shoots-45.jpg?v=1752248562"
+    },
+    {
+     "key": "mushie-chunky-knit-beanie_5",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/labor_sticker_shoots-53.jpg?v=1752248562"
+    },
+    {
+     "key": "mushie-chunky-knit-beanie_6",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/maja_4thjuly-11.jpg?v=1752248562"
+    },
+    {
+     "key": "mushie-chunky-knit-beanie_7",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/maja_4thjuly-20.jpg?v=1752248562"
+    },
+    {
+     "key": "mushie-chunky-knit-beanie_8",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/knit_clothes-14.jpg?v=1752248563"
+    },
+    {
+     "key": "mushie-chunky-knit-beanie_9",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/knit_clothes-8-2.jpg?v=1752248563"
+    },
+    {
+     "key": "mushie-chunky-knit-beanie_10",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/knit_clothes-12-2.jpg?v=1752248563"
+    }
+   ],
+   "img": "mushie-chunky-knit-beanie",
+   "img_src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/hat_ivory.jpg?v=1752248561"
+  },
+  {
+   "id": "mushie-ribbed-baby-blanket",
+   "type": "blankets",
+   "brand": "Mushie",
+   "line": "Ribbed Baby Blanket, 35 x 35 in",
+   "uses": [
+    "Organic cotton"
+   ],
+   "unconfirmed": [
+    "Share of organic cotton (no percentage given)",
+    "Dyes",
+    "Thread"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "organic": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Share of organic cotton (no percentage given)"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "quote": "Made from soft, organic cotton, our ribbed baby blanket is a gentle companion",
+   "note": "Lightweight ribbed-knit blanket in Blush, Tan, Ivory, Roman Green and Tradewinds. The page says it is “Third-party tested to meet CPSIA, ASTM, and Prop 65 standards”.",
+   "products": [
+    {
+     "name": "Ribbed Baby Blanket",
+     "url": "https://mushie.com/products/ribbed-baby-blanket",
+     "store": "Mushie",
+     "price": "$24.99",
+     "ships_from": null,
+     "shipping": null
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-07",
+   "photos": [
+    {
+     "key": "mushie-ribbed-baby-blanket",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Blush_RibbedBabyBlanket.jpg?v=1754886571"
+    },
+    {
+     "key": "mushie-ribbed-baby-blanket_2",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/ribbed-baby-blanket-infographic.jpg?v=1771011797"
+    },
+    {
+     "key": "mushie-ribbed-baby-blanket_3",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/products/Blankets-24.jpg?v=1771011797"
+    },
+    {
+     "key": "mushie-ribbed-baby-blanket_4",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/shoot_6.11-15_0106ff7d-0441-48e6-aaca-d618a1743234.jpg?v=1771876780"
+    },
+    {
+     "key": "mushie-ribbed-baby-blanket_5",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/products/Blankets-13.jpg?v=1771876780"
+    },
+    {
+     "key": "mushie-ribbed-baby-blanket_6",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/products/babies_shoot-7.jpg?v=1771876780"
+    },
+    {
+     "key": "mushie-ribbed-baby-blanket_7",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/products/Day2_1-151.jpg?v=1771876780"
+    },
+    {
+     "key": "mushie-ribbed-baby-blanket_8",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/newborn_alyssa-17.jpg?v=1771876780"
+    },
+    {
+     "key": "mushie-ribbed-baby-blanket_9",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Olivia_malmo_shoot-17_293cfb04-5ff2-4c8b-b6a8-fa1846b21192.jpg?v=1771876780"
+    },
+    {
+     "key": "mushie-ribbed-baby-blanket_10",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Strechyswaddle_bigflatlay-22.jpg?v=1771876780"
+    }
+   ],
+   "img": "mushie-ribbed-baby-blanket",
+   "img_src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Blush_RibbedBabyBlanket.jpg?v=1754886571"
+  },
+  {
+   "id": "piccalio-arcc-kids-chair",
+   "type": "furniture",
+   "brand": "Piccalio",
+   "line": "Arcc Kids Chair",
+   "outside": [
+    "FSC beech plywood"
+   ],
+   "unconfirmed": [
+    "Glue in the plywood",
+    "Finish (“non-toxic materials”, not named)",
+    "Wood stain on the Walnut, Tomato and Powder Blue colours"
+   ],
+   "facts": {
+    "wood": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Finish (“non-toxic materials”, not named)",
+     "Wood stain on the Walnut, Tomato and Powder Blue colours"
+    ]
+   },
+   "standards": [
+    "fsc",
+    "us-toy"
+   ],
+   "age": {
+    "min_months": 36,
+    "max_months": 72,
+    "text": "Age recommendation: 3 to 6 years old"
+   },
+   "quote": "Materials: FSC® beech plywood",
+   "note": "Arched chair, 23.3 x 11.8 x 11.5 in, seat height 11.9 in, weight limit 165 lb. Flat-packed; made in Europe, the page says. Pre-order when read, estimated shipping mid-December 2026.",
+   "products": [
+    {
+     "name": "Arcc Kids Chair",
+     "url": "https://www.piccalio.com/products/arcc-kids-chair",
+     "store": "Piccalio",
+     "price": "$199",
+     "ships_from": null,
+     "shipping": null
+    }
+   ],
+   "uses": [],
+   "free": [],
+   "contains": [],
+   "read": "2026-12-07",
+   "photos": [
+    {
+     "key": "piccalio-arcc-kids-chair",
+     "src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/Piccalio-Arcc-Kids-Chair-Beech-Studio.jpg?v=1793916343"
+    },
+    {
+     "key": "piccalio-arcc-kids-chair_2",
+     "src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/Piccalio-Arcc-Kids-Chair-Beech-Bedroom-Books-Wellies.jpg?v=1793739489"
+    },
+    {
+     "key": "piccalio-arcc-kids-chair_3",
+     "src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/Piccalio-Arcc-Kids-Table-Chair-Beech-Bedroom-Girl-Drawing.jpg?v=1793740979"
+    },
+    {
+     "key": "piccalio-arcc-kids-chair_4",
+     "src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/Piccalio-Arcc-Kids-Table-Chair-Beech-Bedroom-Girl-Drawing-Closeup.jpg?v=1793739489"
+    },
+    {
+     "key": "piccalio-arcc-kids-chair_5",
+     "src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/Piccalio-Arcc-Kids-Table-Chair-Beech-Tomato-Closeup-Coloring-Pages-Crayons.jpg?v=1793739489"
+    },
+    {
+     "key": "piccalio-arcc-kids-chair_6",
+     "src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/Piccalio-Arcc-Kids-Chair-Beech-Walnut-Tomato-Powder-Blue-Wood-Panel.jpg?v=1793739489"
+    }
+   ],
+   "img": "piccalio-arcc-kids-chair",
+   "img_src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/Piccalio-Arcc-Kids-Chair-Beech-Studio.jpg?v=1793916343"
+  },
+  {
+   "id": "plantoys-modern-wooden-childs-chair",
+   "type": "furniture",
+   "brand": "PlanToys",
+   "line": "Modern Wooden Child's Chair",
+   "uses": [
+    "Rubberwood"
+   ],
+   "free": [
+    "Formaldehyde in the glue"
+   ],
+   "unconfirmed": [
+    "Construction of the bent wood (solid or layered, not stated)",
+    "Which glue (“formaldehyde-free”, type not named)",
+    "Make-up of the “organic pigments and water-based dyes”",
+    "Water based coatings"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Construction of the bent wood (solid or layered, not stated)"
+    ],
+    "color": [
+     "Make-up of the “organic pigments and water-based dyes”",
+     "Water based coatings"
+    ]
+   },
+   "quote": "MATERIALS : Made using chemical-free rubberwood, formaldehyde-free glue, organic pigments and water-based dyes.",
+   "note": "Bent-wood chair, 11.77 x 10.83 x 13.94 in, seat height 8.5 in, maximum weight 170 lb. Made in Thailand; ships directly from the manufacturer.",
+   "products": [
+    {
+     "name": "PLANTOYS Modern Wooden Child's Chair",
+     "url": "https://www.bellalunatoys.com/products/plan-toys-modern-wooden-childs-chair",
+     "store": "Bella Luna Toys",
+     "price": "$79.99",
+     "ships_from": null,
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-07",
+   "photos": [
+    {
+     "key": "plantoys-modern-wooden-childs-chair",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/8701_-_Packshot_-_01.jpg?v=1708027018"
+    }
+   ],
+   "img": "plantoys-modern-wooden-childs-chair",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/files/8701_-_Packshot_-_01.jpg?v=1708027018"
+  },
+  {
+   "id": "plantoys-oval-xylophone",
+   "type": "instruments",
+   "brand": "PlanToys",
+   "line": "Oval Xylophone (5 panels)",
+   "uses": [
+    "Rubberwood"
+   ],
+   "unconfirmed": [
+    "Colour on the five panels",
+    "Material of the mallet",
+    "Glue"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Colour on the five panels"
+    ]
+   },
+   "age": {
+    "min_months": 12,
+    "text": "Recommendations : 12 months +"
+   },
+   "quote": "Material: natural rubber wood from rubber trees",
+   "note": "Five coloured panels on an oval wooden body, 7.09 x 10.83 x 2.36 in; the page says it “may not be musically accurate”. Made in Thailand. Backordered at My Sweet Muffin when read.",
+   "products": [
+    {
+     "name": "Plan Toys Oval Xylophone",
+     "url": "https://www.mysweetmuffin.com/products/plan-toys-oval-xylophone",
+     "store": "My Sweet Muffin",
+     "price": "$32.00",
+     "ships_from": "US",
+     "shipping": "$7 flat rate under $75; free standard shipping over $75"
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-07",
+   "photos": [
+    {
+     "key": "plantoys-oval-xylophone",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Xylophone.jpg?v=1621766023"
+    },
+    {
+     "key": "plantoys-oval-xylophone_2",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Xylophone3.jpg?v=1621766023"
+    },
+    {
+     "key": "plantoys-oval-xylophone_3",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Xylophone1.jpg?v=1621766023"
+    },
+    {
+     "key": "plantoys-oval-xylophone_4",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Xylophone2.jpg?v=1621766023"
+    }
+   ],
+   "img": "plantoys-oval-xylophone",
+   "img_src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Xylophone.jpg?v=1621766023"
+  },
+  {
+   "id": "sarahs-silks-northern-coast-silk-tutu",
+   "type": "silks",
+   "brand": "Sarah's Silks",
+   "line": "Northern Coast Silk Tutu",
+   "uses": [
+    "100% silk"
+   ],
+   "unconfirmed": [
+    "Which dyes (“non-toxic and sustainable dyes”, not named)",
+    "Fibre of the elastic waistband",
+    "Thread"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Fibre of the elastic waistband"
+    ],
+    "color": [
+     "Which dyes (“non-toxic and sustainable dyes”, not named)"
+    ],
+    "parts": [
+     "Fibre of the elastic waistband"
+    ]
+   },
+   "age": {
+    "min_months": 36,
+    "text": "Fits most children ages 3 to 8."
+   },
+   "quote": "MATERIALS : 100% silk with non-toxic and sustainable dyes, elastic.",
+   "note": "Two layers of heavyweight silk on an elastic waist that stretches from 19 to 26 in; Tidewater Blue, Moss Agate Green or Rosehip Pink. Made in China and hand finished in the USA, the page says.",
+   "products": [
+    {
+     "name": "Sarah's Silks Northern Coast Silk Tutu",
+     "url": "https://www.bellalunatoys.com/products/sarahs-silks-northern-coast-silk-tutus",
+     "store": "Bella Luna Toys",
+     "price": "$39.20 (sale; was $49.00)",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $99 (contiguous US)"
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-07",
+   "photos": [
+    {
+     "key": "sarahs-silks-northern-coast-silk-tutu",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/northern-coast-sarahs-silks-tutus.jpg?v=1706549235"
+    },
+    {
+     "key": "sarahs-silks-northern-coast-silk-tutu_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/sarahs-silks-northern-coast-playsilks-tutus-tidewater-ls.jpg?v=1706549235"
+    },
+    {
+     "key": "sarahs-silks-northern-coast-silk-tutu_3",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/sarahs-silks-northern-coast-playsilks-tutus-rosehip-ls.jpg?v=1706549235"
+    },
+    {
+     "key": "sarahs-silks-northern-coast-silk-tutu_4",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/sarahs-silks-northern-coast-playsilks-tutus-moss-ls.jpg?v=1706549235"
+    },
+    {
+     "key": "sarahs-silks-northern-coast-silk-tutu_5",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/moss-agate-sarahs-silks-tutu.jpg?v=1706549235"
+    },
+    {
+     "key": "sarahs-silks-northern-coast-silk-tutu_6",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/tidewater-sarahs-silks-tutu.jpg?v=1706549235"
+    }
+   ],
+   "img": "sarahs-silks-northern-coast-silk-tutu",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/files/northern-coast-sarahs-silks-tutus.jpg?v=1706549235"
+  },
+  {
+   "id": "savvy-rest-savvy-baby-mattress-pad",
+   "type": "protectors",
+   "brand": "Savvy Rest",
+   "line": "Savvy Baby Mattress Pad (crib, 28 x 52 in)",
+   "uses": [
+    "Natural wool"
+   ],
+   "free": [
+    "Bleaching (“unbleached”)"
+   ],
+   "unconfirmed": [
+    "Wool treatment",
+    "Thread"
+   ],
+   "facts": {
+    "main": "yes",
+    "wool": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "wool": [
+     "Wool treatment"
+    ],
+    "parts": [
+     "Thread"
+    ]
+   },
+   "quote": "Densely woven to resist moisture breakthrough, the natural wool crib mattress pad protects your baby’s mattress. Natural, unbleached color.",
+   "note": "Woven wool pad that lies over a crib mattress; no ties. Hand wash and line dry, the page says.",
+   "products": [
+    {
+     "name": "Savvy Baby Mattress Pad",
+     "url": "https://savvyrest.com/product/savvy-baby-mattress-pad/",
+     "store": "Savvy Rest",
+     "price": "$69.00",
+     "ships_from": null,
+     "shipping": "Usually ships within 1 week; shipping cost not shown"
+    }
+   ],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-07",
+   "photos": [
+    {
+     "key": "savvy-rest-savvy-baby-mattress-pad",
+     "src": "https://savvyrest.com/wp-content/uploads/2023/03/IMG_6853.jpg"
+    }
+   ],
+   "img": "savvy-rest-savvy-baby-mattress-pad",
+   "img_src": "https://savvyrest.com/wp-content/uploads/2023/03/IMG_6853.jpg"
+  },
+  {
+   "id": "senger-naturwelt-small-cuddly-whale-warming-pillow",
+   "type": "pillows",
+   "brand": "Senger Naturwelt",
+   "line": "Organic Small Cuddly Whale Warming Pillow",
+   "uses": [
+    "GOTS-certified organic cotton plush",
+    "Sheep's wool filling",
+    "Grape seed filling in the removable pillow"
+   ],
+   "unconfirmed": [
+    "Fabric of the removable inner pillow",
+    "Zipper",
+    "Embroidery thread",
+    "Dyes in the gray plush",
+    "Thread"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "color": "unknown",
+    "organic": "yes",
+    "wool": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Fabric of the removable inner pillow"
+    ],
+    "parts": [
+     "Zipper"
+    ],
+    "color": [
+     "Dyes in the gray plush"
+    ]
+   },
+   "age": {
+    "min_months": 3,
+    "text": "Ages 3 months+"
+   },
+   "quote": "Organic cotton plush, sheep's wool filling, and a removable grape seed pillow",
+   "note": "Humpback whale soft toy, 14.96 x 5.12 x 2.56 in, sewn by hand in Latvia. A belly zipper opens to a grape-seed pillow that the maker says to warm in the oven only. Sold out at Acorn Toy Shop when read.",
+   "products": [
+    {
+     "name": "Senger Naturwelt Organic Small Cuddly Whale Warming Pillow",
+     "url": "https://www.acorntoyshop.com/products/senger-naturwelt-organic-small-cuddly-whale-warming-pillow",
+     "store": "Acorn Toy Shop",
+     "price": "$86.00",
+     "ships_from": null,
+     "shipping": "Orders over $200 ship free"
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-07",
+   "photos": [
+    {
+     "key": "senger-naturwelt-small-cuddly-whale-warming-pillow",
+     "src": "https://cdn.shopify.com/s/files/1/0050/2048/3699/files/SengerNaturweltSmallWhale.jpg?v=1794592662"
+    },
+    {
+     "key": "senger-naturwelt-small-cuddly-whale-warming-pillow_2",
+     "src": "https://cdn.shopify.com/s/files/1/0050/2048/3699/files/SengerNaturweltSmallWhale_2.jpg?v=1794592662"
+    },
+    {
+     "key": "senger-naturwelt-small-cuddly-whale-warming-pillow_3",
+     "src": "https://cdn.shopify.com/s/files/1/0050/2048/3699/files/SengerNaturweltSmallWhale_3.jpg?v=1794592662"
+    }
+   ],
+   "img": "senger-naturwelt-small-cuddly-whale-warming-pillow",
+   "img_src": "https://cdn.shopify.com/s/files/1/0050/2048/3699/files/SengerNaturweltSmallWhale.jpg?v=1794592662"
+  },
+  {
+   "id": "tovolo-pickleball-ice-molds",
+   "type": "ice-trays",
+   "brand": "Tovolo",
+   "line": "Pickleball Ice Molds (set of 2)",
+   "uses": [
+    "Silicone"
+   ],
+   "free": [
+    "BPA in the nylon"
+   ],
+   "outside": [
+    "BPA-free nylon"
+   ],
+   "unconfirmed": [
+    "Which parts are nylon and which silicone",
+    "Silicone testing standard",
+    "Pigments"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Which parts are nylon and which silicone"
+    ],
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "quote": "Materials: Silicone, BPA-free nylon.",
+   "note": "Two stacking molds with lids, each freezing one 2.5 in sphere shaped like a pickleball. The page lists it as “Dishwasher Safe”.",
+   "products": [
+    {
+     "name": "Pickleball Ice Molds - Set of 2",
+     "url": "https://www.tovolo.com/products/pickleball-ice-molds-set-of-2",
+     "store": "Tovolo",
+     "price": "$19.99",
+     "ships_from": "US",
+     "shipping": null
+    }
+   ],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-07",
+   "photos": [
+    {
+     "key": "tovolo-pickleball-ice-molds",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1001627-primary.jpg?v=1793628406"
+    },
+    {
+     "key": "tovolo-pickleball-ice-molds_2",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/Pickleball_Ice_P04_365b25fd-ad18-4014-bf35-2ea887474239.png?v=1793628670"
+    },
+    {
+     "key": "tovolo-pickleball-ice-molds_3",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/AMZ-01_TOVOLO_1001627_Pickleball-Ice-S2_05.png?v=1792266170"
+    },
+    {
+     "key": "tovolo-pickleball-ice-molds_4",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1001627_Pickleball-Ice-Mold-S2_SQ-LIFESTYLE-05_1.png?v=1793628669"
+    },
+    {
+     "key": "tovolo-pickleball-ice-molds_5",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/Pickleball_Ice_P03_1.png?v=1792266170"
+    }
+   ],
+   "img": "tovolo-pickleball-ice-molds",
+   "img_src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1001627-primary.jpg?v=1793628406"
+  },
+  {
+   "id": "wee-gallery-wooden-tray-puzzle-birds",
+   "type": "puzzles",
+   "brand": "Wee Gallery",
+   "line": "Wooden Tray Puzzle - Birds (6 pieces)",
+   "uses": [
+    "Wood"
+   ],
+   "unconfirmed": [
+    "Wood type and construction (solid or plywood, not stated)",
+    "Printing inks",
+    "Finish"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Wood type and construction (solid or plywood, not stated)"
+    ],
+    "color": [
+     "Printing inks",
+     "Finish"
+    ]
+   },
+   "age": {
+    "min_months": 24,
+    "text": "Recommended age: 2 years and up."
+   },
+   "quote": "Material Wood Includes Wooden tray and 6 pieces Size About 10 × 7 in",
+   "note": "Six illustrated wooden birds that lift out of a tray, about 10 x 7 in. Ships from a partner warehouse in Florida, lower 48 states only.",
+   "products": [
+    {
+     "name": "Wee Gallery Wooden Tray Puzzle - Birds",
+     "url": "https://mytoywagon.com/products/wooden-tray-puzzle-birds",
+     "store": "My Toy Wagon",
+     "price": "$47.95",
+     "ships_from": "US",
+     "shipping": "$10.95, or free on orders $150+ (lower 48)"
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-07",
+   "photos": [
+    {
+     "key": "wee-gallery-wooden-tray-puzzle-birds",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/wee-gallery-tray-puzzle-wooden-pieces-birds-wood-toy-2_d3635509-09bb-4ecc-b2d3-1a58fcf5ac4b.jpg?v=1725765169"
+    },
+    {
+     "key": "wee-gallery-wooden-tray-puzzle-birds_2",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/wooden-tray-puzzle-birds-kids-toddler-learning-puzzle.jpg?v=1725765169"
+    },
+    {
+     "key": "wee-gallery-wooden-tray-puzzle-birds_3",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/wooden-tray-puzzle-for-kids-beginner-wood-pieces-birds.jpg?v=1725765169"
+    }
+   ],
+   "img": "wee-gallery-wooden-tray-puzzle-birds",
+   "img_src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/wee-gallery-tray-puzzle-wooden-pieces-birds-wood-toy-2_d3635509-09bb-4ecc-b2d3-1a58fcf5ac4b.jpg?v=1725765169"
+  },
+  {
+   "id": "weesprout-baby-car-seat-cover",
+   "type": "car-seats",
+   "brand": "WeeSprout",
+   "line": "Baby Car Seat Cover (27 x 28 in)",
+   "uses": [
+    "Lenzing Modal"
+   ],
+   "unconfirmed": [
+    "Fibre that lets the cover stretch",
+    "Dyes",
+    "Thread"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Fibre that lets the cover stretch"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "quote": "Ultra-breathable Lenzing Modal keeps your baby cool and comfy",
+   "note": "Stretch canopy cover that fits over an infant car seat; the page says it doubles as a nursing cover. Machine washable.",
+   "products": [
+    {
+     "name": "Baby Car Seat Covers",
+     "url": "https://www.weesprout.com/products/baby-car-seat-cover",
+     "store": "WeeSprout",
+     "price": "$16.98",
+     "ships_from": null,
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-07",
+   "photos": [
+    {
+     "key": "weesprout-baby-car-seat-cover",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/b07x8ygn5z_1.jpg?v=1769198426"
+    },
+    {
+     "key": "weesprout-baby-car-seat-cover_2",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/b07x8ygn5z_2.jpg?v=1769198426"
+    },
+    {
+     "key": "weesprout-baby-car-seat-cover_3",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/b07x8ygn5z_3.jpg?v=1769198426"
+    },
+    {
+     "key": "weesprout-baby-car-seat-cover_4",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/b07x8ygn5z_4.jpg?v=1769198426"
+    },
+    {
+     "key": "weesprout-baby-car-seat-cover_5",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/b07x8ygn5z_5.jpg?v=1769198426"
+    },
+    {
+     "key": "weesprout-baby-car-seat-cover_6",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/b07x8ygn5z_6.jpg?v=1769198426"
+    },
+    {
+     "key": "weesprout-baby-car-seat-cover_7",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/b07x8ygn5z_7.jpg?v=1769198426"
+    }
+   ],
+   "img": "weesprout-baby-car-seat-cover",
+   "img_src": "https://cdn.shopify.com/s/files/1/0957/4574/files/b07x8ygn5z_1.jpg?v=1769198426"
+  },
+  {
+   "id": "wildling-calora-socks",
+   "type": "accessories",
+   "brand": "Wildling",
+   "line": "“Calora” Merino Socks",
+   "uses": [
+    "98% virgin wool from controlled organic animal husbandry (Merino, no mulesing)"
+   ],
+   "outside": [
+    "2% polyester"
+   ],
+   "unconfirmed": [
+    "Wool treatment",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "no",
+    "wool": "unknown",
+    "color": "unknown",
+    "organic": "unknown"
+   },
+   "unstated": {
+    "wool": [
+     "Wool treatment"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "quote": "Material 98% virgin wool from controlled organic animal husbandry (Merino, no mulesing), 2% polyester",
+   "note": "Made to wear with Wildling's kids' rain boots, in double sizes from K7 - K8. Hand wash cold. Made in Germany. Unavailable when read.",
+   "products": [
+    {
+     "name": "“Calora” Socks",
+     "url": "https://us.wildling.shoes/products/calora-socks",
+     "store": "Wildling",
+     "price": "from $34.90",
+     "ships_from": null,
+     "shipping": "Up to 3-5 days (USA); duties and tariffs covered on US orders"
+    }
+   ],
+   "free": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-07",
+   "photos": [
+    {
+     "key": "wildling-calora-socks",
+     "src": "https://cdn.shopify.com/s/files/1/0531/1260/2775/files/wildling-shoes-CALORA-Adults.webp?v=1788204441"
+    },
+    {
+     "key": "wildling-calora-socks_2",
+     "src": "https://cdn.shopify.com/s/files/1/0531/1260/2775/files/wildling-shoes-socks-CALORA-detail-1.jpg?v=1738775740"
+    },
+    {
+     "key": "wildling-calora-socks_3",
+     "src": "https://cdn.shopify.com/s/files/1/0531/1260/2775/files/wildling-shoes-socks-CALORA-detail-2.jpg?v=1738775740"
+    }
+   ],
+   "img": "wildling-calora-socks",
+   "img_src": "https://cdn.shopify.com/s/files/1/0531/1260/2775/files/wildling-shoes-CALORA-Adults.webp?v=1788204441"
   }
  ]
 }
