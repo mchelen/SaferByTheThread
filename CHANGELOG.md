@@ -4,6 +4,9 @@ All notable changes to the site are listed here. The format follows [Keep a Chan
 
 ## [Unreleased]
 
+### Changed
+- README: what the site is and the live link, the research data rule, every test suite and CI job (including how to update visual screenshots), deploys and pull request previews, and the daily and weekly catalog automation.
+
 ### Added
 - Search engines can find every page: each deploy writes a real page for every product, product type, department, brand, material and glossary term (so those addresses answer 200 instead of going through the 404 hand-off), each with its own title, description, canonical address, share preview (photo, title and description for WhatsApp, Facebook and others) and structured data (Product, BreadcrumbList, ItemList, DefinedTerm), plus `sitemap.xml` and `robots.txt`. Pull request previews are marked noindex. Glossary term addresses show the term in the tab title.
 
