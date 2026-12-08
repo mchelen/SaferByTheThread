@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -63660,6 +63660,917 @@
    ],
    "img": "wildling-calora-socks",
    "img_src": "https://cdn.shopify.com/s/files/1/0531/1260/2775/files/wildling-shoes-CALORA-Adults.webp?v=1788204441"
+  },
+  {
+   "type": "carriers",
+   "brand": "Copper Pearl",
+   "line": "Everyday Hip Carrier",
+   "uses": [
+    "Exterior: 100% linen"
+   ],
+   "outside": [
+    "Plastic insert (removable interior seat frame)"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Material of the foam padding lining",
+    "Zipper",
+    "Thread",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the foam padding lining"
+    ],
+    "parts": [
+     "Zipper"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "contains": [],
+   "age": {
+    "min_months": 0,
+    "max_months": 36,
+    "text": "Newborn to up to 36 months"
+   },
+   "quote": "Exterior: 100% OEKO-TEX Certified linen Lining: Supportive foam padding",
+   "note": "Hip seat carrier worn like a belt, with no buckles, a hidden bottle holder and a zip pocket; fits a 23-44 inch waist; weight limit 45 lbs. The care line says: “Remove Plastic insert before washing.”",
+   "products": [
+    {
+     "name": "Everyday Hip Carrier by Copper Pearl",
+     "url": "https://pacifierkids.com/products/everyday-hip-carrier-by-copper-pearl",
+     "store": "Pacifier",
+     "price": "$85.00",
+     "ships_from": null,
+     "shipping": "FREE Shipping for Orders Over $100"
+    }
+   ],
+   "id": "copper-pearl-everyday-hip-carrier",
+   "read": "2026-12-08",
+   "photos": [
+    {
+     "key": "copper-pearl-everyday-hip-carrier",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-02-17T110954.399_85ccff55-7d68-4e86-91f6-88ccd6d58e14.jpg?v=1771321007"
+    },
+    {
+     "key": "copper-pearl-everyday-hip-carrier_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/CP_Everyday_Hip_Carrier_Sage_Main_Offer.jpg?v=1771321007"
+    },
+    {
+     "key": "copper-pearl-everyday-hip-carrier_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Hip_Carrier_Sage_04.jpg?v=1771321007"
+    },
+    {
+     "key": "copper-pearl-everyday-hip-carrier_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Hip_Carrier_Sage_05.jpg?v=1771321007"
+    },
+    {
+     "key": "copper-pearl-everyday-hip-carrier_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Hip_Carrier_Sage_06.jpg?v=1771321007"
+    },
+    {
+     "key": "copper-pearl-everyday-hip-carrier_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Hip_Carrier_Sage_02.jpg?v=1771321007"
+    },
+    {
+     "key": "copper-pearl-everyday-hip-carrier_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Hip_Carrier_Sage_03.jpg?v=1771321007"
+    },
+    {
+     "key": "copper-pearl-everyday-hip-carrier_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Hip_Carrier_Sage_09.jpg?v=1771321007"
+    },
+    {
+     "key": "copper-pearl-everyday-hip-carrier_9",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Hip_Carrier_Sage_08.jpg?v=1771321007"
+    },
+    {
+     "key": "copper-pearl-everyday-hip-carrier_10",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Hip_Carrier_Sage_10.jpg?v=1771321007"
+    }
+   ],
+   "img": "copper-pearl-everyday-hip-carrier",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-02-17T110954.399_85ccff55-7d68-4e86-91f6-88ccd6d58e14.jpg?v=1771321007"
+  },
+  {
+   "type": "books",
+   "brand": "Floris Books",
+   "line": "My First Root Children (board book, Sibylle von Olfers)",
+   "uses": [
+    "Cardboard pages"
+   ],
+   "outside": [],
+   "free": [],
+   "unconfirmed": [
+    "Printing inks",
+    "Glue",
+    "Page coating"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Page coating"
+    ],
+    "color": [
+     "Printing inks"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "This board book version of the original classic features simplified language for a younger audience and sturdy cardboard pages",
+   "note": "Hardcover, 10 pages, 7.8 x 6.3 inches. Sold by Bella Luna Toys, which ships it from its warehouse in New York.",
+   "products": [
+    {
+     "name": "My First Root Children - Board Book",
+     "url": "https://www.bellalunatoys.com/products/my-first-root-children-board-book-sibylle-von-olfers",
+     "store": "Bella Luna Toys",
+     "price": "$9.99",
+     "ships_from": "US",
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "id": "floris-books-my-first-root-children-board-book",
+   "read": "2026-12-08",
+   "photos": [
+    {
+     "key": "floris-books-my-first-root-children-board-book",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/floris-book-s-my-first-root-children-board-picture-kid-child-sibylle-von-olfers-german-y.jpg?v=1663825885"
+    },
+    {
+     "key": "floris-books-my-first-root-children-board-book_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/lifestyle__0001_IMG_7271.jpg?v=1755725655"
+    },
+    {
+     "key": "floris-books-my-first-root-children-board-book_3",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/lifestyle__0002_IMG_7292.jpg?v=1755725656"
+    }
+   ],
+   "img": "floris-books-my-first-root-children-board-book",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/products/floris-book-s-my-first-root-children-board-picture-kid-child-sibylle-von-olfers-german-y.jpg?v=1663825885"
+  },
+  {
+   "type": "bibs",
+   "brand": "Konges Sløjd",
+   "line": "2 Pack Dinner Bib",
+   "uses": [],
+   "outside": [
+    "100% polyurethane"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Push button closure",
+    "Dyes and print"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Push button closure"
+    ],
+    "color": [
+     "Dyes and print"
+    ]
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "contains": [],
+   "quote": "Materials 100% Polyurethane",
+   "note": "Two water-repellent dinner bibs with a two-step push button closure. The page says: “Tested and complies with the EU regulations regarding food contact 10/2011 and 1935/2004.”",
+   "products": [
+    {
+     "name": "2 PACK DINNER BIB - navy dot/rain washed",
+     "url": "https://kongessloejd.com/en-us/products/2-pack-dinner-bib-dinner-bibs-navy-dotrain-washed",
+     "store": "Konges Sløjd",
+     "price": "$38.00",
+     "ships_from": null,
+     "shipping": "Free standard delivery for orders over $150"
+    }
+   ],
+   "id": "konges-slojd-2-pack-dinner-bib",
+   "read": "2026-12-08",
+   "photos": [
+    {
+     "key": "konges-slojd-2-pack-dinner-bib",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS104582_M00143_1_251216034655.jpg?v=1766949914"
+    },
+    {
+     "key": "konges-slojd-2-pack-dinner-bib_2",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS104582_M00143_2_251216034655.jpg?v=1766949914"
+    }
+   ],
+   "img": "konges-slojd-2-pack-dinner-bib",
+   "img_src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS104582_M00143_1_251216034655.jpg?v=1766949914"
+  },
+  {
+   "type": "bibs",
+   "brand": "Konges Sløjd",
+   "line": "2 Pack Silicone Bib",
+   "uses": [
+    "100% silicone"
+   ],
+   "outside": [],
+   "free": [],
+   "unconfirmed": [
+    "Pigments and print",
+    "Silicone testing (no LFGB or French test named)"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments and print"
+    ],
+    "silicone": [
+     "Silicone testing (no LFGB or French test named)"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 6,
+    "max_months": 36,
+    "text": "Suitable for 6m +"
+   },
+   "quote": "Materials 100% Silicone",
+   "note": "Two silicone bibs with an adjustable neck strap. Measurements: width 25 cm, height 23 cm.",
+   "products": [
+    {
+     "name": "2 PACK SILICONE BIB - cherry/mocca",
+     "url": "https://kongessloejd.com/en-us/products/2-pack-silicone-bib-dinner-bibs-cherrymocca",
+     "store": "Konges Sløjd",
+     "price": "$42.00",
+     "ships_from": null,
+     "shipping": "Free standard delivery for orders over $150"
+    }
+   ],
+   "id": "konges-slojd-2-pack-silicone-bib",
+   "read": "2026-12-08",
+   "photos": [
+    {
+     "key": "konges-slojd-2-pack-silicone-bib",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS3544_P00026_2_260611021847.jpg?v=1781200516"
+    },
+    {
+     "key": "konges-slojd-2-pack-silicone-bib_2",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/MOOD_KS4240_P00005_KS3544_P00026_1_260116021719_e941273e-ecb3-42f3-ac57-9ed98b94caed.jpg?v=1768569568"
+    },
+    {
+     "key": "konges-slojd-2-pack-silicone-bib_3",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/MOOD_KS4240_P00005_KS3544_P00026_2_260116021721.jpg?v=1768569568"
+    },
+    {
+     "key": "konges-slojd-2-pack-silicone-bib_4",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/FLAT_KS3544_P00026_1_240425083930.jpg?v=1768569568"
+    },
+    {
+     "key": "konges-slojd-2-pack-silicone-bib_5",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/FLAT_KS3544_P00026_2_250908101727.jpg?v=1768569568"
+    },
+    {
+     "key": "konges-slojd-2-pack-silicone-bib_6",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS3544_P00026_3_260611021847.jpg?v=1781200516"
+    },
+    {
+     "key": "konges-slojd-2-pack-silicone-bib_7",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS3544_P00026_4_260611021848.jpg?v=1781200518"
+    }
+   ],
+   "img": "konges-slojd-2-pack-silicone-bib",
+   "img_src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS3544_P00026_2_260611021847.jpg?v=1781200516"
+  },
+  {
+   "type": "bibs",
+   "brand": "Konges Sløjd",
+   "line": "Basic 2 Pack Bibs",
+   "uses": [
+    "95% cotton"
+   ],
+   "outside": [
+    "5% elastane"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Push button closure",
+    "Dyes and print",
+    "Thread"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Push button closure"
+    ],
+    "color": [
+     "Dyes and print"
+    ]
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "contains": [],
+   "quote": "Materials 95% Cotton 5% Elastane",
+   "note": "Two soft bibs with a push button closure and two adjustment levels. Sold out when read.",
+   "products": [
+    {
+     "name": "BASIC 2 PACK BIBS - pirouette dot",
+     "url": "https://kongessloejd.com/en-us/products/basic-2-pack-bibs-bibs-pirouette-dot",
+     "store": "Konges Sløjd",
+     "price": "$38.00",
+     "ships_from": null,
+     "shipping": "Free standard delivery for orders over $150"
+    }
+   ],
+   "id": "konges-slojd-basic-2-pack-bibs",
+   "read": "2026-12-08",
+   "photos": [
+    {
+     "key": "konges-slojd-basic-2-pack-bibs",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS104663_P30071_1_260128021030.jpg?v=1769606048"
+    },
+    {
+     "key": "konges-slojd-basic-2-pack-bibs_2",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS104663_P30071_3_260128021030.jpg?v=1769606048"
+    }
+   ],
+   "img": "konges-slojd-basic-2-pack-bibs",
+   "img_src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS104663_P30071_1_260128021030.jpg?v=1769606048"
+  },
+  {
+   "type": "clothes",
+   "brand": "Konges Sløjd",
+   "line": "Belou Cardigan",
+   "uses": [
+    "60% wool",
+    "Mother of pearl buttons"
+   ],
+   "outside": [
+    "40% polyamide"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Dyes",
+    "Wool treatment",
+    "Thread"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "wool": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes"
+    ],
+    "wool": [
+     "Wool treatment"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 9,
+    "max_months": 72,
+    "text": "Sizes 9M to 9-10Y"
+   },
+   "quote": "Materials 60% Wool 40% Polyamide",
+   "note": "Chunky knit cardigan in a wool blend with rib hems and a round neck.",
+   "products": [
+    {
+     "name": "BELOU CARDIGAN - heart",
+     "url": "https://kongessloejd.com/en-us/products/ks105906-belou-cardigan-knitted-cardigans-heart",
+     "store": "Konges Sløjd",
+     "price": "$102.00",
+     "ships_from": null,
+     "shipping": "Free standard delivery for orders over $150"
+    }
+   ],
+   "id": "konges-slojd-belou-cardigan",
+   "read": "2026-12-08",
+   "photos": [
+    {
+     "key": "konges-slojd-belou-cardigan",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105906_P15031_1_260617031230.jpg?v=1787555459"
+    },
+    {
+     "key": "konges-slojd-belou-cardigan_2",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/MOOD_KS105906_P15031_KS105904_P15031_KS106147_P30138_KS106087_S30039_1_260707091140_814b8223-ad07-4c42-8eac-7d8cfd70eb9a.jpg?v=1787555461"
+    },
+    {
+     "key": "konges-slojd-belou-cardigan_3",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/MOOD_KS105906_P15031_KS105905_P1503_KS106147_P30138_1_260707013509_2032879f-5aae-4f9f-adac-9e4787cb9aa8.jpg?v=1787555467"
+    },
+    {
+     "key": "konges-slojd-belou-cardigan_4",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/MOOD_KS105905_P15031_KS105906_P15031_KS106147_P30138_1_260707091204_91170f9d-e48e-4d15-b136-6c540cc5a6af.jpg?v=1787555464"
+    },
+    {
+     "key": "konges-slojd-belou-cardigan_5",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/MOOD_KS105906_P15031_KS105904_P15031_1_260707091301_35878104-b283-4ac7-b85c-1f41552260ec.jpg?v=1787555469"
+    },
+    {
+     "key": "konges-slojd-belou-cardigan_6",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/MOOD_KS105906_P15031_KS105905_P15031_KS106147_P30138_1_260707091216_706a2ef8-fb3e-4a6f-945f-548d6ca3bb87.jpg?v=1787555465"
+    },
+    {
+     "key": "konges-slojd-belou-cardigan_7",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/MOOD_KS105904_P15031_KS105906_P15031_1_260707091314_0cf482ab-c5dc-4bf4-a4b4-dfaa4ebb038b.jpg?v=1787555471"
+    },
+    {
+     "key": "konges-slojd-belou-cardigan_8",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/MOOD_KS105906_P15031_KS105905_P1503_1_260707020254.jpg?v=1787555474"
+    },
+    {
+     "key": "konges-slojd-belou-cardigan_9",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/MOOD_KS105906_P15031_KS105904_P15031_2_260707091252_aa143d2c-2c05-4116-8ccb-431bd1ddb18e.jpg?v=1787555476"
+    },
+    {
+     "key": "konges-slojd-belou-cardigan_10",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105906_P15031_3_260617031231.jpg?v=1787555480"
+    }
+   ],
+   "img": "konges-slojd-belou-cardigan",
+   "img_src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105906_P15031_1_260617031230.jpg?v=1787555459"
+  },
+  {
+   "type": "rainwear",
+   "brand": "Konges Sløjd",
+   "line": "Faire Rain Set (jacket and pants)",
+   "uses": [],
+   "outside": [
+    "Main fabric: 100% polyester",
+    "Coating: 100% polyurethane"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Closures",
+    "Elastic cuffs",
+    "Dyes and print",
+    "Thread"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Closures",
+     "Elastic cuffs"
+    ],
+    "color": [
+     "Dyes and print"
+    ]
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "contains": [],
+   "age": {
+    "min_months": 9,
+    "max_months": 72,
+    "text": "Sizes 9M to 9-10Y"
+   },
+   "quote": "Materials Main 100% Polyester Coating 100% Polyurethane",
+   "note": "Lightweight, wind-resistant and water-repellent rain set with welded seams and elastic cuffs at hands and ankles.",
+   "products": [
+    {
+     "name": "FAIRE RAIN SET - ma grande cerise blush",
+     "url": "https://kongessloejd.com/en-us/products/ks105708-faire-rain-set-rainwear-ma-grande-cerise-blush",
+     "store": "Konges Sløjd",
+     "price": "$132.00",
+     "ships_from": null,
+     "shipping": "Free standard delivery for orders over $150"
+    }
+   ],
+   "id": "konges-slojd-faire-rain-set",
+   "read": "2026-12-08",
+   "photos": [
+    {
+     "key": "konges-slojd-faire-rain-set",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105708_P00050_1_251013033329_10ac3690-3abd-4f21-b9ba-849423e32ff9.jpg?v=1783322752"
+    },
+    {
+     "key": "konges-slojd-faire-rain-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105708_P00050_3_251013033328.jpg?v=1783322756"
+    },
+    {
+     "key": "konges-slojd-faire-rain-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105708_P00050_4_251013033328.jpg?v=1783322757"
+    },
+    {
+     "key": "konges-slojd-faire-rain-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105708_P00050_5_251013033328.jpg?v=1783322759"
+    }
+   ],
+   "img": "konges-slojd-faire-rain-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105708_P00050_1_251013033329_10ac3690-3abd-4f21-b9ba-849423e32ff9.jpg?v=1783322752"
+  },
+  {
+   "type": "rainwear",
+   "brand": "Konges Sløjd",
+   "line": "Rainy Palme Rain Jacket, Fleece Lined",
+   "uses": [],
+   "outside": [
+    "Main fabric: 100% polyester",
+    "Coating: 100% polyurethane",
+    "Lining: 100% polyester"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Closures",
+    "Elastic cuffs",
+    "Dyes and print",
+    "Thread"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Closures",
+     "Elastic cuffs"
+    ],
+    "color": [
+     "Dyes and print"
+    ]
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "contains": [],
+   "age": {
+    "min_months": 9,
+    "max_months": 72,
+    "text": "Sizes 9M to 9-10Y"
+   },
+   "quote": "Materials Main 100% Polyester Coating 100% Polyurethane Lining 100% Polyester",
+   "note": "Waterproof (10.000 mm), wind-resistant PU rain jacket with welded seams, a detachable hood, elastic cuffs and fleece lining.",
+   "products": [
+    {
+     "name": "RAINY PALME rain jacket FLEECE LINED - like cats and dogs",
+     "url": "https://kongessloejd.com/en-us/products/ks105762-rainy-palme-rain-jacket-rainwear-like-cats-and-dogs",
+     "store": "Konges Sløjd",
+     "price": "$102.00",
+     "ships_from": null,
+     "shipping": "Free standard delivery for orders over $150"
+    }
+   ],
+   "id": "konges-slojd-rainy-palme-fleece-lined-rain-jacket",
+   "read": "2026-12-08",
+   "photos": [
+    {
+     "key": "konges-slojd-rainy-palme-fleece-lined-rain-jacket",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105762_P10198_1_251013033140.jpg?v=1785765445"
+    },
+    {
+     "key": "konges-slojd-rainy-palme-fleece-lined-rain-jacket_2",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105762_P10198_3_251013033139.jpg?v=1785765448"
+    },
+    {
+     "key": "konges-slojd-rainy-palme-fleece-lined-rain-jacket_3",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105762_P10198_4_251013033139.jpg?v=1785765449"
+    },
+    {
+     "key": "konges-slojd-rainy-palme-fleece-lined-rain-jacket_4",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105762_P10198_6_251013033139.jpg?v=1785765451"
+    }
+   ],
+   "img": "konges-slojd-rainy-palme-fleece-lined-rain-jacket",
+   "img_src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS105762_P10198_1_251013033140.jpg?v=1785765445"
+  },
+  {
+   "type": "clothes",
+   "brand": "Konges Sløjd",
+   "line": "Saga Wool Fleece Pants",
+   "uses": [
+    "100% merino wool"
+   ],
+   "outside": [],
+   "free": [],
+   "unconfirmed": [
+    "Elastic waistband",
+    "Dyes",
+    "Wool treatment",
+    "Thread"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "wool": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Elastic waistband"
+    ],
+    "color": [
+     "Dyes"
+    ],
+    "wool": [
+     "Wool treatment"
+    ]
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "contains": [],
+   "age": {
+    "min_months": 0,
+    "max_months": 48,
+    "text": "Sizes 0-1M to 4Y"
+   },
+   "quote": "Made from 100% wool fleece Materials 100% Merino Wool",
+   "note": "Brushed wool fleece pants with an elastic waistband and rib cuffs.",
+   "products": [
+    {
+     "name": "SAGA WOOL FLEECE PANTS - oatmeal melange",
+     "url": "https://kongessloejd.com/en-us/products/saga-wool-fleece-pants-jersey-pants-oatmeal-melange",
+     "store": "Konges Sløjd",
+     "price": "$72.00",
+     "ships_from": null,
+     "shipping": "Free standard delivery for orders over $150"
+    }
+   ],
+   "id": "konges-slojd-saga-wool-fleece-pants",
+   "read": "2026-12-08",
+   "photos": [
+    {
+     "key": "konges-slojd-saga-wool-fleece-pants",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS103390_S25145_1_250227103354.jpg?v=1757927568"
+    },
+    {
+     "key": "konges-slojd-saga-wool-fleece-pants_2",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/FLAT_KS103393_S30025_KS103390_S30025_KS103390_S25145_KS103393_S25145_1_250915111141_ede6b196-d3fd-4f98-be21-1d248f1e6945.jpg?v=1757927568"
+    },
+    {
+     "key": "konges-slojd-saga-wool-fleece-pants_3",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/FLAT_KS103393_S25145_KS103394_S25145_KS103392_S25145_KS103390_S25145_1_250915111144_46a32f7f-369e-4eb5-8e51-f4f3c13a1a56.jpg?v=1757927568"
+    },
+    {
+     "key": "konges-slojd-saga-wool-fleece-pants_4",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS103390_S25145_3_250227103355.jpg?v=1757927568"
+    },
+    {
+     "key": "konges-slojd-saga-wool-fleece-pants_5",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS103390_S25145_4_250227103355.jpg?v=1757927568"
+    }
+   ],
+   "img": "konges-slojd-saga-wool-fleece-pants",
+   "img_src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS103390_S25145_1_250227103354.jpg?v=1757927568"
+  },
+  {
+   "type": "bench",
+   "brand": "Melissa & Doug",
+   "line": "Pound-a-Peg",
+   "uses": [
+    "Wooden frame",
+    "Wooden pegs",
+    "Wooden hammer"
+   ],
+   "outside": [],
+   "free": [],
+   "unconfirmed": [
+    "Wood species",
+    "Paint on the colored pegs",
+    "Whether the wood is solid or glued board"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Paint on the colored pegs"
+    ],
+    "wood": [
+     "Whether the wood is solid or glued board"
+    ]
+   },
+   "standards": [
+    "fsc"
+   ],
+   "contains": [],
+   "age": {
+    "min_months": 24,
+    "max_months": 60,
+    "text": "ages 2 to 5"
+   },
+   "quote": "Pound the eight colorful wooden pegs into the wooden frame, then flip it over to repeat the activity again and again!",
+   "note": "Eight pegs in four colours and a hammer; 11 x 4.8 x 3.3 inches. The page says FSC certification “applies to new inventory only (FSC C156584)”. Out of stock when read.",
+   "products": [
+    {
+     "name": "Pound-a-Peg",
+     "url": "https://www.melissaanddoug.com/products/pound-a-peg-classic-toy",
+     "store": "Melissa & Doug",
+     "price": "$17.99",
+     "ships_from": null,
+     "shipping": null
+    }
+   ],
+   "id": "melissa-doug-pound-a-peg",
+   "read": "2026-12-08",
+   "photos": [
+    {
+     "key": "melissa-doug-pound-a-peg",
+     "src": "https://cdn.shopify.com/s/files/1/0550/8487/5830/files/2024-07-09_7533fb8f-4eaf-4c6e-a51c-7dbf6ae4d94e.jpg?v=1720547140"
+    },
+    {
+     "key": "melissa-doug-pound-a-peg_2",
+     "src": "https://cdn.shopify.com/s/files/1/0550/8487/5830/files/bca9ed101d3867616501d62cff80eca1b4ad16ad.jpg?v=1720547143"
+    },
+    {
+     "key": "melissa-doug-pound-a-peg_3",
+     "src": "https://cdn.shopify.com/s/files/1/0550/8487/5830/files/5ef5cdd9c95d8de8e13c54ca09b5bf73f57f4bbe.jpg?v=1720547146"
+    },
+    {
+     "key": "melissa-doug-pound-a-peg_4",
+     "src": "https://cdn.shopify.com/s/files/1/0550/8487/5830/files/7d5cf4fe476ca8215cc2bf0e5a4181f8066611ca.jpg?v=1720547150"
+    },
+    {
+     "key": "melissa-doug-pound-a-peg_5",
+     "src": "https://cdn.shopify.com/s/files/1/0550/8487/5830/files/1a5fd59b6a2663da6b2f2bbdf5f401a94674ebbd.jpg?v=1720547153"
+    },
+    {
+     "key": "melissa-doug-pound-a-peg_6",
+     "src": "https://cdn.shopify.com/s/files/1/0550/8487/5830/files/b0c096ea04706ae27313e61cc1196eb0c3a263ab.jpg?v=1720547156"
+    },
+    {
+     "key": "melissa-doug-pound-a-peg_7",
+     "src": "https://cdn.shopify.com/s/files/1/0550/8487/5830/files/b84bf8f6e83f9ea9654ac9a2554dd520d61f8379.jpg?v=1720547159"
+    },
+    {
+     "key": "melissa-doug-pound-a-peg_8",
+     "src": "https://cdn.shopify.com/s/files/1/0550/8487/5830/files/6e733d6a61cc5deb2fd909a69563bf24eafbaf32.jpg?v=1720547163"
+    },
+    {
+     "key": "melissa-doug-pound-a-peg_9",
+     "src": "https://cdn.shopify.com/s/files/1/0550/8487/5830/files/6ec9aa2517b8ffc1b02a7695c48edaa541b21f0e.jpg?v=1720547167"
+    }
+   ],
+   "img": "melissa-doug-pound-a-peg",
+   "img_src": "https://cdn.shopify.com/s/files/1/0550/8487/5830/files/2024-07-09_7533fb8f-4eaf-4c6e-a51c-7dbf6ae4d94e.jpg?v=1720547140"
+  },
+  {
+   "type": "books",
+   "brand": "Wee Gallery",
+   "line": "32 Ways to Dress Baby Animals (activity book)",
+   "uses": [
+    "FSC certified paper pages",
+    "Eco inks"
+   ],
+   "outside": [],
+   "free": [],
+   "unconfirmed": [
+    "Binding glue (perfect-binding)",
+    "Cover coating"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Cover coating"
+    ]
+   },
+   "standards": [
+    "fsc"
+   ],
+   "contains": [],
+   "quote": "32 perforated removable pages with FSC certified paper, eco inks and perfect-binding.",
+   "note": "Activity book of baby animals to dress up with scribbles, paint, collage or markers.",
+   "products": [
+    {
+     "name": "32 Ways to Dress Baby Animals - Activity Book",
+     "url": "https://weegallery.com/products/32-ways-to-dress-baby-animals-activity-book",
+     "store": "Wee Gallery",
+     "price": "$11.95",
+     "ships_from": null,
+     "shipping": "Free shipping over $100"
+    }
+   ],
+   "id": "wee-gallery-32-ways-to-dress-baby-animals",
+   "read": "2026-12-08",
+   "photos": [
+    {
+     "key": "wee-gallery-32-ways-to-dress-baby-animals",
+     "src": "https://cdn.shopify.com/s/files/1/0267/5087/7774/products/32-ways-activity-dress-up-book-baby-animals-1_8a86ecd8-5a44-46df-bc9f-514767f43fcb.jpg?v=1760723713"
+    },
+    {
+     "key": "wee-gallery-32-ways-to-dress-baby-animals_2",
+     "src": "https://cdn.shopify.com/s/files/1/0267/5087/7774/products/Easter-bunny-carousel-dress-up-activity-book.jpg?v=1760723713"
+    },
+    {
+     "key": "wee-gallery-32-ways-to-dress-baby-animals_3",
+     "src": "https://cdn.shopify.com/s/files/1/0267/5087/7774/products/Toddler-activity-book-dress-up-woodland-animals-coloring-crafts.jpg?v=1760723713"
+    },
+    {
+     "key": "wee-gallery-32-ways-to-dress-baby-animals_4",
+     "src": "https://cdn.shopify.com/s/files/1/0267/5087/7774/products/32-ways-dress-up-book-baby-animals-inside-pages.jpg?v=1760723713"
+    },
+    {
+     "key": "wee-gallery-32-ways-to-dress-baby-animals_5",
+     "src": "https://cdn.shopify.com/s/files/1/0267/5087/7774/products/32-ways-baby-animals-activity-book-for-kids-back-cover.jpg?v=1748403437"
+    }
+   ],
+   "img": "wee-gallery-32-ways-to-dress-baby-animals",
+   "img_src": "https://cdn.shopify.com/s/files/1/0267/5087/7774/products/32-ways-activity-dress-up-book-baby-animals-1_8a86ecd8-5a44-46df-bc9f-514767f43fcb.jpg?v=1760723713"
+  },
+  {
+   "type": "bench",
+   "brand": "Wooden Story",
+   "line": "Colorful Pound A Peg",
+   "uses": [
+    "Wood from FSC certified suppliers",
+    "Beeswax and botanical oil finish"
+   ],
+   "outside": [],
+   "free": [],
+   "unconfirmed": [
+    "Colouring on the pegs",
+    "Whether the wood is solid or glued board"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Colouring on the pegs"
+    ],
+    "wood": [
+     "Whether the wood is solid or glued board"
+    ]
+   },
+   "standards": [
+    "fsc"
+   ],
+   "contains": [],
+   "quote": "Made of wood that comes from FSC®certified suppliers. Finished with beeswax and botanical oils",
+   "note": "Pound a peg with a wooden hammer, coloured version. Made in the Beskidy Mountains, Poland (store page). Out of stock when read.",
+   "products": [
+    {
+     "name": "Colorful Wooden Pound A Peg",
+     "url": "https://odinparker.com/products/rainbow-pound-a-peg",
+     "store": "Odin Parker",
+     "price": "$58.00",
+     "ships_from": null,
+     "shipping": null
+    }
+   ],
+   "id": "wooden-story-colorful-pound-a-peg",
+   "read": "2026-12-08",
+   "photos": [
+    {
+     "key": "wooden-story-colorful-pound-a-peg",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/2J2A3565.jpg?v=1785267005"
+    },
+    {
+     "key": "wooden-story-colorful-pound-a-peg_2",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/eb55c048ee11effa599a73b3a75dcb5b8ae6e70c7df9fb431d35b9f7e03f74c2.jpg?v=1784574100"
+    },
+    {
+     "key": "wooden-story-colorful-pound-a-peg_3",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/dd9588a7be709ac76194dbe99a62c30571d84924e2745a62595aaffb2e962295.jpg?v=1784574103"
+    },
+    {
+     "key": "wooden-story-colorful-pound-a-peg_4",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/a796cd2b57aa169f290e4232f44c20270066e1c116cc1b071231f3decbdc75fd.jpg?v=1784574102"
+    },
+    {
+     "key": "wooden-story-colorful-pound-a-peg_5",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/3330415697265ba0163c4f43f9a4b70981477b460a0fe6b54a787fd2874bb518.jpg?v=1784574102"
+    }
+   ],
+   "img": "wooden-story-colorful-pound-a-peg",
+   "img_src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/2J2A3565.jpg?v=1785267005"
   }
  ]
 }
