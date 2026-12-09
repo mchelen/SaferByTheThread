@@ -3846,7 +3846,8 @@
    "type": "mattresses",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "newton-baby-mini-crib-mattress"
   },
   {
    "url": "https://www.newtonbaby.com/products/essential-crib-mattress",
@@ -11887,7 +11888,8 @@
    "type": "climbers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "hunter-little-kids-climber-waterproof-boots"
   },
   {
    "url": "https://www.hunterboots.com/products/kids-first-classic-rain-boots-in-medium-blue-dump-truck-print-fhl-k-t5094rma-mbl10",
@@ -19756,7 +19758,8 @@
    "type": "cars",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "korxx-blue-car"
   },
   {
    "url": "https://kodokids.com/products/korxx-red-bus",
@@ -19927,7 +19930,8 @@
    "type": "blocks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "uncle-goose-antics-ant-blocks"
   },
   {
    "url": "https://kodokids.com/products/toddler-ramp-set",
@@ -20269,7 +20273,8 @@
    "type": "blocks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "korxx-big-triangle-blocks"
   },
   {
    "url": "https://kodokids.com/products/animal-dominoes",
@@ -20662,7 +20667,8 @@
    "type": "clothes",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "kodo-kids-blue-wool-stack"
   },
   {
    "url": "https://kodokids.com/products/spiral-wool-balls",
@@ -22512,7 +22518,8 @@
    "type": "stacking",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "mushie-stacking-rings-toy"
   },
   {
    "url": "https://mushie.com/products/stacking-cups-toy-made-in-denmark",
@@ -24020,7 +24027,8 @@
    "type": "diapers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "flappy-nappies-diaper-cover-and-belt"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/flappy-nappies-insert-adapters",
@@ -45943,7 +45951,8 @@
    "type": "clothes",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "moulin-roty-dress-up-doll-wardrobe-blanche"
   },
   {
    "url": "https://www.bellalunatoys.com/products/wooden-5-in-1-activity-cube",
@@ -48737,7 +48746,8 @@
    "type": "push",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "egmont-toys-mary-the-lamb-pull-along"
   },
   {
    "url": "https://www.bellalunatoys.com/products/egmont-toys-eliot-the-dog-pull-along-toy",
@@ -52234,7 +52244,8 @@
    "type": "silks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "sarahs-silks-northern-coast-silk-mini-streamer"
   },
   {
    "url": "https://www.bellalunatoys.com/products/carrot-pouch-three-bunnies",
@@ -52481,7 +52492,8 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "tara-treasures-round-felted-river-play-mat"
   },
   {
    "url": "https://www.bellalunatoys.com/products/tara-treasures-farm-felt-play-mat-playscape",
@@ -125652,7 +125664,8 @@
    "type": "sleep-sacks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: colour of the listed gunamuna 2.5 Tog Sleep Bag (Forest)"
   },
   {
    "url": "https://pacifierkids.com/products/10-tog-sleep-bag-petals-by-gunamuna",
