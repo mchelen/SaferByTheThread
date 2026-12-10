@@ -3727,7 +3727,8 @@
    "type": "cribs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "newton-babyletto-harlow-acrylic-crib"
   },
   {
    "url": "https://www.newtonbaby.com/products/peggy-3-in-1-convertible-crib-with-toddler-bed-conversion-kit",
@@ -20713,7 +20714,8 @@
    "type": "plates",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "kodo-kids-stackable-bowls-and-plates-set"
   },
   {
    "url": "https://kodokids.com/products/dinosaur-blocks",
@@ -21821,7 +21823,8 @@
    "type": "pacifiers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "mushie-linen-pacifier-clip"
   },
   {
    "url": "https://mushie.com/products/cradle-cap-brush-2-pack",
@@ -21906,7 +21909,8 @@
    "type": "utensils",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "mushie-silicone-toddler-starter-spoons"
   },
   {
    "url": "https://mushie.com/products/links-teether",
@@ -28320,7 +28324,8 @@
    "type": "blankets",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "toki-kids-smiles-picnic-blanket"
   },
   {
    "url": "https://tokikids.com/products/terrazzo-slate-picnic-blanket",
@@ -45970,7 +45975,8 @@
    "type": "animals",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same Moulin Roty articulated doll line and materials (cotton, polyester, plastics PP) as the listed Pablo the Elephant"
   },
   {
    "url": "https://www.bellalunatoys.com/products/marjolaine-soft-doll",
@@ -46026,7 +46032,8 @@
    "type": "animals",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "moulin-roty-pablo-the-elephant"
   },
   {
    "url": "https://www.bellalunatoys.com/products/baba-the-large-bear",
@@ -73412,7 +73419,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: redirects to the listed Home of Wool Handwoven Wool Rug"
   },
   {
    "url": "https://homeofwool.com/shop/baby-slippers/",
@@ -74202,7 +74210,8 @@
    "type": "sleep-sacks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "home-of-wool-wool-swaddle-blanket"
   },
   {
    "url": "https://homeofwool.com/shop/round-ottoman/",
@@ -88710,7 +88719,8 @@
    "type": "climbers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "bunny-hopkins-classic-climber-playset"
   },
   {
    "url": "https://thebabypenguin.com/products/tiny-land-r-organic-dairy-pack",
@@ -89236,7 +89246,8 @@
    "type": "towels",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "quut-beach-poncho-microfiber-towel"
   },
   {
    "url": "https://thebabypenguin.com/products/quut-travel-games-snakes-ladders-game-of-the-goose-for-kids",
