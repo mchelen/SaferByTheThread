@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -66875,6 +66875,954 @@
    ],
    "img": "uppababy-aria-v2-infant-car-seat",
    "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-11-23T184028.931.jpg?v=1795430443"
+  },
+  {
+   "id": "avanchy-stainless-steel-round-divided-plate",
+   "type": "plates",
+   "brand": "Avanchy",
+   "line": "Stainless Steel & Silicone Baby Round Divided Plate, 8.5 in",
+   "uses": [
+    "Type 304 (18/8) stainless steel",
+    "Silicone details"
+   ],
+   "free": [
+    "Plastic",
+    "BPA",
+    "PVC",
+    "Phthalates",
+    "Aluminum"
+   ],
+   "unconfirmed": [
+    "Material of the removable suction base",
+    "Silicone testing standard",
+    "Pigments in the silicone"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "yes",
+    "melamine": "yes",
+    "silicone": "unknown",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Material of the removable suction base"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ],
+    "color": [
+     "Pigments in the silicone"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "products": [
+    {
+     "name": "Stainless Steel & Silicone Baby Round Divided Plate - White by Avanchy",
+     "url": "https://pacifierkids.com/products/stainless-steel-silicone-baby-round-divided-plate-white-by-avanchy",
+     "store": "Pacifier",
+     "price": "$24.99",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate ground shipping"
+    }
+   ],
+   "quote": "Material: Type 304 (18/8) stainless steel",
+   "note": "Double-wall insulated divided plate with a removable suction base; not for microwave or oven. Made in China.",
+   "read": "2026-12-11",
+   "photos": [
+    {
+     "key": "avanchy-stainless-steel-round-divided-plate",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_22_747f6a9a-2196-4f5a-8c7a-23a4e2918cad.jpg?v=1791877662"
+    },
+    {
+     "key": "avanchy-stainless-steel-round-divided-plate_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/36dbbf6937eb4d2891023581f8fd80fa3fad568fdc0ccd87c4bd7297639fbbe3.jpg?v=1791877681"
+    },
+    {
+     "key": "avanchy-stainless-steel-round-divided-plate_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/94bd21f6a1895bebc5ac2eb75a7fd3a1bbf7493a18cbb13a0a868aa15a4b8e6a.jpg?v=1791877662"
+    },
+    {
+     "key": "avanchy-stainless-steel-round-divided-plate_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/33fbe1f249aa886d3b6979cb399977571a670fc625d5c40586ed3d198ed0b919.jpg?v=1791877666"
+    },
+    {
+     "key": "avanchy-stainless-steel-round-divided-plate_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/f05fb9cc7b83e111e86d723e2d86bbd6279855cf1246af71fe398b51165ec3ff.jpg?v=1791877671"
+    },
+    {
+     "key": "avanchy-stainless-steel-round-divided-plate_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/c78c460af5dd0010e67a18c78ce3f8e55607936db079865230e72d9f8ac6ff43.jpg?v=1791877675"
+    },
+    {
+     "key": "avanchy-stainless-steel-round-divided-plate_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/7438747fd6855d05209a1fe346797e84d0e2d505c542b66665b4d4d2c01e1d53.jpg?v=1791877685"
+    }
+   ],
+   "img": "avanchy-stainless-steel-round-divided-plate",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_22_747f6a9a-2196-4f5a-8c7a-23a4e2918cad.jpg?v=1791877662"
+  },
+  {
+   "id": "ergobaby-omni-deluxe-cotton-carrier",
+   "type": "carriers",
+   "brand": "Ergobaby",
+   "line": "Omni Deluxe Cotton Carrier",
+   "uses": [
+    "100% cotton"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Padding of the straps and waist belt",
+    "Buckles and sliders",
+    "Head support pillow",
+    "Fibre of the UPF hood"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Padding of the straps and waist belt"
+    ],
+    "parts": [
+     "Buckles and sliders"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "products": [
+    {
+     "name": "Omni Deluxe Cotton Carrier by Ergobaby",
+     "url": "https://pacifierkids.com/products/omni-deluxe-cotton-carrier-by-ergobaby",
+     "store": "Pacifier",
+     "price": "$220.00",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate ground shipping"
+    }
+   ],
+   "quote": "The Omni Deluxe Carrier Cotton is our most advanced linen baby carrier yet, crafted with 100% cotton natural and luxurious softness.",
+   "note": "Soft structured carrier for inward, outward, hip and back carries, with six storage areas, a hood and a detachable pouch. The page also lists \"Material Composition: Cotton\".",
+   "age": {
+    "min_months": 0,
+    "max_months": 48,
+    "text": "Newborn to toddler (0 to 48 months), 7 to 45 lb"
+   },
+   "read": "2026-12-11",
+   "photos": [
+    {
+     "key": "ergobaby-omni-deluxe-cotton-carrier",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-01-05T205155.371.jpg?v=1767617523"
+    },
+    {
+     "key": "ergobaby-omni-deluxe-cotton-carrier_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/img_5584_1.jpg?v=1767617842"
+    },
+    {
+     "key": "ergobaby-omni-deluxe-cotton-carrier_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/omni-deluxe-cotton-onyx-black-prod-04-2000x2000.jpg?v=1767623222"
+    },
+    {
+     "key": "ergobaby-omni-deluxe-cotton-carrier_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/omni-deluxe-mesh-pearl-grey-lifestyle-04-2000x2000_1__1.webp?v=1767623222"
+    },
+    {
+     "key": "ergobaby-omni-deluxe-cotton-carrier_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/img_5578.webp?v=1767623222"
+    },
+    {
+     "key": "ergobaby-omni-deluxe-cotton-carrier_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/omni_read_for_anything_2.jpg?v=1767623222"
+    },
+    {
+     "key": "ergobaby-omni-deluxe-cotton-carrier_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/omni_box_2.jpg?v=1767623222"
+    }
+   ],
+   "img": "ergobaby-omni-deluxe-cotton-carrier",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-01-05T205155.371.jpg?v=1767617523"
+  },
+  {
+   "id": "gathre-leather-micro-changing-mat",
+   "type": "changing-pads",
+   "brand": "Gathre",
+   "line": "Leather Micro Changing Mat, 14 x 22 in",
+   "uses": [],
+   "free": [
+    "PVC",
+    "Phthalates",
+    "Lead"
+   ],
+   "unconfirmed": [
+    "What the other 72% of the flocked suede backing is",
+    "Tanning of the leather",
+    "Ink of the digital print"
+   ],
+   "outside": [
+    "Bonded leather, binder not named",
+    "Flocked suede backing, of which 28% is genuine leather"
+   ],
+   "facts": {
+    "main": "unknown",
+    "tanning": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "What the other 72% of the flocked suede backing is"
+    ],
+    "tanning": [
+     "Tanning of the leather"
+    ],
+    "color": [
+     "Ink of the digital print"
+    ]
+   },
+   "contains": [
+    "leather"
+   ],
+   "standards": [],
+   "products": [
+    {
+     "name": "Leather Micro Changing Mat - Ginger by Gathre",
+     "url": "https://pacifierkids.com/products/leather-micro-changing-mat-by-gathre",
+     "store": "Pacifier",
+     "price": "$25.00 (sold out when read)",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate ground shipping"
+    }
+   ],
+   "quote": "Bonded leather mats are backed with flocked suede, which contains 28% genuine leather.",
+   "note": "Wipeable, foldable mat for changing, meals or play. The page says printed mats \"are digitally printed on the leather\" and that Gathre's vegan mats \"are completely synthetic\". Sold out when read.",
+   "read": "2026-12-11",
+   "photos": [
+    {
+     "key": "gathre-leather-micro-changing-mat",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/ginger_micro_holding_2b286498-b436-4c2b-925d-c4cbb03e0a82.jpg?v=1636172181"
+    },
+    {
+     "key": "gathre-leather-micro-changing-mat_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/ginger_micro_overhead_bccbf28f-16a5-451e-99fc-29d12bd5d974.jpg?v=1636172231"
+    },
+    {
+     "key": "gathre-leather-micro-changing-mat_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/ginger_micro_back_of_mat_506b877e-1d03-4f15-a46d-d6e348e2169c.jpg?v=1636172243"
+    },
+    {
+     "key": "gathre-leather-micro-changing-mat_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/ginger_micro_deboss_2fa113ba-d3f8-477a-82c0-6e4621f686e0.jpg?v=1636172254"
+    }
+   ],
+   "img": "gathre-leather-micro-changing-mat",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/products/ginger_micro_holding_2b286498-b436-4c2b-925d-c4cbb03e0a82.jpg?v=1636172181"
+  },
+  {
+   "id": "kushies-silifreeze-6-pod-freezer-tray",
+   "type": "freezer-trays",
+   "brand": "Kushies",
+   "line": "Silifreeze 6-Pod Freezer Tray with Lid",
+   "uses": [
+    "100% food-grade silicone tray",
+    "Silicone lid"
+   ],
+   "free": [
+    "BPA",
+    "PVC",
+    "Phthalates"
+   ],
+   "unconfirmed": [
+    "Pigments",
+    "Silicone testing standard"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "yes",
+    "accessory": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "products": [
+    {
+     "name": "Silifreeze | 6pod",
+     "url": "https://kushies.com/products/silifreeze-6-pod-day-dream-grey",
+     "store": "Kushies",
+     "price": "$19.99 CAD",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "quote": "the Silifreeze tray is made of soft 100% food-grade silicone with a secure-fit silicone lid!",
+   "note": "Six 2.5 oz (75 ml) pods for breast milk or baby food. kushies.com serves the Canadian store, with prices in CAD.",
+   "read": "2026-12-11",
+   "photos": [
+    {
+     "key": "kushies-silifreeze-6-pod-freezer-tray",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/F112_DDGRY_e9c7592a-7105-4de9-8657-695b4ebe79f8.jpg?v=1614613295"
+    },
+    {
+     "key": "kushies-silifreeze-6-pod-freezer-tray_2",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/F112_LS2_23fa393f-50a4-45dc-8a4d-23d73a9a8ae7.jpg?v=1614613295"
+    },
+    {
+     "key": "kushies-silifreeze-6-pod-freezer-tray_3",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/F112_DDGRY_2_3567858b-cb90-4113-853e-553b4dc9c5dd.jpg?v=1614613295"
+    },
+    {
+     "key": "kushies-silifreeze-6-pod-freezer-tray_4",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/F112_DDGRY_3_19dd5564-320f-4eaf-81ba-40883e2ffe8e.jpg?v=1614613296"
+    },
+    {
+     "key": "kushies-silifreeze-6-pod-freezer-tray_5",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/F112_DDGRY_4_1dd380cf-2992-4a7b-8867-a9a323e86e6d.jpg?v=1614613296"
+    },
+    {
+     "key": "kushies-silifreeze-6-pod-freezer-tray_6",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/F112_DDGRY_5_4eb81855-b789-4d24-91e4-750263990412.jpg?v=1614613296"
+    },
+    {
+     "key": "kushies-silifreeze-6-pod-freezer-tray_7",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/F112_all2_ce2fbbed-30da-4dc9-9cb8-085096607114.jpg?v=1614613296"
+    }
+   ],
+   "img": "kushies-silifreeze-6-pod-freezer-tray",
+   "img_src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/F112_DDGRY_e9c7592a-7105-4de9-8657-695b4ebe79f8.jpg?v=1614613295"
+  },
+  {
+   "id": "kushies-silisnack-saver-bowl-and-lid",
+   "type": "food-storage",
+   "brand": "Kushies",
+   "line": "SiliSnack Saver Silicone Bowl with Lid",
+   "uses": [
+    "100% food-grade silicone",
+    "Silicone lid"
+   ],
+   "free": [
+    "BPA",
+    "PVC",
+    "Phthalates"
+   ],
+   "unconfirmed": [
+    "Pigments",
+    "Silicone testing standard"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "yes",
+    "accessory": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "products": [
+    {
+     "name": "SiliSnack Saver | Silicone Bowl + Lid",
+     "url": "https://kushies.com/products/silisnack-saver-silicone-bowl-lid-sand",
+     "store": "Kushies",
+     "price": "$19.99 CAD",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "quote": "Made of 100% food grade silicone",
+   "note": "Round snack container that doubles as a feeding bowl. kushies.com serves the Canadian store, with prices in CAD.",
+   "read": "2026-12-11",
+   "photos": [
+    {
+     "key": "kushies-silisnack-saver-bowl-and-lid",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/F125-SAND_1.jpg?v=1671478306"
+    },
+    {
+     "key": "kushies-silisnack-saver-bowl-and-lid_2",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/F125-SAND_2.jpg?v=1671478307"
+    },
+    {
+     "key": "kushies-silisnack-saver-bowl-and-lid_3",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/F125-SAND_PKG.jpg?v=1671478307"
+    }
+   ],
+   "img": "kushies-silisnack-saver-bowl-and-lid",
+   "img_src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/F125-SAND_1.jpg?v=1671478306"
+  },
+  {
+   "id": "mushie-silicone-suction-plate",
+   "type": "plates",
+   "brand": "Mushie",
+   "line": "Silicone Suction Plate, 7.25 in",
+   "uses": [
+    "Food-grade silicone"
+   ],
+   "free": [
+    "BPA",
+    "PVC",
+    "Phthalates"
+   ],
+   "unconfirmed": [
+    "Pigments",
+    "Silicone testing standard"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "yes",
+    "melamine": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "products": [
+    {
+     "name": "Silicone Suction Plate - Blush by Mushie & Co",
+     "url": "https://pacifierkids.com/products/silicone-suction-plate-blush-by-mushie-co",
+     "store": "Pacifier",
+     "price": "$16.99",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate ground shipping"
+    }
+   ],
+   "quote": "Made from non-toxic, food-grade silicone",
+   "note": "Round silicone plate with a suction base; designed in Sweden. Dishwasher and microwave use per the page.",
+   "read": "2026-12-11",
+   "photos": [
+    {
+     "key": "mushie-silicone-suction-plate",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/3_Silicone_plate_cloudy-BLUSH2copy_0f130521-71f4-4d7b-9fd1-b0ab9a733bda.jpg?v=1700504122"
+    },
+    {
+     "key": "mushie-silicone-suction-plate_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/3_Silicone_plate_sideview_Blushcopy_7b95e36b-334a-4dd6-af27-6a4c6c4935e9.jpg?v=1700504128"
+    }
+   ],
+   "img": "mushie-silicone-suction-plate",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/3_Silicone_plate_cloudy-BLUSH2copy_0f130521-71f4-4d7b-9fd1-b0ab9a733bda.jpg?v=1700504122"
+  },
+  {
+   "id": "naturepedic-organic-toddler-pillow-insert",
+   "type": "pillows",
+   "brand": "Naturepedic",
+   "line": "Organic Toddler Pillow Insert, 13 x 18 in",
+   "uses": [
+    "Certified organic cotton encasement"
+   ],
+   "free": [
+    "Polyurethane foam",
+    "Polyester fill",
+    "Chemical flame retardants"
+   ],
+   "unconfirmed": [
+    "Thread",
+    "Which organic standard certifies the cotton"
+   ],
+   "outside": [
+    "PLA batting (the page says: \"PLA is a plant-based synthetic fiber\")"
+   ],
+   "facts": {
+    "main": "no",
+    "flame": "yes",
+    "organic": "yes",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Thread"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "organic-unnamed"
+   ],
+   "products": [
+    {
+     "name": "Naturepedic Organic Toddler Pillow Insert",
+     "url": "https://nestig.com/products/naturepedic-organic-toddler-pillow-insert",
+     "store": "Nestig",
+     "price": "$79",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "quote": "With a removable, machine-washable, certified organic cotton encasement and PLA batting",
+   "note": "Toddler-sized pillow made by Naturepedic and sold by Nestig. The page says the PLA is made \"exclusively from non-GMO sugarcane\" and calls the pillow \"MADE SAFE® certified\".",
+   "read": "2026-12-11",
+   "photos": [
+    {
+     "key": "naturepedic-organic-toddler-pillow-insert",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/pillow-insert2.jpg?v=1726507732"
+    },
+    {
+     "key": "naturepedic-organic-toddler-pillow-insert_2",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/pillow-insert1.jpg?v=1726507731"
+    }
+   ],
+   "img": "naturepedic-organic-toddler-pillow-insert",
+   "img_src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/pillow-insert2.jpg?v=1726507732"
+  },
+  {
+   "id": "nestig-flutter-changing-pad-cover-set",
+   "type": "changing-pads",
+   "brand": "Nestig",
+   "line": "Flutter Changing Pad Cover Set (two fitted covers)",
+   "uses": [
+    "100% GOTS-certified organic cotton jersey"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "What the dyes are (the page calls them OEKO-TEX certified)",
+    "Thread"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "yes",
+    "organic": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Thread"
+    ],
+    "color": [
+     "What the dyes are (the page calls them OEKO-TEX certified)"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "gots"
+   ],
+   "products": [
+    {
+     "name": "Flutter Changing Pad Cover Set",
+     "url": "https://nestig.com/products/flutter-changing-pad-cover",
+     "store": "Nestig",
+     "price": "$65",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "quote": "Woven from 100% GOTS-certified organic cotton jersey",
+   "note": "Two fitted covers made to fit the Naturepedic changing pad Nestig sells; handmade in Brazil. Changing pad not included.",
+   "read": "2026-12-11",
+   "photos": [
+    {
+     "key": "nestig-flutter-changing-pad-cover-set",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/flutter_changing_pad1.png?v=1787077013"
+    },
+    {
+     "key": "nestig-flutter-changing-pad-cover-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/flutter_changing_pad2.png?v=1787077019"
+    },
+    {
+     "key": "nestig-flutter-changing-pad-cover-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/flutter_changing_pad3.png?v=1787077025"
+    },
+    {
+     "key": "nestig-flutter-changing-pad-cover-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/flutter_changing_pad4.png?v=1787077031"
+    },
+    {
+     "key": "nestig-flutter-changing-pad-cover-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/flutter-changing-pad-2.png?v=1726679634"
+    }
+   ],
+   "img": "nestig-flutter-changing-pad-cover-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/flutter_changing_pad1.png?v=1787077013"
+  },
+  {
+   "id": "nestig-solid-organic-crib-sheet-set",
+   "type": "sheets",
+   "brand": "Nestig",
+   "line": "Solid Organic Crib Sheet Set (set of two fitted sheets)",
+   "uses": [
+    "100% organic cotton"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "What the dyes are (the page calls them OEKO-TEX® certified)",
+    "Elastic",
+    "Thread"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Elastic"
+    ],
+    "parts": [
+     "Thread"
+    ],
+    "color": [
+     "What the dyes are (the page calls them OEKO-TEX® certified)"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "products": [
+    {
+     "name": "Solid Organic Crib Sheet Set",
+     "url": "https://nestig.com/products/solid-crib-sheet-set",
+     "store": "Nestig",
+     "price": "From $55 (restocking soon when read)",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "quote": "Made from ultra-soft organic cotton, this set of two fitted sheets includes two solid colors.",
+   "note": "Two fitted sheets, elastic all the way around; sizes for the Nestig mini crib (20 x 27.5 in) or a standard full crib (28 x 52 in). The page names no organic certification.",
+   "read": "2026-12-11",
+   "photos": [
+    {
+     "key": "nestig-solid-organic-crib-sheet-set",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Off_White_OnlyR1.jpg?v=1743774938"
+    },
+    {
+     "key": "nestig-solid-organic-crib-sheet-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Scene_Bright_White_off._web_e196ef82-a221-4765-be5c-8adf9e7819c6.jpg?v=1743774938"
+    },
+    {
+     "key": "nestig-solid-organic-crib-sheet-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Scene_Overcast._web.jpg?v=1743774938"
+    },
+    {
+     "key": "nestig-solid-organic-crib-sheet-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Scene_Desert._web.jpg?v=1744900994"
+    },
+    {
+     "key": "nestig-solid-organic-crib-sheet-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Rose_Sheet_Scene_web.jpg?v=1745345653"
+    },
+    {
+     "key": "nestig-solid-organic-crib-sheet-set_6",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Sage_Sheet_web.jpg?v=1745345653"
+    }
+   ],
+   "img": "nestig-solid-organic-crib-sheet-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Off_White_OnlyR1.jpg?v=1743774938"
+  },
+  {
+   "id": "nuna-cudl-luxe-carrier",
+   "type": "carriers",
+   "brand": "Nuna",
+   "line": "CUDL Luxe Baby Carrier",
+   "uses": [
+    "Performance cashmere-silk blend"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Share of cashmere and silk in the blend",
+    "Padding of the shoulder and waist straps",
+    "MagneTech magnetic buckle and other buckles",
+    "Infant booster",
+    "Sunshade fabric",
+    "Harness covers"
+   ],
+   "outside": [
+    "Leatherette pouch on the waistband"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "accessory": "no"
+   },
+   "unstated": {
+    "main": [
+     "Share of cashmere and silk in the blend",
+     "Padding of the shoulder and waist straps"
+    ],
+    "parts": [
+     "MagneTech magnetic buckle and other buckles"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "oeko-tex"
+   ],
+   "products": [
+    {
+     "name": "CUDL Luxe by Nuna",
+     "url": "https://pacifierkids.com/products/cudl-luxe-by-nuna",
+     "store": "Pacifier",
+     "price": "$400.00",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate ground shipping"
+    }
+   ],
+   "quote": "Luxurious performance cashmere-silk blend has a natural moisture-wicking ability",
+   "note": "Structured carrier with four carry positions and a removable infant booster. The page says the cashmere is produced \"in accordance with the Good Cashmere Standard\"; the keepsake box also holds cashmere-blend socks and two GOTS certified organic cotton bibs.",
+   "age": {
+    "min_months": 0,
+    "text": "Newborn to toddler, up to 35 lb"
+   },
+   "read": "2026-12-11",
+   "photos": [
+    {
+     "key": "nuna-cudl-luxe-carrier",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Nuna_CUDLluxe_Dusk_DDC_FF_USGL_web_5498.jpg?v=1761227371"
+    },
+    {
+     "key": "nuna-cudl-luxe-carrier_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/CUDLluxe_canyon_LA_US_GL_4550__1100x1100_web_1cd3.jpg?v=1761227419"
+    },
+    {
+     "key": "nuna-cudl-luxe-carrier_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/CUDLluxe_canyon_LA_US_GL_4301__1100x1100_web_ef22.jpg?v=1761227419"
+    },
+    {
+     "key": "nuna-cudl-luxe-carrier_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/CUDLluxe_canyon_LA_US_GL_4394__1100x1100_web_0ebf.jpg?v=1761227419"
+    },
+    {
+     "key": "nuna-cudl-luxe-carrier_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/CUDLluxe_canyon_LA_US_GL_4295__1100x1100_web_3784.jpg?v=1761227419"
+    },
+    {
+     "key": "nuna-cudl-luxe-carrier_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/CUDLluxe_canyon_US_GL_4629__1100x1100_web_a36d.jpg?v=1761227419"
+    },
+    {
+     "key": "nuna-cudl-luxe-carrier_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Nuna_CUDLluxe_POUCH_Coffee_Brown_Button_Detail_USGL_web_5fa7.jpg?v=1761227419"
+    },
+    {
+     "key": "nuna-cudl-luxe-carrier_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Nuna_CUDLluxe_Dusk_DDC_Angle_USGL_web_2e16.jpg?v=1761227419"
+    },
+    {
+     "key": "nuna-cudl-luxe-carrier_9",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Nuna_CUDLluxe_Dusk_Pouch_Detail_USGL_web_76d9.jpg?v=1761227419"
+    },
+    {
+     "key": "nuna-cudl-luxe-carrier_10",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Nuna_CUDLluxe_POUCH_Coffee_Brown_USGL_web_08c2.jpg?v=1761227419"
+    }
+   ],
+   "img": "nuna-cudl-luxe-carrier",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Nuna_CUDLluxe_Dusk_DDC_FF_USGL_web_5498.jpg?v=1761227371"
+  },
+  {
+   "id": "oeuf-river-twin-bed",
+   "type": "floor-beds",
+   "brand": "Oeuf",
+   "line": "River Twin Bed (Birch)",
+   "uses": [],
+   "free": [],
+   "unconfirmed": [
+    "Glue and resin in the plywood and MDF",
+    "Hardware"
+   ],
+   "outside": [
+    "FSC Baltic birch plywood",
+    "Eco-MDF",
+    "Water-based finishes, type not named"
+   ],
+   "facts": {
+    "main": "unknown",
+    "wood": "no",
+    "color": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Glue and resin in the plywood and MDF"
+    ],
+    "parts": [
+     "Hardware"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "fsc"
+   ],
+   "products": [
+    {
+     "name": "River Twin Bed - Birch by Oeuf",
+     "url": "https://pacifierkids.com/products/river-twin-bed-birch-by-oeuf",
+     "store": "Pacifier",
+     "price": "$1,040.00",
+     "ships_from": "US",
+     "shipping": "$5.95 flat rate ground shipping"
+    }
+   ],
+   "quote": "Made of FSC Baltic birch plywood and eco-MDF Finishes are non-toxic, water-based and free of VOC health hazards",
+   "note": "Low twin bed with a bench at the foot; optional trundle and security rail sold separately. Fits a standard twin mattress (not included). The page says it is Greenguard Gold certified.",
+   "read": "2026-12-11",
+   "photos": [
+    {
+     "key": "oeuf-river-twin-bed",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/river-birch_1920x_3d7e59d5-5e28-4250-b5d7-89e870b933e7.jpg?v=1619565871"
+    },
+    {
+     "key": "oeuf-river-twin-bed_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_25_2c3064cb-da48-4ac7-8a55-2acdc70e2f14.png?v=1721345138"
+    },
+    {
+     "key": "oeuf-river-twin-bed_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_26_c10d321d-a519-4784-9733-f88b7ef5ddee.png?v=1721345139"
+    },
+    {
+     "key": "oeuf-river-twin-bed_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_27_ed308b70-fea0-4525-8d6a-78daa00f9b22.png?v=1721345139"
+    },
+    {
+     "key": "oeuf-river-twin-bed_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_29_7084adf0-52aa-4b1c-8201-516ea1b9f2d7.png?v=1721345139"
+    }
+   ],
+   "img": "oeuf-river-twin-bed",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/products/river-birch_1920x_3d7e59d5-5e28-4250-b5d7-89e870b933e7.jpg?v=1619565871"
+  },
+  {
+   "id": "tovolo-sphere-clear-ice-mold",
+   "type": "ice-trays",
+   "brand": "Tovolo",
+   "line": "Sphere Clear Ice Mold (4 large spheres)",
+   "uses": [
+    "Silicone"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Which parts are silicone and which are nylon",
+    "Silicone testing standard"
+   ],
+   "outside": [
+    "BPA-free nylon (part not named)"
+   ],
+   "facts": {
+    "main": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Which parts are silicone and which are nylon"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "products": [
+    {
+     "name": "Sphere Clear Ice Mold",
+     "url": "https://tovolo.com/products/sphere-clear-ice-mold",
+     "store": "Tovolo",
+     "price": "$28.99 (sold out when read)",
+     "ships_from": "US",
+     "shipping": "Free ground shipping on orders over $50 in the con"
+    }
+   ],
+   "quote": "Materials: Silicone, BPA-free nylon.",
+   "note": "Covered, stacking clear-ice system that makes four large spheres. Sold out when read.",
+   "read": "2026-12-11",
+   "photos": [
+    {
+     "key": "tovolo-sphere-clear-ice-mold",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-22898_Clear_Ice_System_Sphere.jpg?v=1793626516"
+    },
+    {
+     "key": "tovolo-sphere-clear-ice-mold_2",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-2289881-9264TovoloKitchenLifestyle10.19V1.jpg?v=1793742663"
+    },
+    {
+     "key": "tovolo-sphere-clear-ice-mold_3",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-22898_Sphere_Clear_Ice_System_SILO.png?v=1792258543"
+    },
+    {
+     "key": "tovolo-sphere-clear-ice-mold_4",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-22898_ALT1.jpg?v=1792258542"
+    }
+   ],
+   "img": "tovolo-sphere-clear-ice-mold",
+   "img_src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-22898_Clear_Ice_System_Sphere.jpg?v=1793626516"
+  },
+  {
+   "id": "zoku-prism-ice-tray",
+   "type": "ice-trays",
+   "brand": "Zoku",
+   "line": "Prism Ice Tray (set of 2, mini spheres)",
+   "uses": [
+    "BPA-free silicone"
+   ],
+   "free": [
+    "BPA"
+   ],
+   "unconfirmed": [
+    "Pigments",
+    "Silicone testing standard"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "products": [
+    {
+     "name": "Prism Ice Tray",
+     "url": "https://zokuhome.com/products/prism-ice-tray",
+     "store": "Zoku",
+     "price": "$12.99",
+     "ships_from": null,
+     "shipping": "Free Shipping on Orders Over $50"
+    }
+   ],
+   "quote": "Made from flexible, BPA-free silicone, these molds make it easy to pop out perfect mini ice spheres",
+   "note": "Two trays of 24 mini sphere molds each.",
+   "read": "2026-12-11",
+   "photos": [
+    {
+     "key": "zoku-prism-ice-tray",
+     "src": "https://cdn.shopify.com/s/files/1/0038/1592/files/ZK183-ZokuPrismBottleIce-grey-Shopify.jpg?v=1712769713"
+    },
+    {
+     "key": "zoku-prism-ice-tray_2",
+     "src": "https://cdn.shopify.com/s/files/1/0038/1592/files/ZK183-ZokuPrismBottleIcePackaging-crop.jpg?v=1712769714"
+    }
+   ],
+   "img": "zoku-prism-ice-tray",
+   "img_src": "https://cdn.shopify.com/s/files/1/0038/1592/files/ZK183-ZokuPrismBottleIce-grey-Shopify.jpg?v=1712769713"
   }
  ]
 }
