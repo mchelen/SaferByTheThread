@@ -31921,7 +31921,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "coyuchi-diamond-shag-organic-bath-rug"
   },
   {
    "url": "https://holylamborganics.com/products/bare-organic-knit-gift-set",
@@ -40176,7 +40177,8 @@
    "type": "toddler-beds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same bed as the listed Delta Children Wood Floor Toddler Bed with Reusable Stickers"
   },
   {
    "url": "https://www.deltachildren.com/products/dino-wood-floor-toddler-bed-with-reusable-stickers",
@@ -121492,7 +121494,8 @@
    "type": "sleep-sacks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "unavailable"
+   "status": "listed",
+   "listing": "kyte-baby-solid-sleep-bag-tog-1"
   },
   {
    "url": "https://pacifierkids.com/products/solid-sleep-bag-tog-10-oxford-by-kyte-baby",
@@ -136906,7 +136909,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "lorena-canals-stonewashed-rug"
   },
   {
    "url": "https://easytot.com/products/narwhal-seahorse-finger-puppet-set",
@@ -137149,7 +137153,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same material (washable wool) as the listed Lorena Canals Wool Area Rug Bliss"
   },
   {
    "url": "https://easytot.com/products/womens-long-sleeve-bamboo-pajama-vintage-santa",
@@ -139658,7 +139663,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "lorena-canals-handloom-rug-oaxaca"
   },
   {
    "url": "https://easytot.com/products/blue-beyond-the-reef-twin-sheet-set",
@@ -197144,7 +197150,8 @@
    "type": "puzzles",
    "source": "watchlist",
    "first_seen": "2026-11-11",
-   "status": "unavailable"
+   "status": "listed",
+   "listing": "djeco-puzzlo-dino-wooden-puzzle"
   },
   {
    "url": "https://pacifierkids.com/products/puzzlo-animo-wooden-puzzle-by-djeco",
@@ -208384,7 +208391,8 @@
    "type": "toddler-beds",
    "source": "watchlist",
    "first_seen": "2026-11-17",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same materials as the listed Halo x aden + anais Woodland Toddler Bed (pine and pine veneers)"
   },
   {
    "url": "https://easytot.com/products/hampton-toddler-bed-dapper-gray",
