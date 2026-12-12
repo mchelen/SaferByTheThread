@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -67823,6 +67823,982 @@
    ],
    "img": "zoku-prism-ice-tray",
    "img_src": "https://cdn.shopify.com/s/files/1/0038/1592/files/ZK183-ZokuPrismBottleIce-grey-Shopify.jpg?v=1712769713"
+  },
+  {
+   "id": "coyuchi-diamond-shag-organic-bath-rug",
+   "type": "rugs",
+   "brand": "Coyuchi",
+   "line": "Diamond Shag Organic Bath Rug (2 x 3 ft rug or 30 x 72 in runner)",
+   "uses": [
+    "100% organic cotton (GOTS certified)",
+    "Cotton binding on edge"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Dyes on the Fossil colour",
+    "Thread"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "organic": "yes"
+   },
+   "unstated": {
+    "color": [
+     "Dyes on the Fossil colour"
+    ]
+   },
+   "standards": [
+    "gots"
+   ],
+   "contains": [],
+   "quote": "Crafted from 100% GOTS certified organic cotton, the Diamond Shag Organic Bath Rug brings plush texture and natural comfort to your bathroom.",
+   "note": "Bath rug with a diamond pattern made by alternating tuft heights; in Alpine White Undyed or Fossil. Cotton grown in India and woven in Portugal. Sold by Holy Lamb Organics.",
+   "products": [
+    {
+     "name": "Diamond Shag Organic Bath Rug",
+     "url": "https://holylamborganics.com/products/diamond-shag-organic-bath-rug",
+     "store": "Holy Lamb Organics",
+     "price": "$98.00 (2 x 3 ft rug); $228.00 (runner)",
+     "ships_from": "US",
+     "shipping": "$30 shipping charge on Coyuchi items"
+    }
+   ],
+   "read": "2026-12-12",
+   "photos": [
+    {
+     "key": "coyuchi-diamond-shag-organic-bath-rug",
+     "src": "https://cdn.shopify.com/s/files/1/0338/2373/files/FA25_DiamondShagOrganic_Runner_Fossil_4083_de150c80-9b5c-4be4-9c41-8672dda9bfec.jpg?v=1776725933"
+    },
+    {
+     "key": "coyuchi-diamond-shag-organic-bath-rug_2",
+     "src": "https://cdn.shopify.com/s/files/1/0338/2373/files/FA25_DiamondShagOrganic_Runner_Undyed_4086_26e55261-60f5-4b1f-a55f-ed37a1d9ce3c.webp?v=1776725934"
+    },
+    {
+     "key": "coyuchi-diamond-shag-organic-bath-rug_3",
+     "src": "https://cdn.shopify.com/s/files/1/0338/2373/files/FA25_DiamondShagOrganic_Runner_Undyed_4091_8e00f89c-5943-4d44-b665-0882c9d63235.webp?v=1776725934"
+    },
+    {
+     "key": "coyuchi-diamond-shag-organic-bath-rug_4",
+     "src": "https://cdn.shopify.com/s/files/1/0338/2373/files/FA25_DiamondShagOrganic_BathRug_Fossil_4023.jpg?v=1776725933"
+    },
+    {
+     "key": "coyuchi-diamond-shag-organic-bath-rug_5",
+     "src": "https://cdn.shopify.com/s/files/1/0338/2373/files/FA25_DiamondShagOrganic_BathRug_Undyed_4006.webp?v=1776725934"
+    },
+    {
+     "key": "coyuchi-diamond-shag-organic-bath-rug_6",
+     "src": "https://www.holylamborganics.com/cdn/shop/files/FA25_DiamondShagOrganic_BathRug_Fossil_4036_1024x1024.webp?v=1776725934"
+    }
+   ],
+   "img": "coyuchi-diamond-shag-organic-bath-rug",
+   "img_src": "https://cdn.shopify.com/s/files/1/0338/2373/files/FA25_DiamondShagOrganic_Runner_Fossil_4083_de150c80-9b5c-4be4-9c41-8672dda9bfec.jpg?v=1776725933"
+  },
+  {
+   "id": "djeco-puzzlo-dino-wooden-puzzle",
+   "type": "puzzles",
+   "brand": "Djeco",
+   "line": "Puzzlo Dino Wooden Puzzle (22 pieces)",
+   "uses": [
+    "Wooden puzzle"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Kind of wood (solid or plywood)",
+    "Paint or print on the pieces"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Kind of wood (solid or plywood)"
+    ],
+    "color": [
+     "Paint or print on the pieces"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 12,
+    "text": "Recommended for ages 12m +"
+   },
+   "quote": "A dinosaur-themed wooden puzzle.",
+   "note": "22 pieces placed by shape on a board. Designed by Lucie Brunellière, France. Sold by Pacifier.",
+   "products": [
+    {
+     "name": "Puzzlo Dino Wooden Puzzle by Djeco",
+     "url": "https://pacifierkids.com/products/puzzlo-dino-wooden-puzzle-by-djeco",
+     "store": "Pacifier",
+     "price": "$26.99",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $100; flat rate $5.95 below"
+    }
+   ],
+   "read": "2026-12-12",
+   "photos": [
+    {
+     "key": "djeco-puzzlo-dino-wooden-puzzle",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-11-11T142952.718.jpg?v=1794378619"
+    },
+    {
+     "key": "djeco-puzzlo-dino-wooden-puzzle_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/DJ01832-C-RVB_900x_2x_b4058cab-30b3-43ff-8c08-8ae284cffb68.jpg?v=1794378620"
+    },
+    {
+     "key": "djeco-puzzlo-dino-wooden-puzzle_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/DJ01832-C2-RVB_900x_2x_eaa0f646-197d-459e-8104-f9161c520641.jpg?v=1794378625"
+    }
+   ],
+   "img": "djeco-puzzlo-dino-wooden-puzzle",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-11-11T142952.718.jpg?v=1794378619"
+  },
+  {
+   "id": "itzy-ritzy-itzy-trio-teether",
+   "type": "teethers",
+   "brand": "Itzy Ritzy",
+   "line": "Itzy Trio Textured Silicone Teether",
+   "uses": [
+    "Silicone charms and ring"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Pigments",
+    "Silicone testing (no LFGB or French test named)"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing (no LFGB or French test named)"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Each charm has a different texture to soothe sore gums, all linked on a silicone ring",
+   "note": "Three textured charms on a ring, 4 oz. Made in China. Sold by Pacifier.",
+   "products": [
+    {
+     "name": "Itzy Trio Textured Silicone Teether by Itzy Ritzy",
+     "url": "https://pacifierkids.com/products/itzy-trio-textured-silicone-teether-by-itzy-ritzy",
+     "store": "Pacifier",
+     "price": "$9.99",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $100; flat rate $5.95 below"
+    }
+   ],
+   "read": "2026-12-12",
+   "photos": [
+    {
+     "key": "itzy-ritzy-itzy-trio-teether",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-06-16T195712.584.jpg?v=1781611186"
+    },
+    {
+     "key": "itzy-ritzy-itzy-trio-teether_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/51817c203d98d4a75ed10ed1375e56b46901738bea6fa68e737504b285db53ac.jpg?v=1781611186"
+    },
+    {
+     "key": "itzy-ritzy-itzy-trio-teether_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/0cb3786c243e9944e5e79ff59f3a1c902a6712c4ecbed9f5409e7d63a51bf383.jpg?v=1781611164"
+    },
+    {
+     "key": "itzy-ritzy-itzy-trio-teether_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/a840367ad399f6e987012e6904f852825ba745c6df692ba7abaa4f2087bb4a95.jpg?v=1781611167"
+    },
+    {
+     "key": "itzy-ritzy-itzy-trio-teether_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/48323ec36601fa43b54e723481fc3462a1d30813caf633b6127b02a9596bd602.jpg?v=1781611194"
+    },
+    {
+     "key": "itzy-ritzy-itzy-trio-teether_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/047163c6011df1964ef862df8b1a5fb2f16810be69b22b4375c444189c819bf5.jpg?v=1781611197"
+    },
+    {
+     "key": "itzy-ritzy-itzy-trio-teether_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/1e9c7841607ef055fad3c3157ac510936505a07ca9e0944872da7bc01dae1c21.jpg?v=1781611175"
+    },
+    {
+     "key": "itzy-ritzy-itzy-trio-teether_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/ced1a768341b673c8438a29432a764ac9ff43e69a3878ed75f6ac4c1ab8fa061.jpg?v=1781611183"
+    }
+   ],
+   "img": "itzy-ritzy-itzy-trio-teether",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-06-16T195712.584.jpg?v=1781611186"
+  },
+  {
+   "id": "kyte-baby-solid-sleep-bag-tog-1",
+   "type": "sleep-sacks",
+   "brand": "Kyte Baby",
+   "line": "Solid Sleep Bag, TOG 1.0",
+   "uses": [
+    "Bamboo rayon exterior (97%)"
+   ],
+   "free": [],
+   "outside": [
+    "Spandex (3%)",
+    "100% polyester filling"
+   ],
+   "unconfirmed": [
+    "Zipper",
+    "Thread",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Zipper"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Exterior Made From: 97% Rayon from Bamboo, 3% Spandex Filling: 100% Polyester",
+   "note": "Zip-up sleeveless sleep bag, TOG 1.0 (for 21 to 23 °C); sizes XS (7-13 lbs) to L (28-42 lbs). Sold by Pacifier.",
+   "products": [
+    {
+     "name": "Solid Sleep Bag Tog 1.0 - Pine by Kyte Baby",
+     "url": "https://pacifierkids.com/products/solid-sleep-bag-tog-10-pine-by-kyte-baby",
+     "store": "Pacifier",
+     "price": "$55.00",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $100; flat rate $5.95 below"
+    }
+   ],
+   "read": "2026-12-12",
+   "photos": [
+    {
+     "key": "kyte-baby-solid-sleep-bag-tog-1",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-29T213249.462.jpg?v=1791325062"
+    },
+    {
+     "key": "kyte-baby-solid-sleep-bag-tog-1_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Pine_1.0_Sleep_Bag_02_3000x_e0e96153-8dee-42a1-9198-6271fd196fde.jpg?v=1790688849"
+    },
+    {
+     "key": "kyte-baby-solid-sleep-bag-tog-1_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Pine_1.0_Sleep_Bag_03_3000x_78ddceec-bcd4-479c-a2e1-e2184c737f08.jpg?v=1790688854"
+    },
+    {
+     "key": "kyte-baby-solid-sleep-bag-tog-1_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/1402NE_02_3000x_a9e41adf-2fa3-415c-b549-674c689cb704.jpg?v=1790688858"
+    }
+   ],
+   "img": "kyte-baby-solid-sleep-bag-tog-1",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-29T213249.462.jpg?v=1791325062"
+  },
+  {
+   "id": "leachco-the-natural-nursing-pillow",
+   "type": "nursing-pillows",
+   "brand": "Leachco",
+   "line": "The Natural Nursing Pillow",
+   "uses": [
+    "100% cotton outer cover"
+   ],
+   "free": [],
+   "outside": [
+    "Polyurethane foam filling (CertiPUR-US)"
+   ],
+   "unconfirmed": [
+    "Zipper",
+    "Dyes in the printed cover"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown",
+    "flame": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Zipper"
+    ],
+    "color": [
+     "Dyes in the printed cover"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Outer Cover: 100% cotton Foam Filling: CertiPUR-US® certified polyurethane foam",
+   "note": "Contoured nursing pillow with three storage pockets and a zippered removable cover. Leachco sells this model through Walmart; the price is the one on the Leachco page.",
+   "products": [
+    {
+     "name": "The Natural® at Walmart",
+     "url": "https://www.leachco.com/products/the-natural-at-walmart",
+     "store": "Leachco",
+     "price": "$44.99",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-12",
+   "photos": [
+    {
+     "key": "leachco-the-natural-nursing-pillow",
+     "src": "https://cdn.shopify.com/s/files/1/0730/4943/files/TheNaturalMom.jpg?v=1747076614"
+    },
+    {
+     "key": "leachco-the-natural-nursing-pillow_2",
+     "src": "https://cdn.shopify.com/s/files/1/0730/4943/files/TheNaturalDad2.jpg?v=1747076614"
+    },
+    {
+     "key": "leachco-the-natural-nursing-pillow_3",
+     "src": "https://cdn.shopify.com/s/files/1/0730/4943/files/TheNatural2Mom.jpg?v=1747076614"
+    },
+    {
+     "key": "leachco-the-natural-nursing-pillow_4",
+     "src": "https://cdn.shopify.com/s/files/1/0730/4943/files/TheNaturalGrandma.jpg?v=1747076607"
+    },
+    {
+     "key": "leachco-the-natural-nursing-pillow_5",
+     "src": "https://cdn.shopify.com/s/files/1/0730/4943/files/TheNaturalMom2.jpg?v=1747076607"
+    },
+    {
+     "key": "leachco-the-natural-nursing-pillow_6",
+     "src": "https://cdn.shopify.com/s/files/1/0730/4943/files/Leachco_Sleeper_Keeper_22_Jersey.jpg?v=1717511824"
+    }
+   ],
+   "img": "leachco-the-natural-nursing-pillow",
+   "img_src": "https://cdn.shopify.com/s/files/1/0730/4943/files/TheNaturalMom.jpg?v=1747076614"
+  },
+  {
+   "id": "lorena-canals-handloom-rug-oaxaca",
+   "type": "rugs",
+   "brand": "Lorena Canals",
+   "line": "Handloom Rug Oaxaca (large)",
+   "uses": [
+    "Linen layer on the surface"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Fibre of the handloomed body",
+    "Fibre of the recycled-yarn fringes",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Fibre of the handloomed body",
+     "Fibre of the recycled-yarn fringes"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Linen layer softens the surface for a gentle touch",
+   "note": "Handloomed rug in a mix of colours, inspired by traditional Mexican weaving; the page advises professional cleaning. Sold by EasyTot.",
+   "products": [
+    {
+     "name": "Handloom Rug Oaxaca",
+     "url": "https://easytot.com/products/handloom-rug-oaxaca-l",
+     "store": "EasyTot",
+     "price": "$626.05",
+     "ships_from": "US",
+     "shipping": "Free shipping $75+"
+    }
+   ],
+   "read": "2026-12-12",
+   "photos": [
+    {
+     "key": "lorena-canals-handloom-rug-oaxaca",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/HL-C-OAXA-L-1.jpg?v=1770920014"
+    },
+    {
+     "key": "lorena-canals-handloom-rug-oaxaca_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/HL-C-OAXA-L-2.jpg?v=1770920014"
+    },
+    {
+     "key": "lorena-canals-handloom-rug-oaxaca_3",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/HL-C-OAXA-L-3.jpg?v=1770920014"
+    },
+    {
+     "key": "lorena-canals-handloom-rug-oaxaca_4",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/HL-C-OAXA-L-4.jpg?v=1770920015"
+    },
+    {
+     "key": "lorena-canals-handloom-rug-oaxaca_5",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/HL-C-OAXA-L-5.jpg?v=1770920014"
+    }
+   ],
+   "img": "lorena-canals-handloom-rug-oaxaca",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/HL-C-OAXA-L-1.jpg?v=1770920014"
+  },
+  {
+   "id": "lorena-canals-stonewashed-rug",
+   "type": "rugs",
+   "brand": "Lorena Canals",
+   "line": "Stonewashed Rug New Grey, 5 ft 5 in x 6 ft 11 in",
+   "uses": [
+    "Upcycled cotton canvas",
+    "Tencel yarn embroidery"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Thread",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Each piece is unique and handcrafted from upcycled cotton canvas",
+   "note": "Panels cut and stitched by hand with a stonewash finish and visible seams; hand-embroidered \"L\". Sold by EasyTot.",
+   "products": [
+    {
+     "name": "Stonewashed Rug New Grey",
+     "url": "https://easytot.com/products/stonewashed-rug-new-grey",
+     "store": "EasyTot",
+     "price": "$308.75",
+     "ships_from": "US",
+     "shipping": "Free shipping $75+"
+    }
+   ],
+   "read": "2026-12-12",
+   "photos": [
+    {
+     "key": "lorena-canals-stonewashed-rug",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/C-SW-NGR-1.jpg?v=1770920020"
+    },
+    {
+     "key": "lorena-canals-stonewashed-rug_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/C-SW-NGR_2.jpg?v=1770920020"
+    },
+    {
+     "key": "lorena-canals-stonewashed-rug_3",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/C-SW-NGR-3.jpg?v=1770920020"
+    },
+    {
+     "key": "lorena-canals-stonewashed-rug_4",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/C-SW-NGR-4.jpg?v=1770920020"
+    },
+    {
+     "key": "lorena-canals-stonewashed-rug_5",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/C-SW-NGR-5.jpg?v=1770920020"
+    },
+    {
+     "key": "lorena-canals-stonewashed-rug_6",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/C-SW-NGR-6.jpg?v=1770920020"
+    },
+    {
+     "key": "lorena-canals-stonewashed-rug_7",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/C-SW-NGR-7.jpg?v=1770920020"
+    },
+    {
+     "key": "lorena-canals-stonewashed-rug_8",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/C-SW-NGR-8.jpg?v=1770920020"
+    },
+    {
+     "key": "lorena-canals-stonewashed-rug_9",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/C-SW-NGR-9.jpg?v=1770920020"
+    },
+    {
+     "key": "lorena-canals-stonewashed-rug_10",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/C-SW-NGR-61.jpg?v=1770920020"
+    }
+   ],
+   "img": "lorena-canals-stonewashed-rug",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/C-SW-NGR-1.jpg?v=1770920020"
+  },
+  {
+   "id": "max-and-lily-classic-twin-floor-bed",
+   "type": "floor-beds",
+   "brand": "Max & Lily",
+   "line": "Classic Twin Floor Bed",
+   "uses": [
+    "Solid pine wood bed frame",
+    "Metal-on-metal structural connections"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Ingredients of the low-VOC finish (White, Blonde, Sage Green, Misty Blue, Blossom Pink)",
+    "Glue"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "yes",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Ingredients of the low-VOC finish (White, Blonde, Sage Green, Misty Blue, Blossom Pink)"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Superior Quality: Solid pine wood bed frame",
+   "note": "Montessori floor bed for a standard twin mattress (38 x 75 in, sold separately); no box spring needed.",
+   "products": [
+    {
+     "name": "Classic Twin Floor Bed",
+     "url": "https://maxandlily.com/products/classic-twin-floor-bed",
+     "store": "Max & Lily",
+     "price": "$199.49",
+     "ships_from": "US",
+     "shipping": "Free shipping on US orders over $400"
+    }
+   ],
+   "read": "2026-12-12",
+   "photos": [
+    {
+     "key": "max-and-lily-classic-twin-floor-bed",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/180200-002__1.jpg?v=1795496052"
+    },
+    {
+     "key": "max-and-lily-classic-twin-floor-bed_2",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/180200-010__1.jpg?v=1795496598"
+    },
+    {
+     "key": "max-and-lily-classic-twin-floor-bed_3",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/180200-002__2.jpg?v=1795496278"
+    },
+    {
+     "key": "max-and-lily-classic-twin-floor-bed_4",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/180200-010__2.jpg?v=1795495778"
+    },
+    {
+     "key": "max-and-lily-classic-twin-floor-bed_5",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/180200-002__3.jpg?v=1792706460"
+    },
+    {
+     "key": "max-and-lily-classic-twin-floor-bed_6",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/180200-010__3.jpg?v=1792706460"
+    },
+    {
+     "key": "max-and-lily-classic-twin-floor-bed_7",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/180200-114__3.jpg?v=1792706460"
+    },
+    {
+     "key": "max-and-lily-classic-twin-floor-bed_8",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/180200-002__4.jpg?v=1792706460"
+    },
+    {
+     "key": "max-and-lily-classic-twin-floor-bed_9",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/180200-010__4.jpg?v=1792706460"
+    },
+    {
+     "key": "max-and-lily-classic-twin-floor-bed_10",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/180200-018__4.jpg?v=1792706460"
+    }
+   ],
+   "img": "max-and-lily-classic-twin-floor-bed",
+   "img_src": "https://cdn.shopify.com/s/files/1/2400/1223/files/180200-002__1.jpg?v=1795496052"
+  },
+  {
+   "id": "mushie-pretzel-teether",
+   "type": "teethers",
+   "brand": "Mushie",
+   "line": "Pretzel Teether",
+   "uses": [
+    "100% food-grade silicone"
+   ],
+   "free": [
+    "BPA",
+    "PVC",
+    "Phthalates"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Pigments",
+    "Silicone testing (no LFGB or French test named)"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing (no LFGB or French test named)"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 3,
+    "text": "Recommended for ages 3 months+"
+   },
+   "quote": "Made with 100% food-grade silicone 100% BPA, PVC and phthalate free",
+   "note": "One pretzel-shaped teether, 4 x 3 in. Made in China. Sold by Pacifier.",
+   "products": [
+    {
+     "name": "Pretzel Teether by Mushie & Co",
+     "url": "https://pacifierkids.com/products/pretzel-teether-by-mushie-co",
+     "store": "Pacifier",
+     "price": "$12.99",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $100; flat rate $5.95 below"
+    }
+   ],
+   "read": "2026-12-12",
+   "photos": [
+    {
+     "key": "mushie-pretzel-teether",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/PretzelTeether.png?v=1728436487"
+    },
+    {
+     "key": "mushie-pretzel-teether_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/7O0A1072.jpg?v=1728436495"
+    },
+    {
+     "key": "mushie-pretzel-teether_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/shoot_11.01-51.jpg?v=1728436502"
+    },
+    {
+     "key": "mushie-pretzel-teether_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/MF-26.jpg?v=1728436509"
+    },
+    {
+     "key": "mushie-pretzel-teether_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Pretzel-Teether-Infographic.jpg?v=1728436514"
+    }
+   ],
+   "img": "mushie-pretzel-teether",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/PretzelTeether.png?v=1728436487"
+  },
+  {
+   "id": "nestig-cloud-kids-bed",
+   "type": "floor-beds",
+   "brand": "Nestig",
+   "line": "The Cloud Kids Bed (Montessori floor bed converts to twin)",
+   "uses": [
+    "Pine frame (Brazilian pine)",
+    "Eucalyptus wood legs",
+    "Eucalyptus wood in the mattress support and detailing"
+   ],
+   "free": [],
+   "outside": [
+    "Eco-engineered wood in the mattress support and detailing"
+   ],
+   "unconfirmed": [
+    "Finish or paint",
+    "Hardware",
+    "Glue"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Finish or paint"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Crafted from pine, with eucalyptus legs & a mattress support and detailing made from eucalyptus & eco-engineered wood",
+   "note": "Floor bed for a standard twin mattress (sold separately), 78 x 42 in; lifts to a traditional twin bed. Optional side rail $179.",
+   "products": [
+    {
+     "name": "The Cloud Kids Bed | Convertible Montessori Floor Bed to Twin",
+     "url": "https://www.nestig.com/products/the-cloud-kids-bed",
+     "store": "Nestig",
+     "price": "$999",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-12",
+   "photos": [
+    {
+     "key": "nestig-cloud-kids-bed",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Cena_kids2_web.jpg?v=1743016355"
+    },
+    {
+     "key": "nestig-cloud-kids-bed_2",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/nestig.fallkids.24_1601.jpg?v=1743016739"
+    },
+    {
+     "key": "nestig-cloud-kids-bed_3",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Cena_kids1_web.jpg?v=1743016739"
+    },
+    {
+     "key": "nestig-cloud-kids-bed_4",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Cloud_Twin_Bed_CLP_R2_5ab7045c-8183-40f4-965a-52a29a375516.jpg?v=1743016739"
+    },
+    {
+     "key": "nestig-cloud-kids-bed_5",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/nestig.fallkids.24_1613_231c7257-bfad-4647-9f1d-f89cff5660d6.jpg?v=1743016739"
+    },
+    {
+     "key": "nestig-cloud-kids-bed_6",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/03CloudWalnutMontessoriSet-AdVersion_web.jpg?v=1746036081"
+    },
+    {
+     "key": "nestig-cloud-kids-bed_7",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Fi_Cloudbed_Dimensions_web.jpg?v=1746036081"
+    },
+    {
+     "key": "nestig-cloud-kids-bed_8",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Fi_Cloudbed_03_web.jpg?v=1746036081"
+    },
+    {
+     "key": "nestig-cloud-kids-bed_9",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Fi_Cloudbed_02_web.jpg?v=1746036081"
+    },
+    {
+     "key": "nestig-cloud-kids-bed_10",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Fi_Dimension_web_ed57110a-00e1-450f-8e5f-d23cf83e9122.jpg?v=1746036081"
+    }
+   ],
+   "img": "nestig-cloud-kids-bed",
+   "img_src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Cena_kids2_web.jpg?v=1743016355"
+  },
+  {
+   "id": "pehr-hooded-swim-poncho",
+   "type": "towels",
+   "brand": "Pehr",
+   "line": "Hooded Swim Poncho",
+   "uses": [
+    "100% cotton",
+    "Brushed cotton exterior",
+    "Terry cotton interior"
+   ],
+   "free": [
+    "AZO dyes"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Snaps (12 to 24 months size)",
+    "Thread",
+    "Ink of the screen print"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Snaps (12 to 24 months size)"
+    ],
+    "color": [
+     "Ink of the screen print"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Soft, brushed cotton exterior with ultra-absorbent terry cotton interior Hand screen-printed using AZO-Free dyes",
+   "note": "Pull-over poncho towel with a hood and a kangaroo pocket; the 12 to 24 months size has a snap closure.",
+   "products": [
+    {
+     "name": "Hooded Swim Poncho - Sea Bloom",
+     "url": "https://www.pehr.com/products/hooded-poncho-towel-sea-bloom",
+     "store": "Pehr",
+     "price": "$62.00",
+     "ships_from": null,
+     "shipping": "Free shipping on orders over $90"
+    }
+   ],
+   "read": "2026-12-12",
+   "photos": [
+    {
+     "key": "pehr-hooded-swim-poncho",
+     "src": "https://cdn.shopify.com/s/files/1/0310/3245/files/e1001468-hoodedponchotowel-seabloom-baby-1.jpg?v=1767029630"
+    },
+    {
+     "key": "pehr-hooded-swim-poncho_2",
+     "src": "https://cdn.shopify.com/s/files/1/0310/3245/files/e1001468-hoodedponchotowel-seabloom-toddler-1.jpg?v=1767029646"
+    },
+    {
+     "key": "pehr-hooded-swim-poncho_3",
+     "src": "https://cdn.shopify.com/s/files/1/0310/3245/files/e1001468-hoodedponchotowel-seabloom-baby-2.jpg?v=1767029630"
+    },
+    {
+     "key": "pehr-hooded-swim-poncho_4",
+     "src": "https://cdn.shopify.com/s/files/1/0310/3245/files/e1001468-hoodedponchotowel-seabloom-baby-3.jpg?v=1767029630"
+    },
+    {
+     "key": "pehr-hooded-swim-poncho_5",
+     "src": "https://cdn.shopify.com/s/files/1/0310/3245/files/e1001468-hoodedponchotowel-seabloom-baby-4.jpg?v=1767029630"
+    },
+    {
+     "key": "pehr-hooded-swim-poncho_6",
+     "src": "https://cdn.shopify.com/s/files/1/0310/3245/files/e1001468-hoodedponchotowel-seabloom-baby-5.jpg?v=1767029630"
+    }
+   ],
+   "img": "pehr-hooded-swim-poncho",
+   "img_src": "https://cdn.shopify.com/s/files/1/0310/3245/files/e1001468-hoodedponchotowel-seabloom-baby-1.jpg?v=1767029630"
+  },
+  {
+   "id": "pehr-hooded-towel",
+   "type": "towels",
+   "brand": "Pehr",
+   "line": "Hooded Towel, 30 x 30 in",
+   "uses": [
+    "100% cotton",
+    "Brushed cotton exterior"
+   ],
+   "free": [
+    "AZO dyes"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Fibre of the French terry interior",
+    "Thread",
+    "Ink of the screen print"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Ink of the screen print"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "100% cotton 30\"l x 30\"w / 76 cm x 76 cm",
+   "note": "Hooded towel with a pom pom on the hood, French terry inside; prints are hand screen-printed. Sized to grow through 2/3T.",
+   "products": [
+    {
+     "name": "Hooded Towel - Forest Fable",
+     "url": "https://www.pehr.com/products/hooded-towel-forest-fable",
+     "store": "Pehr",
+     "price": "$48.00",
+     "ships_from": null,
+     "shipping": "Free shipping on orders over $90"
+    }
+   ],
+   "read": "2026-12-12",
+   "photos": [
+    {
+     "key": "pehr-hooded-towel",
+     "src": "https://cdn.shopify.com/s/files/1/0310/3245/files/e1002443-hoodedtowel-forestfable-1.jpg?v=1767715623"
+    },
+    {
+     "key": "pehr-hooded-towel_2",
+     "src": "https://cdn.shopify.com/s/files/1/0310/3245/files/e1002443-hoodedtowel-forestfable-2.jpg?v=1767715623"
+    },
+    {
+     "key": "pehr-hooded-towel_3",
+     "src": "https://cdn.shopify.com/s/files/1/0310/3245/files/e1002443-hoodedtowel-forestfable-3.jpg?v=1767715623"
+    },
+    {
+     "key": "pehr-hooded-towel_4",
+     "src": "https://cdn.shopify.com/s/files/1/0310/3245/files/e1002443-hoodedtowel-forestfable-4.jpg?v=1767715623"
+    }
+   ],
+   "img": "pehr-hooded-towel",
+   "img_src": "https://cdn.shopify.com/s/files/1/0310/3245/files/e1002443-hoodedtowel-forestfable-1.jpg?v=1767715623"
+  },
+  {
+   "id": "speedy-monkey-musical-set-5-instruments",
+   "type": "instruments",
+   "brand": "Speedy Monkey",
+   "line": "Musical Set, 5 Instruments (xylophone, tambourine, rainmaker, recorder, harmonica, in a case)",
+   "uses": [
+    "FSC certified wood",
+    "Metal xylophone keys"
+   ],
+   "free": [],
+   "outside": [
+    "Paint (\"non toxic\", ingredients not named)"
+   ],
+   "unconfirmed": [
+    "Kind of wood, solid or layered",
+    "Beads in the rainmaker",
+    "Harmonica reeds and body",
+    "Tambourine jingles",
+    "Case"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "no",
+    "wood": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Harmonica reeds and body",
+     "Case"
+    ],
+    "wood": [
+     "Kind of wood, solid or layered"
+    ],
+    "parts": [
+     "Beads in the rainmaker",
+     "Tambourine jingles"
+    ]
+   },
+   "standards": [
+    "fsc"
+   ],
+   "contains": [],
+   "age": {
+    "min_months": 36,
+    "text": "Recommended Age: 3y+"
+   },
+   "quote": "This toy is crafted from sustainably sourced wood from FSC certified forests and coated with non toxic paint.",
+   "note": "Five instruments in a carry case. Sold by Pacifier.",
+   "products": [
+    {
+     "name": "Musical Set 5 Instruments by Speedy Monkey",
+     "url": "https://pacifierkids.com/products/musical-set-5-instruments-new-by-speedy-monkey",
+     "store": "Pacifier",
+     "price": "$59.99",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $100; flat rate $5.95 below"
+    }
+   ],
+   "read": "2026-12-12",
+   "photos": [
+    {
+     "key": "speedy-monkey-musical-set-5-instruments",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/f56d313f131f06c69e53e5a854ffbbfac085856f6179085510b1b73337b16e5d.jpg?v=1718350939"
+    },
+    {
+     "key": "speedy-monkey-musical-set-5-instruments_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/09a0cdcafad6e3f57bdf5927ce80fc0d09ae70e8f51ae0a635f49628128f6e10.jpg?v=1718350950"
+    },
+    {
+     "key": "speedy-monkey-musical-set-5-instruments_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Musicalset_720x_ca7d29c3-02f8-4dea-a7c5-4d83ff71969b.jpg?v=1737685227"
+    },
+    {
+     "key": "speedy-monkey-musical-set-5-instruments_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/585ceb170be1f54288ade7ed51e07a6793f7e9e03a5f8ddf13bdee42399cf2f9.jpg?v=1737685227"
+    }
+   ],
+   "img": "speedy-monkey-musical-set-5-instruments",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/f56d313f131f06c69e53e5a854ffbbfac085856f6179085510b1b73337b16e5d.jpg?v=1718350939"
   }
  ]
 }
