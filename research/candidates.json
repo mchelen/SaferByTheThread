@@ -20054,7 +20054,8 @@
    "type": "balls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "kodo-kids-discovery-balls"
   },
   {
    "url": "https://kodokids.com/products/wooden-cars",
@@ -20678,7 +20679,8 @@
    "type": "balls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Wool balls with natural dyes, the same materials as the listed Kodo Kids wool ball sets; same material set"
   },
   {
    "url": "https://kodokids.com/products/korxx-building-blocks-medium",
@@ -28069,7 +28071,8 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Pattern variant of the listed Toki Kids organic cotton mat; duplicate"
   },
   {
    "url": "https://tokikids.com/products/sage-breeze-picnic-blanket",
@@ -39957,7 +39960,8 @@
    "type": "toddler-beds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Same steel frame and plastic construction as the listed Delta Children Bluey Plastic Toddler Bed (character print only); duplicate"
   },
   {
    "url": "https://www.deltachildren.com/products/breatheclear-breathable-crib-mattress-and-toddler-mattress",
@@ -41986,7 +41990,8 @@
    "type": "toddler-beds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Page names no material for the bed (only the painting process and lead testing)"
   },
   {
    "url": "https://www.deltachildren.com/products/carrier-legacy-baby",
@@ -46282,7 +46287,8 @@
    "type": "dolls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Same Egmont puppet line and materials line (Cotton, Polyester) as the listed Dog Hand Puppet; same material set"
   },
   {
    "url": "https://www.bellalunatoys.com/products/bear-hand-puppet",
@@ -48417,7 +48423,8 @@
    "type": "cars",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "plantoys-dino-rex-car"
   },
   {
    "url": "https://www.bellalunatoys.com/products/plan-toys-dino-stego-car",
@@ -51971,7 +51978,8 @@
    "type": "pillows",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "senger-naturwelt-organic-seagull-warming-pillow"
   },
   {
    "url": "https://www.bellalunatoys.com/products/tender-leaf-toys-cosmic-wooden-rocket-set",
@@ -74757,7 +74765,8 @@
    "type": "silks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "sarahs-silks-fawn-playsilk-set"
   },
   {
    "url": "https://www.sarahssilks.com/products/fawn-ears-tail-set",
@@ -88702,7 +88711,8 @@
    "type": "climbers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "bunny-hopkins-spinzee-board"
   },
   {
    "url": "https://thebabypenguin.com/products/my-first-climber-playset",
@@ -108592,7 +108602,8 @@
    "type": "bath",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "caaocho-lily-the-duck"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/tara-treasures-safari-play-mat-playscape-large",
@@ -118879,7 +118890,8 @@
    "type": "bath",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Same Marlowe & Co materials line (100% food grade silicone) as the listed Silicone Animal Bath Toy Set; same material set"
   },
   {
    "url": "https://www.mysweetmuffin.com/products/poppie-egg-doll-size-hanging-chair",
@@ -119698,7 +119710,8 @@
    "type": "bath",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "marlowe-co-silicone-animal-bath-toy-set"
   },
   {
    "url": "https://www.mysweetmuffin.com/products/classic-toys-harmonica",
@@ -123577,7 +123590,8 @@
    "type": "bath",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "fat-brain-toys-waddle-bobbers"
   },
   {
    "url": "https://pacifierkids.com/products/pretendables-school-set-by-fat-brain-toys",
@@ -140231,7 +140245,8 @@
    "type": "climbers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "bush-acres-becca-climbing-cube"
   },
   {
    "url": "https://easytot.com/products/sage-green-pumpkin-smocked-longall",
@@ -141104,7 +141119,8 @@
    "type": "climbers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Bush Acres arch in the same 1/2 in Baltic birch plywood as the listed Becca Climbing Cube; same material set"
   },
   {
    "url": "https://easytot.com/products/space-team-alphabet-coloring-book-a-z-tracing",
@@ -241254,7 +241270,8 @@
    "type": "freezer-trays",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Same Boon PULP freezer tray as the listed one (Pacifier); page text identical"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/boon-jellies",

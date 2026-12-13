@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -68799,6 +68799,781 @@
    ],
    "img": "speedy-monkey-musical-set-5-instruments",
    "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/f56d313f131f06c69e53e5a854ffbbfac085856f6179085510b1b73337b16e5d.jpg?v=1718350939"
+  },
+  {
+   "free": [
+    "Sealant on the Raw Timber finish"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Whether the maple is solid wood or plywood",
+    "Ingredients of the stains and sealants",
+    "Spinning base and bearing"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "bunny-hopkins-spinzee-board",
+   "type": "climbers",
+   "brand": "Bunny Hopkins",
+   "line": "Spinzee Wooden Spinning Balance Board",
+   "uses": [
+    "Maple wood",
+    "Water-based stains or sealants on Maple Magic and coloured finishes"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "unknown",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Whether the maple is solid wood or plywood"
+    ],
+    "color": [
+     "Ingredients of the stains and sealants"
+    ],
+    "parts": [
+     "Spinning base and bearing"
+    ]
+   },
+   "age": {
+    "min_months": 18,
+    "text": "Manufacturer recommendation: 18 months–6+ years"
+   },
+   "quote": "Maple wood, handcrafted in Georgia, USA. Raw Timber is unfinished with no protective sealant.",
+   "note": "Low board, 28 x 8 x 3 in, that turns 360 degrees; holds up to 450 lb according to the maker. Arrives assembled. Sold by The Baby Penguin.",
+   "products": [
+    {
+     "name": "Bunny Hopkins Spinzee Wooden Spinning Balance Board",
+     "url": "https://thebabypenguin.com/products/spinzee-board",
+     "store": "The Baby Penguin",
+     "price": "$89.00",
+     "ships_from": "US",
+     "shipping": "Free standard shipping on orders of $50 or more within the contiguous United States"
+    }
+   ],
+   "read": "2026-12-13",
+   "photos": [
+    {
+     "key": "bunny-hopkins-spinzee-board",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Spinzee-Board-Bunny-Hopkins-128981681.jpg?v=1781454337"
+    },
+    {
+     "key": "bunny-hopkins-spinzee-board_2",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Spinzee-Board-Bunny-Hopkins-128981791.jpg?v=1781454337"
+    },
+    {
+     "key": "bunny-hopkins-spinzee-board_3",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Spinzee-Board-Bunny-Hopkins-128981897.jpg?v=1781454337"
+    },
+    {
+     "key": "bunny-hopkins-spinzee-board_4",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Spinzee-Board-Bunny-Hopkins-128981990.jpg?v=1781454344"
+    },
+    {
+     "key": "bunny-hopkins-spinzee-board_5",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Spinzee-Board-Bunny-Hopkins-128982176.jpg?v=1781454344"
+    },
+    {
+     "key": "bunny-hopkins-spinzee-board_6",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Spinzee-Board-Bunny-Hopkins-128982294.jpg?v=1781454346"
+    },
+    {
+     "key": "bunny-hopkins-spinzee-board_7",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Spinzee-Board-Bunny-Hopkins-128982330.jpg?v=1781454347"
+    },
+    {
+     "key": "bunny-hopkins-spinzee-board_8",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Spinzee-Board-Bunny-Hopkins-128982472.jpg?v=1781454347"
+    },
+    {
+     "key": "bunny-hopkins-spinzee-board_9",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Spinzee-Board-Bunny-Hopkins-128982544.jpg?v=1781454354"
+    },
+    {
+     "key": "bunny-hopkins-spinzee-board_10",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Spinzee-Board-Bunny-Hopkins-128982671.jpg?v=1781454354"
+    }
+   ],
+   "img": "bunny-hopkins-spinzee-board",
+   "img_src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Spinzee-Board-Bunny-Hopkins-128981681.jpg?v=1781454337"
+  },
+  {
+   "free": [
+    "Finish (untreated natural finish)"
+   ],
+   "outside": [
+    "Hardwood plywood with a veneer core"
+   ],
+   "unconfirmed": [
+    "Plywood glue",
+    "Hardware"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "bush-acres-becca-climbing-cube",
+   "type": "climbers",
+   "brand": "Bush Acres",
+   "line": "Becca 29 in Climbing Cube",
+   "uses": [
+    "Baltic birch"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "no",
+    "color": "yes",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Hardware"
+    ]
+   },
+   "quote": "Made from 1/2\" USA Baltic Birch plywood • Pre-sanded for immediate use • Untreated natural finish that can be stained, painted, or sealed",
+   "note": "Climbing cube made to order in the USA; assembly needed, wood glue or hardware included when needed. The page says the plywood is “Compliant with TSCA VI and CARB II standards” and says “Recommend sealing before use around water or outdoors”. Final sale; sold by EasyTot.",
+   "products": [
+    {
+     "name": "Becca- 29in Climbing Cube",
+     "url": "https://easytot.com/products/becca-29in-climbing-cube",
+     "store": "EasyTot",
+     "price": "$446.00",
+     "ships_from": "US",
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2026-12-13",
+   "photos": [
+    {
+     "key": "bush-acres-becca-climbing-cube",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/becca_ai.png?v=1786896207"
+    },
+    {
+     "key": "bush-acres-becca-climbing-cube_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/il_1140xN.6353108218_l3hp.webp?v=1786896208"
+    },
+    {
+     "key": "bush-acres-becca-climbing-cube_3",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/CORY_TODDLER_SHOE_TOWER_3.png?v=1786896207"
+    },
+    {
+     "key": "bush-acres-becca-climbing-cube_4",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/CORY_TODDLER_SHOE_TOWER_2.png?v=1786896207"
+    },
+    {
+     "key": "bush-acres-becca-climbing-cube_5",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/il_1140xN.6353108144_fd91.webp?v=1786896208"
+    },
+    {
+     "key": "bush-acres-becca-climbing-cube_6",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/il_1140xN.6401193777_t7im.webp?v=1786896208"
+    },
+    {
+     "key": "bush-acres-becca-climbing-cube_7",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/il_1140xN.6353108062_cnox.webp?v=1786896207"
+    },
+    {
+     "key": "bush-acres-becca-climbing-cube_8",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/il_1140xN.6278679864_3ewf.webp?v=1786896207"
+    },
+    {
+     "key": "bush-acres-becca-climbing-cube_9",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/il_1140xN.6334388685_jy9v.webp?v=1786896207"
+    }
+   ],
+   "img": "bush-acres-becca-climbing-cube",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/becca_ai.png?v=1786896207"
+  },
+  {
+   "free": [
+    "BPA",
+    "PVC",
+    "Phthalates",
+    "Nitrosamines"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Paint (“food-grade”, not named)"
+   ],
+   "contains": [
+    "latex"
+   ],
+   "standards": [],
+   "id": "caaocho-lily-the-duck",
+   "type": "bath",
+   "brand": "CaaOcho",
+   "line": "Lily the Duck bath toy",
+   "uses": [
+    "Natural rubber (100%)"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "yes",
+    "color": "unknown",
+    "rubber": "yes"
+   },
+   "unstated": {
+    "color": [
+     "Paint (“food-grade”, not named)"
+    ]
+   },
+   "age": {
+    "min_months": 0,
+    "text": "Age: 0+ months"
+   },
+   "quote": "100% natural rubber BPA, PVC, Phthalate, Nitrosamine free MAde with food-grade paint",
+   "note": "Sealed duck with no hole; floats. 3.5 x 3.1 x 3.5 in. Made in China; sold by The Natural Baby Co.",
+   "products": [
+    {
+     "name": "CaaOcho Lily the Duck",
+     "url": "https://www.thenaturalbabyco.com/products/caaocho-lily-the-duck",
+     "store": "The Natural Baby Co",
+     "price": "$14.50",
+     "ships_from": "US",
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2026-12-13",
+   "photos": [
+    {
+     "key": "caaocho-lily-the-duck",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/duck_ba4a0b71-d516-4be2-be0f-c0551ddd1897.png?v=1703642437"
+    },
+    {
+     "key": "caaocho-lily-the-duck_2",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/duck3_4c69c36f-27fb-47ac-8a60-c55ae0748cae.png?v=1703642437"
+    },
+    {
+     "key": "caaocho-lily-the-duck_3",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/duck2_2b5aa8b4-52ed-4fcb-ab88-f47da938be64.png?v=1703642437"
+    }
+   ],
+   "img": "caaocho-lily-the-duck",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/files/duck_ba4a0b71-d516-4be2-be0f-c0551ddd1897.png?v=1703642437"
+  },
+  {
+   "free": [
+    "BPA"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Material of the penguins",
+    "Material of the iceberg",
+    "Grippies on the iceberg base",
+    "Weights in the penguin bases",
+    "Paint or pigments"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "fat-brain-toys-waddle-bobbers",
+   "type": "bath",
+   "brand": "Fat Brain Toys",
+   "line": "Waddle Bobbers (floating iceberg and six penguins)",
+   "uses": [],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the penguins",
+     "Material of the iceberg"
+    ],
+    "parts": [
+     "Grippies on the iceberg base",
+     "Weights in the penguin bases"
+    ],
+    "color": [
+     "Paint or pigments"
+    ]
+   },
+   "age": {
+    "min_months": 12,
+    "text": "Recommended Minimum Age: 1 years"
+   },
+   "quote": "Penguins and iceberg are sealed so no water will ever get inside Includes iceberg and six penguins Made without BPA",
+   "note": "Six weighted penguins that float, stack and slide down a floating iceberg; sealed so water does not get inside. The page names no material. Made in China; sold by Pacifier.",
+   "products": [
+    {
+     "name": "Waddle Bobbers by Fat Brain Toys",
+     "url": "https://pacifierkids.com/products/waddle-bobbers-by-fat-brain-toys",
+     "store": "Pacifier",
+     "price": "$27.95",
+     "ships_from": "US",
+     "shipping": "Free ground shipping on orders over $100"
+    }
+   ],
+   "read": "2026-12-13",
+   "photos": [
+    {
+     "key": "fat-brain-toys-waddle-bobbers",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-17T185008.946.jpg?v=1789642224"
+    },
+    {
+     "key": "fat-brain-toys-waddle-bobbers_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/fa146.jpg?v=1789642225"
+    },
+    {
+     "key": "fat-brain-toys-waddle-bobbers_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/fa146_0.jpg?v=1789642233"
+    },
+    {
+     "key": "fat-brain-toys-waddle-bobbers_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/fa146_2.jpg?v=1789642241"
+    },
+    {
+     "key": "fat-brain-toys-waddle-bobbers_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/fa146_1.jpg?v=1789642237"
+    },
+    {
+     "key": "fat-brain-toys-waddle-bobbers_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/fa146_3.jpg?v=1789642245"
+    }
+   ],
+   "img": "fat-brain-toys-waddle-bobbers",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-17T185008.946.jpg?v=1789642224"
+  },
+  {
+   "free": [],
+   "outside": [
+    "Plastic ball"
+   ],
+   "unconfirmed": [
+    "Kind of plastic",
+    "Kind of metal",
+    "Colouring on the colored wood ball",
+    "Wood species, solid or layered"
+   ],
+   "contains": [],
+   "standards": [
+    "us-toy"
+   ],
+   "id": "kodo-kids-discovery-balls",
+   "type": "balls",
+   "brand": "Kodo Kids",
+   "line": "Set of 6 Discovery Balls (wood, colored wood, cork, plastic, metal)",
+   "uses": [
+    "Natural wood ball",
+    "Colored wood ball",
+    "Wood ball with hole",
+    "Cork ball",
+    "Metal ball"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Colouring on the colored wood ball"
+    ],
+    "wood": [
+     "Wood species, solid or layered"
+    ]
+   },
+   "age": {
+    "min_months": 36,
+    "text": "Age 3 years+"
+   },
+   "quote": "Comes as a set of 6 (one of each type) natural wood, colored wood, wood with hole, cork, plastic, and metal.",
+   "note": "Six 2 in balls of different materials for comparing weight, texture and sound, made for Kodo ramps and the Magnet Wall.",
+   "products": [
+    {
+     "name": "Set of 6 Discovery Balls",
+     "url": "https://kodokids.com/products/discovery-balls",
+     "store": "Kodo Kids",
+     "price": "$49.00",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-13",
+   "photos": [
+    {
+     "key": "kodo-kids-discovery-balls",
+     "src": "https://cdn.shopify.com/s/files/1/0629/8969/7163/files/set-of-6-discovery-balls-3rd-party-dusyma.jpg?v=1793139927"
+    }
+   ],
+   "img": "kodo-kids-discovery-balls",
+   "img_src": "https://cdn.shopify.com/s/files/1/0629/8969/7163/files/set-of-6-discovery-balls-3rd-party-dusyma.jpg?v=1793139927"
+  },
+  {
+   "free": [
+    "BPA",
+    "PVC",
+    "Phthalates",
+    "Lead"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Silicone testing standard",
+    "Pigments",
+    "Mesh storage bag"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "marlowe-co-silicone-animal-bath-toy-set",
+   "type": "bath",
+   "brand": "Marlowe & Co",
+   "line": "Silicone Animal Bath Toy Set (10 pieces, 5 animals)",
+   "uses": [
+    "100% food grade silicone"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "silicone": "unknown",
+    "accessory": "unknown"
+   },
+   "unstated": {
+    "silicone": [
+     "Silicone testing standard"
+    ],
+    "color": [
+     "Pigments"
+    ],
+    "accessory": [
+     "Mesh storage bag"
+    ]
+   },
+   "age": {
+    "min_months": 6,
+    "text": "AGE 6 months +"
+   },
+   "quote": "MATERIALS 100% food grade silicone, they are BPA free, phthalate free, lead free.",
+   "note": "Five animals (bear, elephant, dinosaur, cat, rabbit) that come apart in two halves for cleaning. Comes with a mesh storage bag. Designed in Nashville, made in China.",
+   "products": [
+    {
+     "name": "Marlowe & Co Silicone Animal Bath Toy Set",
+     "url": "https://www.mysweetmuffin.com/products/silicone-animal-bath-toy-set",
+     "store": "My Sweet Muffin",
+     "price": "$22.00",
+     "ships_from": "US",
+     "shipping": "$7 flat rate under $75; free standard shipping over $75"
+    }
+   ],
+   "read": "2026-12-13",
+   "photos": [
+    {
+     "key": "marlowe-co-silicone-animal-bath-toy-set",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/files/ad112b0d62e87f35e05a0b67537f03b45be4b287e7c919e78a74f2c18cf65eba_jpeg.webp?v=1724330949"
+    },
+    {
+     "key": "marlowe-co-silicone-animal-bath-toy-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/files/4d0d5c2f73a71e38d82ef1dd095e965473fed9aaac587bc8f292b0c53d54fffd.jpg?v=1724330721"
+    },
+    {
+     "key": "marlowe-co-silicone-animal-bath-toy-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/files/f1c41f18138cc9669b77d226cd0413680f80072b35bdf7878bae8556a6cd360a.jpg?v=1724330502"
+    },
+    {
+     "key": "marlowe-co-silicone-animal-bath-toy-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/files/0206333d5ac88ae00b1d5314a2794e58bb79adb8ab8ed8b158024772454b76d3.jpg?v=1724330589"
+    },
+    {
+     "key": "marlowe-co-silicone-animal-bath-toy-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/files/52ed8f628a731871c54d9de3ebc80938b187300734bf02daaab260cd583809a0.jpg?v=1724330469"
+    },
+    {
+     "key": "marlowe-co-silicone-animal-bath-toy-set_6",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/files/453086dbb03abecbb43c5c0571824400c075562d9576f277f477cb85636c9d11.jpg?v=1724330899"
+    },
+    {
+     "key": "marlowe-co-silicone-animal-bath-toy-set_7",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/files/e19be8766f86ffd1940c75522e704bb7aaeceee861b01ce930633f1cb1cb8281.jpg?v=1724330988"
+    },
+    {
+     "key": "marlowe-co-silicone-animal-bath-toy-set_8",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/files/b31e432b8f40b58fd3e977dc6bd7ea7b975b0a1ecf437170768831c79814507f.jpg?v=1724330693"
+    },
+    {
+     "key": "marlowe-co-silicone-animal-bath-toy-set_9",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/files/08f89b02bfa5fc775a03ece6048da13bcf5666dcfa6af950de7c7ceaaaa83554.jpg?v=1724330856"
+    },
+    {
+     "key": "marlowe-co-silicone-animal-bath-toy-set_10",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/files/6f9fd271aec4f811670b25012ba618a914045278f984d709d6b28a702b761638.jpg?v=1724330756"
+    }
+   ],
+   "img": "marlowe-co-silicone-animal-bath-toy-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0897/1230/files/ad112b0d62e87f35e05a0b67537f03b45be4b287e7c919e78a74f2c18cf65eba_jpeg.webp?v=1724330949"
+  },
+  {
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Fibre of the elastic band",
+    "Thread"
+   ],
+   "contains": [],
+   "standards": [
+    "gots"
+   ],
+   "id": "nuna-paal-sheet",
+   "type": "sheets",
+   "brand": "Nuna",
+   "line": "PAAL playard sheet, 26 x 18 in",
+   "uses": [
+    "GOTS certified organic cotton fabric",
+    "GOTS certified dye"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "yes",
+    "organic": "yes"
+   },
+   "unstated": {
+    "parts": [
+     "Fibre of the elastic band"
+    ]
+   },
+   "quote": "GOTS certified organic cotton fabric and dye Elastic band provides a perfect fit",
+   "note": "Fitted sheet for the Nuna PAAL playard mattress only. Sold by Pacifier.",
+   "products": [
+    {
+     "name": "PAAL Sheet - Moonbeam by Nuna",
+     "url": "https://pacifierkids.com/products/paal-sheet-moonbeam-by-nuna",
+     "store": "Pacifier",
+     "price": "$40.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-13",
+   "photos": [
+    {
+     "key": "nuna-paal-sheet",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/PAALSheet-Moonbeam.png?v=1761268689"
+    }
+   ],
+   "img": "nuna-paal-sheet",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/PAALSheet-Moonbeam.png?v=1761268689"
+  },
+  {
+   "free": [
+    "Formaldehyde (glue)"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Whether the rubberwood is solid wood or plywood",
+    "Water-based coating",
+    "Wheels and axles",
+    "Kind of glue"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "plantoys-dino-rex-car",
+   "type": "cars",
+   "brand": "PlanToys",
+   "line": "Dino Rex Car",
+   "uses": [
+    "Rubberwood",
+    "Organic pigments",
+    "Water-based dyes"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "unknown",
+    "color": "yes",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Whether the rubberwood is solid wood or plywood"
+    ],
+    "parts": [
+     "Wheels and axles"
+    ]
+   },
+   "quote": "MATERIALS : Made using chemical-free rubberwood, formaldehyde-free glue, organic pigments and water-based dyes.",
+   "note": "Red T-Rex on wheels, 3.2 x 2.4 x 3.9 in. The care notes mention “water based coatings that protect the colorful stains”. Made in Thailand; sold by Bella Luna Toys, which ships from New York.",
+   "products": [
+    {
+     "name": "Dino Rex Car",
+     "url": "https://www.bellalunatoys.com/products/plan-toys-dino-rex-car",
+     "store": "Bella Luna Toys",
+     "price": "$14.99",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $99"
+    }
+   ],
+   "read": "2026-12-13",
+   "photos": [
+    {
+     "key": "plantoys-dino-rex-car",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/plan-toys-rolling-dinosaur-trex-2.jpg?v=1755562255"
+    },
+    {
+     "key": "plantoys-dino-rex-car_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/plan-toys-rolling-dinosaur-trex.jpg?v=1755562255"
+    }
+   ],
+   "img": "plantoys-dino-rex-car",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/files/plan-toys-rolling-dinosaur-trex-2.jpg?v=1755562255"
+  },
+  {
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Dyes in the playsilk",
+    "Paint on the fawn (“non-toxic, eco-friendly”, not named)",
+    "Kind of wood, solid or layered"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "sarahs-silks-fawn-playsilk-set",
+   "type": "silks",
+   "brand": "Sarah’s Silks",
+   "line": "Fawn Playsilk Set (35 x 35 in playsilk and wooden fawn)",
+   "uses": [
+    "100% silk playsilk",
+    "Natural wood fawn"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes in the playsilk",
+     "Paint on the fawn (“non-toxic, eco-friendly”, not named)"
+    ],
+    "wood": [
+     "Kind of wood, solid or layered"
+    ]
+   },
+   "age": {
+    "min_months": 36,
+    "text": "Safe for children 3+"
+   },
+   "quote": "Fawn Playsilk – 35 x 35-inch square, made from 100% silk Wooden Fawn – 4.5\" tall x 3.9\" long, made of natural wood and hand-painted",
+   "note": "Playsilk sold with a hand-painted 4.5 in wooden fawn. The page says the silks are dyed with “non-toxic, eco-friendly dyes”. Sold out when read.",
+   "products": [
+    {
+     "name": "Fawn Playsilk Set",
+     "url": "https://www.sarahssilks.com/products/fawn-play-set",
+     "store": "Sarah’s Silks",
+     "price": "$25.08 (sale; regular $44.00)",
+     "ships_from": "US",
+     "shipping": "Free standard shipping on US orders $99+"
+    }
+   ],
+   "read": "2026-12-13",
+   "photos": [
+    {
+     "key": "sarahs-silks-fawn-playsilk-set",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Animal_Collection_Flatlays_26.jpg?v=1789418934"
+    },
+    {
+     "key": "sarahs-silks-fawn-playsilk-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Animal_Collection_Flatlays_10.jpg?v=1789175975"
+    },
+    {
+     "key": "sarahs-silks-fawn-playsilk-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/SafariAnimals7copy.jpg?v=1724971429"
+    },
+    {
+     "key": "sarahs-silks-fawn-playsilk-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/SafariAnimals8_3.jpg?v=1724971429"
+    },
+    {
+     "key": "sarahs-silks-fawn-playsilk-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/SafariAnimals6_7.jpg?v=1724971430"
+    },
+    {
+     "key": "sarahs-silks-fawn-playsilk-set_6",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/SafariAnimals7_5.jpg?v=1724971430"
+    },
+    {
+     "key": "sarahs-silks-fawn-playsilk-set_7",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/SafariAnimals12copy.jpg?v=1724971429"
+    },
+    {
+     "key": "sarahs-silks-fawn-playsilk-set_8",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Animal_Collection_Lifestyles_14.jpg?v=1789146026"
+    },
+    {
+     "key": "sarahs-silks-fawn-playsilk-set_9",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Animal_Collection_Lifestyles_28.jpg?v=1789157144"
+    },
+    {
+     "key": "sarahs-silks-fawn-playsilk-set_10",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Animal_Collection_Lifestyles_24.jpg?v=1789157145"
+    }
+   ],
+   "img": "sarahs-silks-fawn-playsilk-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Animal_Collection_Flatlays_26.jpg?v=1789418934"
+  },
+  {
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Which cotton parts are organic",
+    "Dyes",
+    "Thread"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "senger-naturwelt-organic-seagull-warming-pillow",
+   "type": "pillows",
+   "brand": "Senger Naturwelt",
+   "line": "Organic Seagull Warming Pillow (small or large)",
+   "uses": [
+    "Cotton body",
+    "Cotton fill",
+    "Cotton inner pillow",
+    "Organic spelt husk (chaff) filling (large)",
+    "Grape seed filling (small)"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "organic": "unknown"
+   },
+   "unstated": {
+    "organic": [
+     "Which cotton parts are organic"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "age": {
+    "min_months": 2,
+    "text": "Not suitable for premature babies and children under 2 months"
+   },
+   "quote": "MATERIALS : Made from cotton body with cotton fill and a natural spelt insert or grape seed insert.",
+   "note": "Seagull soft toy in two sizes with a removable inner pillow to warm in the oven (not the microwave). The page says it is “handmade from organic materials” in Germany. Sold by Bella Luna Toys, which ships from New York.",
+   "products": [
+    {
+     "name": "Organic Seagull Warming Pillow",
+     "url": "https://www.bellalunatoys.com/products/senger-organic-seagull-warming-pillow",
+     "store": "Bella Luna Toys",
+     "price": "$87.00",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $99"
+    }
+   ],
+   "read": "2026-12-13",
+   "photos": [
+    {
+     "key": "senger-naturwelt-organic-seagull-warming-pillow",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/organic-seagull-warming-pilow.jpg?v=1707921363"
+    },
+    {
+     "key": "senger-naturwelt-organic-seagull-warming-pillow_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/organic-seagull-warming-pilow-ls.jpg?v=1707921363"
+    },
+    {
+     "key": "senger-naturwelt-organic-seagull-warming-pillow_3",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/organic-seagull-warming-pilow-1.jpg?v=1707921363"
+    }
+   ],
+   "img": "senger-naturwelt-organic-seagull-warming-pillow",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/files/organic-seagull-warming-pilow.jpg?v=1707921363"
   }
  ]
 }
