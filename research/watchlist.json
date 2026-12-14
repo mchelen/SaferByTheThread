@@ -433,6 +433,11 @@
    "brand": "Zoku",
    "store": "https://www.zokuhome.com",
    "platform": "shopify"
+  },
+  {
+   "brand": "KeaBabies",
+   "store": "https://keababies.com",
+   "platform": "shopify"
   }
  ]
 }
