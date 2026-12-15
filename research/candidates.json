@@ -3095,7 +3095,8 @@
    "type": "cups",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "beaba-silicone-learning-cup"
   },
   {
    "url": "https://beaba.us/products/3-piece-stainless-steel-baby-feeding-set",
@@ -21808,7 +21809,8 @@
    "type": "cups",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: the listed Mushie Silicone Starter Cup (The Baby Penguin)"
   },
   {
    "url": "https://mushie.com/products/muslin-cotton-washcloth-5-pack",
@@ -27088,7 +27090,8 @@
    "type": "toddler-beds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Product page has no description"
   },
   {
    "url": "https://www.greencradle.com/products/solid-wood-changing-tables-made-in-usa",
@@ -57348,7 +57351,8 @@
    "type": "pacifiers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "elhee-choochoo-silicone-pacifier"
   },
   {
    "url": "https://enlightenedbaby.com/products/babynetic-magnetic-silicone-bucket-bib-jelly",
@@ -248664,7 +248668,8 @@
    "type": "dolls",
    "source": "watchlist",
    "first_seen": "2026-12-13",
-   "status": "new"
+   "status": "listed",
+   "listing": "acorn-toy-shop-9-inch-waldorf-doll"
   },
   {
    "url": "https://camdenrose.com/products/cherry-wood-dollhouse-bed-single",
@@ -248781,7 +248786,8 @@
    "type": "dolls",
    "source": "watchlist",
    "first_seen": "2026-12-13",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Page names no material"
   },
   {
    "url": "https://www.mysweetmuffin.com/products/maileg-teddy-rattle",
@@ -248871,7 +248877,8 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-12-13",
-   "status": "new"
+   "status": "listed",
+   "listing": "play-and-go-moulin-roty-3-in-1-playmat"
   },
   {
    "url": "https://www.mysweetmuffin.com/products/mushie-silicon-baby-bib-dinosaurs",
@@ -249042,7 +249049,8 @@
    "type": "books",
    "source": "watchlist",
    "first_seen": "2026-12-13",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Page names no material"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/gotta-go-buffalo-childrens-book",
@@ -249366,7 +249374,8 @@
    "type": "blankets",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "keababies-lyra-minky-blanket"
   },
   {
    "url": "https://keababies.com/products/souffle-fleece-baby-blanket-honey",
@@ -249375,7 +249384,8 @@
    "type": "blankets",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Page names no fibre (\"flannel fleece\" only)"
   },
   {
    "url": "https://keababies.com/products/souffle-fleece-baby-blankets",
@@ -249384,7 +249394,8 @@
    "type": "blankets",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Page names no fibre (\"flannel fleece\" only)"
   },
   {
    "url": "https://keababies.com/products/stash-stroller-organizer",
@@ -249591,7 +249602,8 @@
    "type": "blankets",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "keababies-lyra-muslin-swaddle-blankets"
   },
   {
    "url": "https://keababies.com/products/fae-waterproof-bibs",
@@ -249609,7 +249621,8 @@
    "type": "utensils",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "keababies-prep-silicone-baby-spoons"
   },
   {
    "url": "https://keababies.com/products/my-little-lyra-pillow",
@@ -249825,7 +249838,8 @@
    "type": "protectors",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "keababies-mavy-waterproof-crib-mattress-protector"
   },
   {
    "url": "https://keababies.com/products/2-pack-snooze-sleep-sacks-bumblebear",
@@ -249951,7 +249965,8 @@
    "type": "utensils",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Page names silicone only in a keyword phrase; same maker and material as the listed Prep Baby Spoons"
   },
   {
    "url": "https://keababies.com/products/1-pack-toddler-pillows",
@@ -249969,7 +249984,8 @@
    "type": "cribs",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "keababies-isla-fitted-bassinet-sheets"
   },
   {
    "url": "https://keababies.com/products/soothe-fitted-mini-crib-sheet",
@@ -250419,7 +250435,8 @@
    "type": "furniture",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "camden-rose-childrens-farmhouse-bench"
   },
   {
    "url": "https://enlightenedbaby.com/products/stokke-sleepi-wheels",
@@ -250437,7 +250454,8 @@
    "type": "cribs",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same Stokke Sleepi Bed (beech) as the listed Sleepi Bed V3"
   },
   {
    "url": "https://www.acorntoyshop.com/products/gnome-grandpa-with-firewood-brown",
@@ -250644,7 +250662,8 @@
    "type": "animals",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "bon-ton-toys-lucky-fuzzy-snoopy"
   },
   {
    "url": "https://pacifierkids.com/products/recycled-train-blue-by-green-toys",
@@ -251364,7 +251383,8 @@
    "type": "animals",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "bottimals-cubby-the-bear-bottle-lovey"
   },
   {
    "url": "https://easytot.com/products/poppy-the-pup-bottle-lovey®",

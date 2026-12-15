@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -70648,6 +70648,981 @@
    ],
    "img": "wildride-toddler-carrier-fern",
    "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/toddler-carrier-fern-folded-front.jpg?v=1793370631"
+  },
+  {
+   "outside": [],
+   "free": [],
+   "unconfirmed": [
+    "Which parts are wool, alpaca or cotton",
+    "Thread and embroidery for the eyes",
+    "Dyes"
+   ],
+   "uses": [
+    "Sheep's wool",
+    "Alpaca",
+    "Cotton"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "acorn-toy-shop-9-inch-waldorf-doll",
+   "type": "dolls",
+   "brand": "Acorn Toy Shop",
+   "line": "9\" Waldorf Doll in Underclothes",
+   "unstated": {
+    "color": [
+     "Dyes",
+     "Thread and embroidery for the eyes"
+    ]
+   },
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "wool": "unknown"
+   },
+   "age": {
+    "min_months": 36,
+    "text": "Ages 3+"
+   },
+   "quote": "Sheep's wool, alpaca, and cotton",
+   "note": "Sewn by hand in Peru for Acorn; dressed in a white top and ruffled bloomers, with embroidered eyes. Offered in several skin and hair colours; sold out when read.",
+   "products": [
+    {
+     "name": "9\" Waldorf Doll in Underclothes",
+     "url": "https://www.acorntoyshop.com/products/9-waldorf-doll-in-underclothes-white-skin-with-brown-hair",
+     "store": "Acorn Toy Shop",
+     "price": "$64.00",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-15",
+   "photos": [
+    {
+     "key": "acorn-toy-shop-9-inch-waldorf-doll",
+     "src": "https://cdn.shopify.com/s/files/1/0050/2048/3699/files/Waldorf_Doll_9in_Underclothes_Brown_Hair_54b7b326-3f2d-4428-9aa9-b1ccac44f7b1.png?v=1797128337"
+    }
+   ],
+   "img": "acorn-toy-shop-9-inch-waldorf-doll",
+   "img_src": "https://cdn.shopify.com/s/files/1/0050/2048/3699/files/Waldorf_Doll_9in_Underclothes_Brown_Hair_54b7b326-3f2d-4428-9aa9-b1ccac44f7b1.png?v=1797128337"
+  },
+  {
+   "outside": [],
+   "free": [],
+   "unconfirmed": [
+    "Material of the removable spout lid",
+    "Pigments in the colours",
+    "LFGB or French Arrêté test"
+   ],
+   "uses": [
+    "Silicone cup"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "beaba-silicone-learning-cup",
+   "type": "cups",
+   "brand": "Béaba",
+   "line": "Silicone Learning Cup with removable spout lid",
+   "unstated": {
+    "accessory": [
+     "Material of the removable spout lid"
+    ],
+    "color": [
+     "Pigments in the colours"
+    ],
+    "silicone": [
+     "LFGB or French Arrêté test"
+    ]
+   },
+   "facts": {
+    "main": "yes",
+    "accessory": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "quote": "Soft and unbreakable silicone material",
+   "note": "Two-handled cup with an airtight spout lid that comes off for open-cup drinking.",
+   "products": [
+    {
+     "name": "Silicone Learning Cup",
+     "url": "https://beaba.us/products/silicone-learning-cup",
+     "store": "Béaba",
+     "price": "$16.99",
+     "ships_from": null,
+     "shipping": "Free shipping on orders $140"
+    }
+   ],
+   "read": "2026-12-15",
+   "photos": [
+    {
+     "key": "beaba-silicone-learning-cup",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913635_product_face_1.jpg?v=1756945862"
+    },
+    {
+     "key": "beaba-silicone-learning-cup_2",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913635_product_3-4_1.jpg?v=1756945862"
+    },
+    {
+     "key": "beaba-silicone-learning-cup_3",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913635_product_top_1.jpg?v=1756945862"
+    },
+    {
+     "key": "beaba-silicone-learning-cup_4",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913635_product_3-4_2.jpg?v=1756945862"
+    },
+    {
+     "key": "beaba-silicone-learning-cup_5",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913635_product_amb_4.jpg?v=1756946585"
+    },
+    {
+     "key": "beaba-silicone-learning-cup_6",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913635_product_amb_3.jpg?v=1756946338"
+    },
+    {
+     "key": "beaba-silicone-learning-cup_7",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913635_product_amb_5.jpg?v=1756946327"
+    },
+    {
+     "key": "beaba-silicone-learning-cup_8",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913524_product_face_1_7a43b563-02eb-4caf-bb91-99ca69a05efe.jpg?v=1756945901"
+    },
+    {
+     "key": "beaba-silicone-learning-cup_9",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913524_product_top_1.jpg?v=1756945901"
+    },
+    {
+     "key": "beaba-silicone-learning-cup_10",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913524_product_amb_5.jpg?v=1756946381"
+    }
+   ],
+   "img": "beaba-silicone-learning-cup",
+   "img_src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913635_product_face_1.jpg?v=1756945862"
+  },
+  {
+   "outside": [
+    "100% recycled polyester filling"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Fibre of the fuzzy outer fabric",
+    "Thread and embroidery",
+    "Dyes"
+   ],
+   "uses": [],
+   "contains": [],
+   "standards": [],
+   "id": "bon-ton-toys-lucky-fuzzy-snoopy",
+   "type": "animals",
+   "brand": "Bon Ton Toys",
+   "line": "Lucky Fuzzy Snoopy in Gift Box, 4\"",
+   "unstated": {
+    "color": [
+     "Dyes",
+     "Thread and embroidery"
+    ]
+   },
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "quote": "All plush is filled with 100% recycled polyester.",
+   "note": "A 4 in plush Snoopy in a gift box, licensed Peanuts; made in China. Sold by Pacifier.",
+   "products": [
+    {
+     "name": "Lucky Fuzzy Snoopy in Gift Box 4\" by Bon Ton Toys",
+     "url": "https://pacifierkids.com/products/lucky-fuzzy-snoopy-in-gift-box-4-by-bon-ton-toys",
+     "store": "Pacifier",
+     "price": "$32.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-15",
+   "photos": [
+    {
+     "key": "bon-ton-toys-lucky-fuzzy-snoopy",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-12-14T105730.096.jpg?v=1797217070"
+    },
+    {
+     "key": "bon-ton-toys-lucky-fuzzy-snoopy_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/33177045_BON_TON_TOYS_Lucky_Snoopy_Fuzzy_in_giftbox_-_10_cm_-_4___1.jpg?v=1797228173"
+    },
+    {
+     "key": "bon-ton-toys-lucky-fuzzy-snoopy_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/33177045_BON_TON_TOYS_Lucky_Snoopy_Fuzzy_in_giftbox_-_10_cm_-_4__3.jpg?v=1797228182"
+    },
+    {
+     "key": "bon-ton-toys-lucky-fuzzy-snoopy_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/33177045_BON_TON_TOYS_Lucky_Snoopy_Fuzzy_in_giftbox_-_10_cm_-_4__2.jpg?v=1797228190"
+    }
+   ],
+   "img": "bon-ton-toys-lucky-fuzzy-snoopy",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-12-14T105730.096.jpg?v=1797217070"
+  },
+  {
+   "outside": [
+    "100% polyester plush",
+    "Heart pads 92% bamboo knit, 8% spandex"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Filling",
+    "Elastic bottle band"
+   ],
+   "uses": [],
+   "contains": [],
+   "standards": [
+    "us-toy"
+   ],
+   "id": "bottimals-cubby-the-bear-bottle-lovey",
+   "type": "animals",
+   "brand": "Bottimals",
+   "line": "Cubby the Bear Bottle-lovey",
+   "unstated": {
+    "parts": [
+     "Elastic bottle band"
+    ]
+   },
+   "facts": {
+    "main": "no",
+    "parts": "unknown"
+   },
+   "quote": "Materials: 100% polyester plush",
+   "note": "A small plush bear on an elastic band that fits a baby bottle, with two heart pads meant to carry a familiar scent. Sold by EasyTot.",
+   "products": [
+    {
+     "name": "Cubby The Bear Bottle-lovey",
+     "url": "https://easytot.com/products/cubby-the-bear-bottle-lovey®",
+     "store": "EasyTot",
+     "price": "$24.99",
+     "ships_from": null
+    }
+   ],
+   "read": "2026-12-15",
+   "photos": [
+    {
+     "key": "bottimals-cubby-the-bear-bottle-lovey",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/baby-with-bear-pink.jpg?v=1795012860"
+    },
+    {
+     "key": "bottimals-cubby-the-bear-bottle-lovey_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/Bear_bottle_lovey.png?v=1795012861"
+    }
+   ],
+   "img": "bottimals-cubby-the-bear-bottle-lovey",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/baby-with-bear-pink.jpg?v=1795012860"
+  },
+  {
+   "outside": [],
+   "free": [],
+   "unconfirmed": [
+    "Assembly hardware",
+    "Glue in the joints"
+   ],
+   "uses": [
+    "Solid cherry seat and back",
+    "Maple legs",
+    "Beeswax polish of organic jojoba oil and local beeswax"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "camden-rose-childrens-farmhouse-bench",
+   "type": "furniture",
+   "brand": "Camden Rose",
+   "line": "Children's Farmhouse Bench, cherry with maple, beeswax finish",
+   "unstated": {
+    "parts": [
+     "Assembly hardware",
+     "Glue in the joints"
+    ]
+   },
+   "facts": {
+    "main": "yes",
+    "wood": "yes",
+    "color": "yes",
+    "parts": "unknown"
+   },
+   "quote": "Materials: Cherry and Maple Hardwood",
+   "note": "26 x 14 x 27 in, seat 14 in from the ground, 100 lb capacity; simple assembly, hardware included. Made in the USA.",
+   "products": [
+    {
+     "name": "Children's Farmhouse Bench - Cherry with Maple Accents - Beeswax Finish",
+     "url": "https://camdenrose.com/products/childrens-farmhouse-bench-cherry-with-maple-accents-beeswax-finish",
+     "store": "Camden Rose",
+     "price": "$199.99",
+     "ships_from": "US",
+     "shipping": "Free Standard Domestic Shipping on orders over $150 to contiguous US"
+    }
+   ],
+   "read": "2026-12-15",
+   "photos": [
+    {
+     "key": "camden-rose-childrens-farmhouse-bench",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/1307-farmbench-2117.jpg?v=1771354865"
+    },
+    {
+     "key": "camden-rose-childrens-farmhouse-bench_2",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/1307-farmbench-2118.jpg?v=1771354865"
+    },
+    {
+     "key": "camden-rose-childrens-farmhouse-bench_3",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/1307-farmbench-2119.jpg?v=1771354865"
+    },
+    {
+     "key": "camden-rose-childrens-farmhouse-bench_4",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/1307-farmbench-2120.jpg?v=1771354865"
+    },
+    {
+     "key": "camden-rose-childrens-farmhouse-bench_5",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/1307-farmbench-2121.jpg?v=1771354865"
+    },
+    {
+     "key": "camden-rose-childrens-farmhouse-bench_6",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/1307-farmbench-2122.jpg?v=1771354865"
+    },
+    {
+     "key": "camden-rose-childrens-farmhouse-bench_7",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/1307_4_277b1c84-9fca-406a-bee3-4678f0f5d007.jpg?v=1738010984"
+    },
+    {
+     "key": "camden-rose-childrens-farmhouse-bench_8",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/farmhouse_chairs_and_bench_instructions_new2023_web_c88d8ffa-42b9-4dd1-a849-6b3a9b4dc5ad.jpg?v=1773861984"
+    }
+   ],
+   "img": "camden-rose-childrens-farmhouse-bench",
+   "img_src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/1307-farmbench-2117.jpg?v=1771354865"
+  },
+  {
+   "outside": [],
+   "free": [
+    "Plastic",
+    "Endocrine disruptors"
+   ],
+   "unconfirmed": [
+    "Pigments in the colours",
+    "LFGB or French Arrêté test"
+   ],
+   "uses": [
+    "Medical-grade silicone, whole pacifier"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "elhee-choochoo-silicone-pacifier",
+   "type": "pacifiers",
+   "brand": "Élhée",
+   "line": "ChooChoo physiological silicone pacifier, Size 1 (0-6 months)",
+   "unstated": {
+    "color": [
+     "Pigments in the colours"
+    ],
+    "silicone": [
+     "LFGB or French Arrêté test"
+    ]
+   },
+   "facts": {
+    "main": "yes",
+    "parts": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "age": {
+    "min_months": 0,
+    "max_months": 6,
+    "text": "Size 1 (0-6 months)"
+   },
+   "quote": "Entirely made of medical-grade silicone, free from plastic and endocrine disruptors",
+   "note": "A one-piece, ultra-thin pacifier; sold as the Bobby set in two sizes. Sold by Enlightened Baby; sold out when read.",
+   "products": [
+    {
+     "name": "ChooChoo pacifier - Bobby Set / Size 1 (0-6 months)",
+     "url": "https://enlightenedbaby.com/products/choochoo-pacifier-the-physiological-silicone-pacifier-bobby-set-size-1-0-6-months",
+     "store": "Enlightened Baby",
+     "price": "$16.99",
+     "ships_from": null
+    }
+   ],
+   "read": "2026-12-15",
+   "photos": [
+    {
+     "key": "elhee-choochoo-silicone-pacifier",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/69447027abfc240cb386978b0c2eccef009f11e3d919a7d443461996e22d5e40.jpg?v=1781053389"
+    },
+    {
+     "key": "elhee-choochoo-silicone-pacifier_2",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/70633c000f834dcff25f871dad3b94e595697e4bcd078e65923dc6d6cc4264a2_de92f382-4fd4-428d-b4a8-d86c7a57ba9a.jpg?v=1781053392"
+    },
+    {
+     "key": "elhee-choochoo-silicone-pacifier_3",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/2e8b2928c9a1406359bb3dbb6ee8a7174c3ff05ce21a5737f570aaff3113d201_fc963d01-0189-43c3-a222-78322aaf984b.jpg?v=1781053392"
+    },
+    {
+     "key": "elhee-choochoo-silicone-pacifier_4",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/f466d22c3d408f31ffa42da56e1d447cd9513fe4d93590ccfa398ea80850d286_f08f7397-200f-426e-a255-02139035a029.jpg?v=1781053392"
+    },
+    {
+     "key": "elhee-choochoo-silicone-pacifier_5",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/5c7a0aaf56b1baf596c40164b3a6c14a972911154c1673acde2fd918caf9d5b3_f9931f07-74c4-4e7f-95db-b79d060255c0.jpg?v=1781053392"
+    },
+    {
+     "key": "elhee-choochoo-silicone-pacifier_6",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/5ecfa63291186eb257fa5b1f1d138cb63598b3f248337fd79a6b7cac3449372b_38bab2a0-d213-4ea4-b794-dba60ce37b2a.png?v=1781053392"
+    },
+    {
+     "key": "elhee-choochoo-silicone-pacifier_7",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/41e5c825037caf191ba48da022e7c5cf990beb4a49a23259c060a9871f2a4d68_61b42438-ddc3-41c0-bd0a-d33b743247ff.png?v=1781053392"
+    }
+   ],
+   "img": "elhee-choochoo-silicone-pacifier",
+   "img_src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/69447027abfc240cb386978b0c2eccef009f11e3d919a7d443461996e22d5e40.jpg?v=1781053389"
+  },
+  {
+   "outside": [
+    "Bamboo viscose sheets"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Fibre of the SnugFit band",
+    "Dyes and print inks"
+   ],
+   "uses": [],
+   "contains": [],
+   "standards": [],
+   "id": "keababies-isla-fitted-bassinet-sheets",
+   "type": "sheets",
+   "brand": "KeaBabies",
+   "line": "Isla Fitted Bassinet Sheets, 2-pack, 33 x 17 in",
+   "unstated": {
+    "color": [
+     "Dyes and print inks"
+    ],
+    "parts": [
+     "Fibre of the SnugFit band"
+    ]
+   },
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "quote": "2-pack bamboo viscose fitted bassinet sheets for baby boys & girls",
+   "note": "Fits oval, hourglass and rectangle bassinet pads up to 4 in deep.",
+   "products": [
+    {
+     "name": "2-Pack Isla Fitted Bassinet Sheets",
+     "url": "https://keababies.com/products/2-pack-isla-fitted-bassinet-sheets",
+     "price": "$15.96",
+     "store": "KeaBabies",
+     "ships_from": null,
+     "shipping": "Free USA shipping storewide"
+    }
+   ],
+   "read": "2026-12-15",
+   "photos": [
+    {
+     "key": "keababies-isla-fitted-bassinet-sheets",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20240625_-_2_Pack_Isla_Fitted_Bassinet_Sheets_Soft_White_Main_1A.jpg?v=1749192563"
+    },
+    {
+     "key": "keababies-isla-fitted-bassinet-sheets_2",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/islabassinetsoftwhite2.jpg?v=1705035254"
+    },
+    {
+     "key": "keababies-isla-fitted-bassinet-sheets_3",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/islabassinetsoftwhite3.jpg?v=1743568307"
+    },
+    {
+     "key": "keababies-isla-fitted-bassinet-sheets_4",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-PackIslaFittedBassinetSheets_SoftWhite__8.jpg?v=1743568307"
+    },
+    {
+     "key": "keababies-isla-fitted-bassinet-sheets_5",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/islabassinetsoftwhite4.jpg?v=1743568307"
+    },
+    {
+     "key": "keababies-isla-fitted-bassinet-sheets_6",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-PackIslaFittedBassinetSheets_SoftWhite__5.jpg?v=1743568307"
+    },
+    {
+     "key": "keababies-isla-fitted-bassinet-sheets_7",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-PackIslaFittedBassinetSheets_SoftWhite__6.jpg?v=1743568307"
+    },
+    {
+     "key": "keababies-isla-fitted-bassinet-sheets_8",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-PackIslaFittedBassinetSheets_SoftWhite__7.jpg?v=1743568307"
+    },
+    {
+     "key": "keababies-isla-fitted-bassinet-sheets_9",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-PackIslaFittedBassinetSheets_SoftWhite__9.jpg?v=1743568307"
+    },
+    {
+     "key": "keababies-isla-fitted-bassinet-sheets_10",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20250410_-_2-Pack_Isla_Fitted_Bassinet_Sheets_Elly_Main_1A.jpg?v=1747265030"
+    }
+   ],
+   "img": "keababies-isla-fitted-bassinet-sheets",
+   "img_src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20240625_-_2_Pack_Isla_Fitted_Bassinet_Sheets_Soft_White_Main_1A.jpg?v=1749192563"
+  },
+  {
+   "outside": [],
+   "free": [],
+   "unconfirmed": [
+    "Fibre of the plush dot minky back",
+    "Dyes and print inks",
+    "Thread"
+   ],
+   "uses": [
+    "100% organic cotton Lyra muslin front"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "keababies-lyra-minky-blanket",
+   "type": "blankets",
+   "brand": "KeaBabies",
+   "line": "Lyra Minky Blanket, muslin and dot minky, 40 x 30 or 35 x 25 in",
+   "unstated": {
+    "main": [
+     "Fibre of the plush dot minky back"
+    ],
+    "color": [
+     "Dyes and print inks"
+    ],
+    "parts": [
+     "Thread"
+    ]
+   },
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "parts": "unknown",
+    "organic": "unknown"
+   },
+   "quote": "100% organic cotton Lyra Muslin one side, plush dot minky on the other",
+   "note": "Reversible: muslin on one side, raised-dot minky on the other.",
+   "products": [
+    {
+     "name": "1-Pack Lyra Minky Blanket",
+     "url": "https://keababies.com/products/1-pack-lyra-minky-blanket",
+     "price": "$13.96",
+     "store": "KeaBabies",
+     "ships_from": null,
+     "shipping": "Free USA shipping storewide"
+    }
+   ],
+   "read": "2026-12-15",
+   "photos": [
+    {
+     "key": "keababies-lyra-minky-blanket",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20261112_-_1-Pack_Lyra_Minky_Blanket_Flora_Vale_Regular_Main_1A_88bb12ea-4c86-492b-b2be-5da3c096f3bd.jpg?v=1795862225"
+    },
+    {
+     "key": "keababies-lyra-minky-blanket_2",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Lyra_Minky_Blanket_Flora_Vale_Regular_Listing_2_-_20260806.jpg?v=1788157799"
+    },
+    {
+     "key": "keababies-lyra-minky-blanket_3",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Lyra_Minky_Blanket_Flora_Vale_Regular_Listing_3_-_20260806.jpg?v=1788157799"
+    },
+    {
+     "key": "keababies-lyra-minky-blanket_4",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Lyra_Minky_Blanket_Flora_Vale_Regular_Listing_4_-_20260806.jpg?v=1788157799"
+    },
+    {
+     "key": "keababies-lyra-minky-blanket_5",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Lyra_Minky_Blanket_Flora_Vale_Regular_Listing_5_-_20260806.jpg?v=1788157799"
+    },
+    {
+     "key": "keababies-lyra-minky-blanket_6",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Lyra_Minky_Blanket_Flora_Vale_Regular_Listing_6_-_20260806.jpg?v=1788157799"
+    },
+    {
+     "key": "keababies-lyra-minky-blanket_7",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Lyra_Minky_Blanket_Flora_Vale_Regular_Listing_7_-_20260806.jpg?v=1788157799"
+    },
+    {
+     "key": "keababies-lyra-minky-blanket_8",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Lyra_Minky_Blanket_Flora_Vale_Regular_Listing_8_-_20260806.jpg?v=1788157799"
+    },
+    {
+     "key": "keababies-lyra-minky-blanket_9",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Lyra_Minky_Blanket_Flora_Vale_Regular_Listing_9_-_20260806.jpg?v=1788157799"
+    },
+    {
+     "key": "keababies-lyra-minky-blanket_10",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20260723_-_1-Pack_Lyra_Minky_Blanket_Sweet_Daisy_Regular_Main_1A.jpg?v=1789109744"
+    }
+   ],
+   "img": "keababies-lyra-minky-blanket",
+   "img_src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20261112_-_1-Pack_Lyra_Minky_Blanket_Flora_Vale_Regular_Main_1A_88bb12ea-4c86-492b-b2be-5da3c096f3bd.jpg?v=1795862225"
+  },
+  {
+   "outside": [],
+   "free": [],
+   "unconfirmed": [
+    "Dyes and print inks",
+    "Thread",
+    "Organic certificate (none named)"
+   ],
+   "uses": [
+    "100% organic cotton muslin"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "keababies-lyra-muslin-swaddle-blankets",
+   "type": "blankets",
+   "brand": "KeaBabies",
+   "line": "Lyra Muslin Swaddle Blankets, 3-pack, 40 x 40 or 47 x 47 in",
+   "unstated": {
+    "color": [
+     "Dyes and print inks"
+    ],
+    "parts": [
+     "Thread"
+    ],
+    "organic": [
+     "Organic certificate (none named)"
+    ]
+   },
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "parts": "unknown",
+    "organic": "unknown",
+    "finish": "unknown"
+   },
+   "quote": "Crafted from 100% organic cotton muslin",
+   "note": "Three printed muslin squares with a 1.5-inch hem.",
+   "products": [
+    {
+     "name": "3-Pack Lyra Muslin Swaddle Blankets",
+     "url": "https://keababies.com/products/lyra-muslin-swaddle-blankets",
+     "price": "$27.96",
+     "store": "KeaBabies",
+     "ships_from": null,
+     "shipping": "Free USA shipping storewide"
+    }
+   ],
+   "read": "2026-12-15",
+   "photos": [
+    {
+     "key": "keababies-lyra-muslin-swaddle-blankets",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20260219_-_3-Pack_Lyra_Muslin_Swaddle_Blankets_Flora_Vale_Regular__Main_1A..jpg?v=1774918289"
+    },
+    {
+     "key": "keababies-lyra-muslin-swaddle-blankets_2",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/3-Pack_Lyra_Muslin_Swaddle_Blankets_Flora_Vale_Regular_Listing_2_-_20260319..jpg?v=1775777643"
+    },
+    {
+     "key": "keababies-lyra-muslin-swaddle-blankets_3",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/3-Pack_Lyra_Muslin_Swaddle_Blankets_Flora_Vale_Regular_Listing_3_-_20260401..jpg?v=1775777331"
+    },
+    {
+     "key": "keababies-lyra-muslin-swaddle-blankets_4",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/3-Pack_Lyra_Muslin_Swaddle_Blankets_Flora_Vale_Regular_Listing_4_-_20260213.jpg?v=1775778035"
+    },
+    {
+     "key": "keababies-lyra-muslin-swaddle-blankets_5",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/3-Pack_Lyra_Muslin_Swaddle_Blankets_Flora_Vale_Regular_Listing_5_-_20260319.jpg?v=1775778035"
+    },
+    {
+     "key": "keababies-lyra-muslin-swaddle-blankets_6",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/3-Pack_Lyra_Muslin_Swaddle_Blankets_Flora_Vale_Regular_Listing_6_-_2026040..jpg?v=1775778044"
+    },
+    {
+     "key": "keababies-lyra-muslin-swaddle-blankets_7",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/3-Pack_Lyra_Muslin_Swaddle_Blankets_Flora_Vale_Regular_Listing_7_-_20260319.jpg?v=1775778044"
+    },
+    {
+     "key": "keababies-lyra-muslin-swaddle-blankets_8",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/3-Pack_Lyra_Muslin_Swaddle_Blankets_Flora_Vale_Regular_Listing_8_-_20260319..jpg?v=1775778044"
+    },
+    {
+     "key": "keababies-lyra-muslin-swaddle-blankets_9",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/3-Pack_Lyra_Muslin_Swaddle_Blankets_Flora_Vale_Regular_Listing_9_-_2026040..jpg?v=1775778035"
+    },
+    {
+     "key": "keababies-lyra-muslin-swaddle-blankets_10",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20260126_-_3-Pack_Lyra_Muslin_Swaddle_Blankets_Flutter_Regular_Main_1A.jpg?v=1774918289"
+    }
+   ],
+   "img": "keababies-lyra-muslin-swaddle-blankets",
+   "img_src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20260219_-_3-Pack_Lyra_Muslin_Swaddle_Blankets_Flora_Vale_Regular__Main_1A..jpg?v=1774918289"
+  },
+  {
+   "outside": [],
+   "free": [],
+   "unconfirmed": [
+    "Material of the waterproof layer",
+    "Fibre of the stretchy all-round fabric (fitted sides)",
+    "Fibre of the quilting fill",
+    "Dyes in the colours"
+   ],
+   "uses": [
+    "Quilted cotton top layer"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "keababies-mavy-waterproof-crib-mattress-protector",
+   "type": "protectors",
+   "brand": "KeaBabies",
+   "line": "Mavy Protect+ Waterproof Crib Mattress Protector, 52 x 28 in fitted",
+   "unstated": {
+    "main": [
+     "Material of the waterproof layer",
+     "Fibre of the stretchy all-round fabric (fitted sides)",
+     "Fibre of the quilting fill"
+    ],
+    "finish": [
+     "Material of the waterproof layer"
+    ],
+    "color": [
+     "Dyes in the colours"
+    ]
+   },
+   "facts": {
+    "main": "unknown",
+    "finish": "unknown",
+    "color": "unknown",
+    "flame": "unknown"
+   },
+   "quote": "Soft quilted cotton top layer",
+   "note": "A fitted protector with a quilted top over a waterproof layer the page describes as “seamlessly infused”; sold as a 1-pack or 2-pack in eleven colours. Further down, the page calls the top layer “organic cotton” without naming a certificate.",
+   "products": [
+    {
+     "name": "Mavy Protect+ Waterproof Crib Mattress Protector",
+     "url": "https://keababies.com/products/2-pack-protect-waterproof-crib-mattress-protector-mavy",
+     "price": "$11.96",
+     "store": "KeaBabies",
+     "ships_from": null,
+     "shipping": "Free USA shipping storewide"
+    }
+   ],
+   "read": "2026-12-15",
+   "photos": [
+    {
+     "key": "keababies-mavy-waterproof-crib-mattress-protector",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20250415_-_2-Pack_Crib_Mattress_Protector_Mavy_Soft_White_Main_1A_1_26e58775-692c-4a1b-97c9-5b23adad9e2d.jpg?v=1748218606"
+    },
+    {
+     "key": "keababies-mavy-waterproof-crib-mattress-protector_2",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Protect_Waterproof_Crib_Mattress_Protector_Mavy_Soft_White_Listing_2.jpg?v=1774400961"
+    },
+    {
+     "key": "keababies-mavy-waterproof-crib-mattress-protector_3",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Protect_Waterproof_Crib_Mattress_Protector_Mavy_Soft_White_Listing_3.jpg?v=1774400961"
+    },
+    {
+     "key": "keababies-mavy-waterproof-crib-mattress-protector_4",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Protect_Waterproof_Crib_Mattress_Protector_Mavy_Soft_White_Listing_4.jpg?v=1774400961"
+    },
+    {
+     "key": "keababies-mavy-waterproof-crib-mattress-protector_5",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20260227_-_2-Pack_Protect_Waterproof_Crib_Mattress_Protector_Soft_White__Listing_5..jpg?v=1774400961"
+    },
+    {
+     "key": "keababies-mavy-waterproof-crib-mattress-protector_6",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Protect_Waterproof_Crib_Mattress_Protector_Mavy_Soft_White_Listing_6.jpg?v=1774400138"
+    },
+    {
+     "key": "keababies-mavy-waterproof-crib-mattress-protector_7",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Protect_Waterproof_Crib_Mattress_Protector_Mavy_Soft_White_Listing_7.jpg?v=1774400138"
+    },
+    {
+     "key": "keababies-mavy-waterproof-crib-mattress-protector_8",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Protect_Waterproof_Crib_Mattress_Protector_Mavy_Soft_White_Listing_8.jpg?v=1774400138"
+    },
+    {
+     "key": "keababies-mavy-waterproof-crib-mattress-protector_9",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Protect_Waterproof_Crib_Mattress_Protector_Mavy_Soft_White_Listing_9.jpg?v=1774400138"
+    },
+    {
+     "key": "keababies-mavy-waterproof-crib-mattress-protector_10",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20250417_-_2-Pack_Crib_Mattress_Protector_Mavy_Avocado_Main_1A.jpg?v=1774400138"
+    }
+   ],
+   "img": "keababies-mavy-waterproof-crib-mattress-protector",
+   "img_src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20250415_-_2-Pack_Crib_Mattress_Protector_Mavy_Soft_White_Main_1A_1_26e58775-692c-4a1b-97c9-5b23adad9e2d.jpg?v=1748218606"
+  },
+  {
+   "outside": [],
+   "free": [
+    "BPA",
+    "Phthalates"
+   ],
+   "unconfirmed": [
+    "What weights the handle",
+    "Pigments in the colours",
+    "LFGB or French Arrêté test"
+   ],
+   "uses": [
+    "Food-grade silicone spoons"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "keababies-prep-silicone-baby-spoons",
+   "type": "utensils",
+   "brand": "KeaBabies",
+   "line": "Prep Baby Spoons, 3 or 6-pack, regular or small",
+   "unstated": {
+    "parts": [
+     "What weights the handle"
+    ],
+    "color": [
+     "Pigments in the colours"
+    ],
+    "silicone": [
+     "LFGB or French Arrêté test"
+    ]
+   },
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "quote": "100% food-grade, BPA-free silicone baby spoons for all feeding stages",
+   "note": "Soft silicone scoop with a “topple-free, weighted, bendable handle”; regular 6.5 in and small 6.1 in.",
+   "products": [
+    {
+     "name": "6-Pack Prep Baby Spoons",
+     "url": "https://keababies.com/products/6-pack-prep-baby-spoons",
+     "price": "$18.96",
+     "store": "KeaBabies",
+     "ships_from": null,
+     "shipping": "Free USA shipping storewide"
+    }
+   ],
+   "read": "2026-12-15",
+   "photos": [
+    {
+     "key": "keababies-prep-silicone-baby-spoons",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20251121_-_6-Pack_Prep_Baby_Spoons_Regular_Slate_Main_1A.jpg?v=1764822763"
+    },
+    {
+     "key": "keababies-prep-silicone-baby-spoons_2",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/6-Pack_Prep_Baby_Spoons_Slate_Regular__Listing_2_-_20260910.jpg?v=1790295374"
+    },
+    {
+     "key": "keababies-prep-silicone-baby-spoons_3",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/3-Pack_Prep_Baby_Spoons_Slate_Small_Listing_3_-_20260904_9c7e4aa3-90f4-494c-b0f7-a31059d8c189.jpg?v=1790295375"
+    },
+    {
+     "key": "keababies-prep-silicone-baby-spoons_4",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/6-Pack_Prep_Baby_Spoons_Regular_Slate__Listing_4.jpg?v=1775697374"
+    },
+    {
+     "key": "keababies-prep-silicone-baby-spoons_5",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/6-Pack_Prep_Baby_Spoons_Regular_Slate__Listing_5.jpg?v=1775697374"
+    },
+    {
+     "key": "keababies-prep-silicone-baby-spoons_6",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/6-Pack_Prep_Baby_Spoons_Regular_Slate__Listing_6.jpg?v=1775697374"
+    },
+    {
+     "key": "keababies-prep-silicone-baby-spoons_7",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/6-Pack_Prep_Baby_Spoons_Regular_Slate__Listing_7.jpg?v=1775697374"
+    },
+    {
+     "key": "keababies-prep-silicone-baby-spoons_8",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/6-Pack_Prep_Baby_Spoons_Regular_Slate__Listing_8.jpg?v=1775697374"
+    },
+    {
+     "key": "keababies-prep-silicone-baby-spoons_9",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/6-Pack_Prep_Baby_Spoons_Regular_Slate__Listing_9.jpg?v=1775697374"
+    },
+    {
+     "key": "keababies-prep-silicone-baby-spoons_10",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20251113_-_6_Pack_Prep_Baby_Spoons_Regular_Roseate_Main_1A.jpg?v=1775697374"
+    }
+   ],
+   "img": "keababies-prep-silicone-baby-spoons",
+   "img_src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20251121_-_6-Pack_Prep_Baby_Spoons_Regular_Slate_Main_1A.jpg?v=1764822763"
+  },
+  {
+   "outside": [
+    "Polyester filler"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Drawstring and shoulder strap",
+    "Print inks"
+   ],
+   "uses": [
+    "100% cotton jersey"
+   ],
+   "contains": [],
+   "standards": [],
+   "id": "play-and-go-moulin-roty-3-in-1-playmat",
+   "type": "mats",
+   "brand": "Play&Go",
+   "line": "3 in 1 Playmat, Moulin Roty Le Voyage d'Olga, 47 in",
+   "unstated": {
+    "parts": [
+     "Drawstring and shoulder strap"
+    ],
+    "color": [
+     "Print inks"
+    ]
+   },
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "quote": "Material: 100% co­tton jersey, with a soft polyester filler.",
+   "note": "A round padded mat that draws up into a toy storage bag; designed in Belgium, made in China. Sold by My Sweet Muffin.",
+   "products": [
+    {
+     "name": "Play&Go 3 in 1 Playmat, Moulin Roty Le Voyage D'Olga",
+     "url": "https://www.mysweetmuffin.com/products/play-go-3-in-1-playmat-moulin-roty-le-voyage-dolga",
+     "store": "My Sweet Muffin",
+     "price": "$46.00",
+     "ships_from": null,
+     "shipping": "Free standard shipping on orders over $75, $7 flat rate below"
+    }
+   ],
+   "read": "2026-12-15",
+   "photos": [
+    {
+     "key": "play-and-go-moulin-roty-3-in-1-playmat",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/npmoulin11.jpg?v=1579354289"
+    },
+    {
+     "key": "play-and-go-moulin-roty-3-in-1-playmat_2",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/npmoulin10.jpg?v=1579354289"
+    },
+    {
+     "key": "play-and-go-moulin-roty-3-in-1-playmat_3",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/npmoulin17.jpg?v=1579354289"
+    },
+    {
+     "key": "play-and-go-moulin-roty-3-in-1-playmat_4",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/npmoulin13.jpg?v=1579354289"
+    },
+    {
+     "key": "play-and-go-moulin-roty-3-in-1-playmat_5",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/npmoulin18.jpg?v=1579354289"
+    },
+    {
+     "key": "play-and-go-moulin-roty-3-in-1-playmat_6",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/npmoulin15.jpg?v=1579354289"
+    },
+    {
+     "key": "play-and-go-moulin-roty-3-in-1-playmat_7",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/npmoulin1.jpg?v=1579354289"
+    },
+    {
+     "key": "play-and-go-moulin-roty-3-in-1-playmat_8",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/npmoulin14.jpg?v=1579354289"
+    },
+    {
+     "key": "play-and-go-moulin-roty-3-in-1-playmat_9",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/npmoulin19.jpg?v=1579354289"
+    },
+    {
+     "key": "play-and-go-moulin-roty-3-in-1-playmat_10",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/npmoulin.jpg?v=1579354289"
+    }
+   ],
+   "img": "play-and-go-moulin-roty-3-in-1-playmat",
+   "img_src": "https://cdn.shopify.com/s/files/1/0897/1230/products/npmoulin11.jpg?v=1579354289"
   }
  ]
 }
