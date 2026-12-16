@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -71623,6 +71623,1191 @@
    ],
    "img": "play-and-go-moulin-roty-3-in-1-playmat",
    "img_src": "https://cdn.shopify.com/s/files/1/0897/1230/products/npmoulin11.jpg?v=1579354289"
+  },
+  {
+   "id": "battat-pound-and-count-bench",
+   "type": "bench",
+   "brand": "Battat",
+   "line": "Pound & Count Bench (10 pegs)",
+   "uses": [
+    "Wood"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Kind of wood, solid or layered",
+    "Pegs",
+    "Mallet",
+    "Paint on the pegs"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "unknown",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Kind of wood, solid or layered"
+    ],
+    "parts": [
+     "Pegs",
+     "Mallet"
+    ],
+    "color": [
+     "Paint on the pegs"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 12,
+    "text": "From 1 year"
+   },
+   "quote": "Wooden Construction: Made of durable wood",
+   "note": "Pound one numbered peg down and another pops up; the pegs show colours, numbers and 5 faces. The store also links to Amazon; its currency menu lists CAD $.",
+   "products": [
+    {
+     "name": "Pound & Count Bench",
+     "url": "https://www.battatco.com/products/pound-count-bench-bt2686",
+     "store": "Battat",
+     "price": "$99.99 (as shown)",
+     "ships_from": null,
+     "shipping": null
+    }
+   ],
+   "read": "2026-12-16",
+   "photos": [
+    {
+     "key": "battat-pound-and-count-bench",
+     "src": "https://cdn.shopify.com/s/files/1/0768/5990/0134/files/BT2686_PR.jpg?v=1757700941"
+    },
+    {
+     "key": "battat-pound-and-count-bench_2",
+     "src": "https://cdn.shopify.com/s/files/1/0768/5990/0134/files/BT2686_DP_C.jpg?v=1757700941"
+    },
+    {
+     "key": "battat-pound-and-count-bench_3",
+     "src": "https://cdn.shopify.com/s/files/1/0768/5990/0134/files/BT2686_DP_D.jpg?v=1757700942"
+    },
+    {
+     "key": "battat-pound-and-count-bench_4",
+     "src": "https://cdn.shopify.com/s/files/1/0768/5990/0134/files/BT2686_DP_B.jpg?v=1757700941"
+    },
+    {
+     "key": "battat-pound-and-count-bench_5",
+     "src": "https://cdn.shopify.com/s/files/1/0768/5990/0134/files/BT2686_DP_A.jpg?v=1757700942"
+    },
+    {
+     "key": "battat-pound-and-count-bench_6",
+     "src": "https://cdn.shopify.com/s/files/1/0768/5990/0134/files/BT2686_LS_A.jpg?v=1757700942"
+    }
+   ],
+   "img": "battat-pound-and-count-bench",
+   "img_src": "https://cdn.shopify.com/s/files/1/0768/5990/0134/files/BT2686_PR.jpg?v=1757700941"
+  },
+  {
+   "id": "fisher-price-wooden-pound-and-tap-bench-xylophone",
+   "type": "bench",
+   "brand": "Fisher-Price",
+   "line": "Wooden Pound & Tap Bench Xylophone",
+   "uses": [
+    "Wood from FSC-certified sources"
+   ],
+   "free": [],
+   "outside": [
+    "Water-based paints, ingredients not named"
+   ],
+   "unconfirmed": [
+    "Kind of wood, solid or layered",
+    "Xylophone keys",
+    "Balls",
+    "Mallet"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "no",
+    "wood": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Kind of wood, solid or layered"
+    ],
+    "parts": [
+     "Xylophone keys",
+     "Balls",
+     "Mallet"
+    ]
+   },
+   "standards": [
+    "fsc"
+   ],
+   "contains": [],
+   "age": {
+    "min_months": 18,
+    "text": "From 18 months"
+   },
+   "quote": "Made with wood from Forest Stewardship Council-certified sources (FSC-N004566) and decorated with non-toxic, water-based paints.",
+   "note": "Pound or push the balls through the holes to strike the xylophone, which lifts out to play on its own. 6 pieces: bench, xylophone, mallet, 3 balls. Out of stock at Mattel when read.",
+   "products": [
+    {
+     "name": "Fisher-Price Wood Pound & Tap Bench Xylophone",
+     "url": "https://shop.mattel.com/products/fisher-price-pound-and-tap-bench-xylophone-hxt88",
+     "store": "Mattel",
+     "price": "$29.99 (out of stock)",
+     "ships_from": null,
+     "shipping": "Free shipping on orders over $50"
+    }
+   ],
+   "read": "2026-12-16",
+   "photos": [
+    {
+     "key": "fisher-price-wooden-pound-and-tap-bench-xylophone",
+     "src": "https://cdn.shopify.com/s/files/1/0600/0141/9429/files/6db24a6b701e124873d4e90d3f1206301491f0fc.jpg?v=1752785491"
+    },
+    {
+     "key": "fisher-price-wooden-pound-and-tap-bench-xylophone_2",
+     "src": "https://cdn.shopify.com/s/files/1/0600/0141/9429/files/bkob0y6w0jkkcwqbt1lc_01375ed4-7dbd-4fa1-8ffd-51f3011bd0a2.jpg?v=1752785491"
+    },
+    {
+     "key": "fisher-price-wooden-pound-and-tap-bench-xylophone_3",
+     "src": "https://cdn.shopify.com/s/files/1/0600/0141/9429/files/fd4360fa045eca37359ba7ac711c9e7e9b7ddb5c_187d7bb6-a4b4-43ec-88aa-cdf8d6ccbcfe.jpg?v=1752785491"
+    },
+    {
+     "key": "fisher-price-wooden-pound-and-tap-bench-xylophone_4",
+     "src": "https://cdn.shopify.com/s/files/1/0600/0141/9429/files/c12ufttjnke86hshvayy.png?v=1752785492"
+    },
+    {
+     "key": "fisher-price-wooden-pound-and-tap-bench-xylophone_5",
+     "src": "https://cdn.shopify.com/s/files/1/0600/0141/9429/files/fmpqytmmyyipulhrkpw4_3e4c7905-ea1f-42e3-993f-457f79372f96.png?v=1752785492"
+    },
+    {
+     "key": "fisher-price-wooden-pound-and-tap-bench-xylophone_6",
+     "src": "https://cdn.shopify.com/s/files/1/0600/0141/9429/files/m51op7de0if0hzmk4ibf_7b5b8a9c-5c5b-4685-9b16-c5906e33e964.png?v=1752785491"
+    }
+   ],
+   "img": "fisher-price-wooden-pound-and-tap-bench-xylophone",
+   "img_src": "https://cdn.shopify.com/s/files/1/0600/0141/9429/files/6db24a6b701e124873d4e90d3f1206301491f0fc.jpg?v=1752785491"
+  },
+  {
+   "id": "mother-ease-sandys-absorbent-liners",
+   "type": "diapers",
+   "brand": "Mother-ease",
+   "line": "Sandy's Absorbent Liners (doublers), no snaps",
+   "uses": [
+    "Unbleached cotton"
+   ],
+   "free": [],
+   "outside": [
+    "Polyester in the fabric (82% cotton, 18% polyester)"
+   ],
+   "unconfirmed": [
+    "Thread",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes"
+    ],
+    "parts": [
+     "Thread"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Fabric Content: 82% cotton, 18% polyester.",
+   "note": "Pad laid inside a cloth diaper for extra absorbency; small 5 x 12 in, large 5.5 x 14 in. Made in Canada. Both sizes sold out when read.",
+   "products": [
+    {
+     "name": "Mother-ease Sandy's Absorbent Liners (doublers)",
+     "url": "https://www.greenmountaindiapers.com/products/mother-ease-sandys-absorbent-liners-doublers",
+     "store": "Green Mountain Diapers",
+     "price": "$5.50 (sold out)",
+     "ships_from": null,
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2026-12-16",
+   "photos": [
+    {
+     "key": "mother-ease-sandys-absorbent-liners",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/sandysliners2048.jpg?v=1751078510"
+    },
+    {
+     "key": "mother-ease-sandys-absorbent-liners_2",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/sandyslinersmall2048.jpg?v=1751079674"
+    },
+    {
+     "key": "mother-ease-sandys-absorbent-liners_3",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/sandyssmallwithliners.jpg?v=1751082358"
+    }
+   ],
+   "img": "mother-ease-sandys-absorbent-liners",
+   "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/files/sandysliners2048.jpg?v=1751078510"
+  },
+  {
+   "id": "naturepedic-ultra-breathable-2-stage-organic-crib-mattress",
+   "type": "mattresses",
+   "brand": "Naturepedic",
+   "line": "Organic Breathable Ultra 2-Stage Crib Mattress",
+   "uses": [],
+   "free": [
+    "Polyurethane foam",
+    "Flame retardants",
+    "Vinyl/PVC",
+    "Phthalates",
+    "Latex"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Fibre and fill of the mattress (not named on this page)",
+    "Waterproofing material",
+    "Fibre of the washable cover",
+    "Which parts are certified organic"
+   ],
+   "facts": {
+    "main": "unknown",
+    "flame": "yes",
+    "organic": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Fibre and fill of the mattress (not named on this page)",
+     "Waterproofing material",
+     "Fibre of the washable cover"
+    ],
+    "organic": [
+     "Which parts are certified organic"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "No polyurethane foam, flame retardants, vinyl/PVC, phthalates or allergenic latex whatsoever.",
+   "note": "Washable breathable cover over a waterproof surface, 2-stage (infant and toddler sides). Piccalio’s page names what the mattress is made without, not its materials. Fulfilled by Naturepedic; final sale.",
+   "products": [
+    {
+     "name": "Naturepedic Ultra Breathable 2-Stage Organic Crib Mattress",
+     "url": "https://www.piccalio.com/products/naturepedic-ultra-breathable-2-stage-organic-crib-mattress",
+     "store": "Piccalio",
+     "price": "$459",
+     "ships_from": null,
+     "shipping": "Free delivery on all US contiguous orders"
+    }
+   ],
+   "read": "2026-12-16",
+   "photos": [
+    {
+     "key": "naturepedic-ultra-breathable-2-stage-organic-crib-mattress",
+     "src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/Piccalio-Naturepedic-BreathableUltra-Organic-Crib-Mattress-Front.jpg?v=1787003445"
+    },
+    {
+     "key": "naturepedic-ultra-breathable-2-stage-organic-crib-mattress_2",
+     "src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/Piccalio-Naturepedic-BreathableUltra-Organic-Crib-Mattress-Bottom.jpg?v=1787003445"
+    },
+    {
+     "key": "naturepedic-ultra-breathable-2-stage-organic-crib-mattress_3",
+     "src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/unnamed_57344ef0-5ecf-422d-b588-d88b157b2194.jpg?v=1739991333"
+    },
+    {
+     "key": "naturepedic-ultra-breathable-2-stage-organic-crib-mattress_4",
+     "src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/unnamed_035c1b58-df00-45c9-9a6d-755b6c6c9d81.jpg?v=1739991333"
+    },
+    {
+     "key": "naturepedic-ultra-breathable-2-stage-organic-crib-mattress_5",
+     "src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/unnamed_619ba412-a42e-465f-babd-c7f3dd3660de.jpg?v=1739991333"
+    },
+    {
+     "key": "naturepedic-ultra-breathable-2-stage-organic-crib-mattress_6",
+     "src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/Piccalio-Naturepedic-BreathableUltra-Organic-Crib-Mattress-Detail-1.jpg?v=1787003445"
+    },
+    {
+     "key": "naturepedic-ultra-breathable-2-stage-organic-crib-mattress_7",
+     "src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/Piccalio-Naturepedic-BreathableUltra-Organic-Crib-Mattress-Detail-2.jpg?v=1787003445"
+    },
+    {
+     "key": "naturepedic-ultra-breathable-2-stage-organic-crib-mattress_8",
+     "src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/Piccalio-Naturepedic-BreathableUltra-Organic-Crib-Mattress-Detail-3.jpg?v=1787003445"
+    }
+   ],
+   "img": "naturepedic-ultra-breathable-2-stage-organic-crib-mattress",
+   "img_src": "https://cdn.shopify.com/s/files/1/0411/8868/8026/files/Piccalio-Naturepedic-BreathableUltra-Organic-Crib-Mattress-Front.jpg?v=1787003445"
+  },
+  {
+   "id": "nestig-wave-crib-toddler-bed-rail",
+   "type": "toddler-beds",
+   "brand": "Nestig",
+   "line": "Wave Crib Toddler Bed Side Rail",
+   "uses": [
+    "Brazilian pine"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Whether the pine is solid or layered",
+    "Finish on the natural, white and walnut colours",
+    "Hardware"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "unknown",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Whether the pine is solid or layered"
+    ],
+    "color": [
+     "Finish on the natural, white and walnut colours"
+    ],
+    "parts": [
+     "Hardware"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Crafted from sustainably harvested Brazilian pine",
+   "note": "Side rail for the Wave Crib once converted to a toddler bed; one per side, sold separately. Not compatible with the Wave Kids Bed. Sold out in all colours when read.",
+   "products": [
+    {
+     "name": "The Wave Crib | Toddler Bed Side Rail",
+     "url": "https://nestig.com/products/wave-toddler-bed-rail",
+     "store": "Nestig",
+     "price": "$179 (sold out)",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-16",
+   "photos": [
+    {
+     "key": "nestig-wave-crib-toddler-bed-rail",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/0007_Wave_Toddler_Bed_Rail_01_Natural_web.jpg?v=1742832478"
+    },
+    {
+     "key": "nestig-wave-crib-toddler-bed-rail_2",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/0007_Wave_Toddler_Bed_Rail_02_Natural_web.jpg?v=1742832499"
+    },
+    {
+     "key": "nestig-wave-crib-toddler-bed-rail_3",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/0007_Wave_Toddler_Bed_Rail_03_Natural_web.jpg?v=1742832499"
+    },
+    {
+     "key": "nestig-wave-crib-toddler-bed-rail_4",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/0007_Wave_Toddler_Bed_Rail_01_White_web.jpg?v=1742832499"
+    },
+    {
+     "key": "nestig-wave-crib-toddler-bed-rail_5",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/0007_Wave_Toddler_Bed_Rail_03_White_web.jpg?v=1742832499"
+    }
+   ],
+   "img": "nestig-wave-crib-toddler-bed-rail",
+   "img_src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/0007_Wave_Toddler_Bed_Rail_01_Natural_web.jpg?v=1742832478"
+  },
+  {
+   "id": "newton-bassinet-bedside-sleeper",
+   "type": "cribs",
+   "brand": "Newton",
+   "line": "Bassinet & Bedside Sleeper with Wovenaire mattress",
+   "uses": [
+    "Laminated solid wood frame",
+    "Cotton muslin sheet"
+   ],
+   "free": [
+    "Foam in the mattress",
+    "Glue in the mattress",
+    "Latex in the mattress",
+    "Springs in the mattress"
+   ],
+   "outside": [
+    "Wovenaire mattress core of 90% air and 10% food-grade polymer"
+   ],
+   "unconfirmed": [
+    "Kind of wood and glue in the laminated frame",
+    "Frame finishes (tested for lead and phthalates, ingredients not named)",
+    "Fibre of the dual-layer quilted cover",
+    "Fibre of the mesh walls",
+    "Fibre of the spacer material at the infant-access opening",
+    "Zipper",
+    "Straps"
+   ],
+   "facts": {
+    "main": "no",
+    "wood": "unknown",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Kind of wood and glue in the laminated frame"
+    ],
+    "color": [
+     "Frame finishes (tested for lead and phthalates, ingredients not named)"
+    ],
+    "parts": [
+     "Zipper",
+     "Straps"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 0,
+    "max_months": 6,
+    "text": "Newborn to about 6 months, or until baby can push up, roll over or reaches 20 lb"
+   },
+   "quote": "Wovenaire® Core 90% air, 10% food-grade polymer",
+   "note": "Bassinet with 8 heights and a drop-down side that straps to an adult bed; includes a travel bag. The page lists GREENGUARD Gold certification.",
+   "products": [
+    {
+     "name": "Newton Bassinet & Bedside Sleeper",
+     "url": "https://www.newtonbaby.com/products/bassinet-bedside-sleeper",
+     "store": "Newton Baby",
+     "price": "$299.99 ($240 at checkout with code HOLIDAY20)",
+     "ships_from": null,
+     "shipping": "Free shipping in the contiguous 48 states"
+    }
+   ],
+   "read": "2026-12-16",
+   "photos": [
+    {
+     "key": "newton-bassinet-bedside-sleeper",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/products/480x480CategoryPage-Bassinet.jpg?v=1734364596"
+    },
+    {
+     "key": "newton-bassinet-bedside-sleeper_2",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/Newton_PDP_Carousel_Hero_Bedside_Bassinet.png?v=1797329335"
+    },
+    {
+     "key": "newton-bassinet-bedside-sleeper_3",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/bassinet-bedside-sleeper-mode-revised_1.jpg?v=1776795885"
+    },
+    {
+     "key": "newton-bassinet-bedside-sleeper_4",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/Bassinet_BedsideSleeper_3.jpg?v=1776795885"
+    },
+    {
+     "key": "newton-bassinet-bedside-sleeper_5",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/Bassinet_5100_3000x3000_-_5.jpg?v=1776795885"
+    },
+    {
+     "key": "newton-bassinet-bedside-sleeper_6",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/Essential-Bassinet-3000-10-v2_1.jpg?v=1776795885"
+    },
+    {
+     "key": "newton-bassinet-bedside-sleeper_7",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/Bassinet_5100_3000x3000_-_4.jpg?v=1776795885"
+    },
+    {
+     "key": "newton-bassinet-bedside-sleeper_8",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/Bassinet_BedsideSleeper_10.jpg?v=1776795885"
+    },
+    {
+     "key": "newton-bassinet-bedside-sleeper_9",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/Bassinet_5100_3000x3000_-_7.jpg?v=1776795885"
+    },
+    {
+     "key": "newton-bassinet-bedside-sleeper_10",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/Bassinet_BedsideSleeper_8.jpg?v=1776795885"
+    }
+   ],
+   "img": "newton-bassinet-bedside-sleeper",
+   "img_src": "https://cdn.shopify.com/s/files/1/0792/0323/products/480x480CategoryPage-Bassinet.jpg?v=1734364596"
+  },
+  {
+   "id": "newton-deluxe-travel-crib-play-yard",
+   "type": "cribs",
+   "brand": "Newton",
+   "line": "Deluxe Travel Crib & Play Yard with Wovenaire mattress",
+   "uses": [
+    "Steel frame"
+   ],
+   "free": [],
+   "outside": [
+    "Wovenaire mattress core of 90% air and 10% food-grade material"
+   ],
+   "unconfirmed": [
+    "Fibre of the mesh walls",
+    "Fibre of the outer fabric shell",
+    "Fibre of the mattress cover",
+    "Zipper"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Zipper"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Wovenaire® Core 90% air, 10% food-grade material",
+   "note": "Larger play yard with a side-zip opening; folds into the included travel bag and weighs 17 lb. Designed in the US, assembled in China. The page lists UL GREENGUARD Gold certification.",
+   "products": [
+    {
+     "name": "Newton Deluxe Travel Crib & Play Yard",
+     "url": "https://www.newtonbaby.com/products/travel-crib-play-yard",
+     "store": "Newton Baby",
+     "price": "$299.99 ($240 at checkout with code HOLIDAY20)",
+     "ships_from": null,
+     "shipping": "Free shipping in the contiguous 48 states"
+    }
+   ],
+   "read": "2026-12-16",
+   "photos": [
+    {
+     "key": "newton-deluxe-travel-crib-play-yard",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/Play_Yard_-_600x600_ATC.jpg?v=1783504664"
+    },
+    {
+     "key": "newton-deluxe-travel-crib-play-yard_2",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/Newton_PDP_Carousel_Hero_Deluxe_Play_yard.png?v=1797329464"
+    },
+    {
+     "key": "newton-deluxe-travel-crib-play-yard_3",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/3_Deluxe_Travel_Crib_Play_Yard_3000.jpg?v=1783504666"
+    },
+    {
+     "key": "newton-deluxe-travel-crib-play-yard_4",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/5_Deluxe_Travel_Crib_Play_Yard_3000.jpg?v=1783504667"
+    },
+    {
+     "key": "newton-deluxe-travel-crib-play-yard_5",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/8_Deluxe_Travel_Crib_Play_Yard_3000.jpg?v=1783504667"
+    },
+    {
+     "key": "newton-deluxe-travel-crib-play-yard_6",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/2026DeluxeTravelCrib3000_Dims.jpg?v=1783504668"
+    },
+    {
+     "key": "newton-deluxe-travel-crib-play-yard_7",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/Travel_Crib_Comparison_2000x2000_964c6816-b31f-4024-a244-d2380ead1184.jpg?v=1783504673"
+    },
+    {
+     "key": "newton-deluxe-travel-crib-play-yard_8",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/4_Deluxe_Travel_Crib_Play_Yard_3000.jpg?v=1783504670"
+    },
+    {
+     "key": "newton-deluxe-travel-crib-play-yard_9",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/7_Deluxe_Travel_Crib_Play_Yard_3000.jpg?v=1783504671"
+    },
+    {
+     "key": "newton-deluxe-travel-crib-play-yard_10",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/Travel_Cribs_Comparison_Chart_V4.jpg?v=1795638532"
+    }
+   ],
+   "img": "newton-deluxe-travel-crib-play-yard",
+   "img_src": "https://cdn.shopify.com/s/files/1/0792/0323/files/Play_Yard_-_600x600_ATC.jpg?v=1783504664"
+  },
+  {
+   "id": "newton-kids-twin-mattress",
+   "type": "mattresses",
+   "brand": "Newton",
+   "line": "Kids' Twin Mattress",
+   "uses": [
+    "Viscose liner sewn to the cover"
+   ],
+   "free": [
+    "Foam",
+    "Latex",
+    "Chemical flame retardants"
+   ],
+   "outside": [
+    "Polyester spacer-fabric cover",
+    "Wovenaire core of 90% air and 10% food-grade material"
+   ],
+   "unconfirmed": [
+    "Zipper",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "no",
+    "flame": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Zipper"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Breathe-Thru outer cover - soft, single-layer eyelet cover made from cushiony spacer material (polyester) Viscose liner (sewn to outer cover)",
+   "note": "Twin size, 5.5 in thick, for big-kid beds, trundles and bunks; the core comes in 3 washable pieces. The page lists UL GREENGUARD Gold certification.",
+   "products": [
+    {
+     "name": "Newton Kids' Twin Mattress",
+     "url": "https://www.newtonbaby.com/products/kids-twin-mattress",
+     "store": "Newton Baby",
+     "price": "$499.99 ($375 at checkout with code HOLIDAY25)",
+     "ships_from": null,
+     "shipping": "Free shipping in the contiguous 48 states"
+    }
+   ],
+   "read": "2026-12-16",
+   "photos": [
+    {
+     "key": "newton-kids-twin-mattress",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/600x600cart-twin_6590d096-c83d-46de-b590-5238ba5a2a48.jpg?v=1700811226"
+    },
+    {
+     "key": "newton-kids-twin-mattress_2",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/Newton_PDP_Carousel_Hero_Kids_Mattress-25_OFF.png?v=1797329653"
+    },
+    {
+     "key": "newton-kids-twin-mattress_3",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/KidsTwinMattress3000_2.jpg?v=1776798822"
+    },
+    {
+     "key": "newton-kids-twin-mattress_4",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/KidsTwinMattress3000_3.jpg?v=1776798822"
+    },
+    {
+     "key": "newton-kids-twin-mattress_5",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/KidsTwinMattress3000_4.jpg?v=1776798822"
+    },
+    {
+     "key": "newton-kids-twin-mattress_6",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/KidsTwinMattress3000_5.jpg?v=1776798822"
+    },
+    {
+     "key": "newton-kids-twin-mattress_7",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/KidsTwinMattress3000_6.jpg?v=1776798822"
+    },
+    {
+     "key": "newton-kids-twin-mattress_8",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/KidsTwinMattress3000_7.jpg?v=1776798822"
+    },
+    {
+     "key": "newton-kids-twin-mattress_9",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/KidsTwinMattress3000_8.jpg?v=1776798822"
+    },
+    {
+     "key": "newton-kids-twin-mattress_10",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/KidsTwinMattress3000_9.jpg?v=1776798822"
+    }
+   ],
+   "img": "newton-kids-twin-mattress",
+   "img_src": "https://cdn.shopify.com/s/files/1/0792/0323/files/600x600cart-twin_6590d096-c83d-46de-b590-5238ba5a2a48.jpg?v=1700811226"
+  },
+  {
+   "id": "newton-lolly-convertible-crib",
+   "type": "cribs",
+   "brand": "Babyletto",
+   "line": "Lolly 3-in-1 Convertible Crib with toddler bed conversion kit",
+   "uses": [
+    "Solid New Zealand pine",
+    "Metal mattress platform with spring supports"
+   ],
+   "free": [
+    "Lead in the paint and stain",
+    "Phthalates in the paint and stain"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Paint and stain ingredients (“non-toxic”, not named)",
+    "Whether every panel is solid pine",
+    "Hardware"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "unknown",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Paint and stain ingredients (“non-toxic”, not named)"
+    ],
+    "wood": [
+     "Whether every panel is solid pine"
+    ],
+    "parts": [
+     "Hardware"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 0,
+    "max_months": 48,
+    "text": "Newborn up to 4 years or 50 lb"
+   },
+   "quote": "Made with sustainably sourced solid New Zealand pine wood, one of the most renewable woods available",
+   "note": "Two-tone crib with curved corners and tapered feet; converts to a toddler bed and daybed (conversion kit included). The page also says it is GREENGUARD Gold certified. Sold by Newton Baby, shipped by Babyletto.",
+   "products": [
+    {
+     "name": "Lolly Convertible Crib",
+     "url": "https://www.newtonbaby.com/products/lolly-3-in-1-convertible-crib-with-toddler-bed-conversion-kit",
+     "store": "Newton Baby",
+     "price": "$399.00",
+     "ships_from": null,
+     "shipping": "Free shipping in the contiguous 48 states"
+    }
+   ],
+   "read": "2026-12-16",
+   "photos": [
+    {
+     "key": "newton-lolly-convertible-crib",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/NB-LollyCrib-Canyon_WashedNatural_CYNNX_ATC.jpg?v=1683833943"
+    },
+    {
+     "key": "newton-lolly-convertible-crib_2",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/M9001WN_crib-front-1.1.jpg?v=1784293139"
+    },
+    {
+     "key": "newton-lolly-convertible-crib_3",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/M9001WN_front.jpg?v=1784292856"
+    },
+    {
+     "key": "newton-lolly-convertible-crib_4",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/M9001WN_dimensions.jpg?v=1784292855"
+    },
+    {
+     "key": "newton-lolly-convertible-crib_5",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/M9001WN_Conversions-no-text.jpg?v=1784292852"
+    },
+    {
+     "key": "newton-lolly-convertible-crib_6",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/M9001WN_toddler.jpg?v=1784292857"
+    },
+    {
+     "key": "newton-lolly-convertible-crib_7",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/M9001WN_crib-wide-1.1.jpg?v=1784292856"
+    },
+    {
+     "key": "newton-lolly-convertible-crib_8",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/NB-LollyCrib-Black_WashedNatural_M9001BNX_1.jpg?v=1683833943"
+    },
+    {
+     "key": "newton-lolly-convertible-crib_9",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/NB-LollyCrib-Black_WashedNatural_M9001BNX_2.jpg?v=1683833943"
+    },
+    {
+     "key": "newton-lolly-convertible-crib_10",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/NB-LollyCrib-Black_WashedNatural_M9001BNX_3.jpg?v=1683833943"
+    }
+   ],
+   "img": "newton-lolly-convertible-crib",
+   "img_src": "https://cdn.shopify.com/s/files/1/0792/0323/files/NB-LollyCrib-Canyon_WashedNatural_CYNNX_ATC.jpg?v=1683833943"
+  },
+  {
+   "id": "newton-peggy-convertible-crib",
+   "type": "cribs",
+   "brand": "Babyletto",
+   "line": "Peggy 3-in-1 Convertible Crib with toddler bed conversion kit",
+   "uses": [
+    "Solid New Zealand pine"
+   ],
+   "free": [
+    "Lead in the paint and stain",
+    "Phthalates in the paint and stain"
+   ],
+   "outside": [
+    "Acacia-veneered engineered wood end panels"
+   ],
+   "unconfirmed": [
+    "Paint and stain ingredients (“non-toxic”, not named)",
+    "Mattress support",
+    "Hardware"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "no",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Paint and stain ingredients (“non-toxic”, not named)"
+    ],
+    "parts": [
+     "Mattress support",
+     "Hardware"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 0,
+    "max_months": 48,
+    "text": "Newborn up to 4 years or 50 lb"
+   },
+   "quote": "Made with sustainably sourced solid New Zealand pine wood, one of the most renewable woods available. End panels are acacia veneered TSCA compliant engineered wood.",
+   "note": "Spindle crib that converts to a toddler bed and daybed (conversion kit included). The page also says it is GREENGUARD Gold certified. Sold by Newton Baby, shipped by Babyletto.",
+   "products": [
+    {
+     "name": "Peggy Convertible Crib",
+     "url": "https://www.newtonbaby.com/products/peggy-3-in-1-convertible-crib-with-toddler-bed-conversion-kit",
+     "store": "Newton Baby",
+     "price": "$599.00",
+     "ships_from": null,
+     "shipping": "Free shipping in the contiguous 48 states"
+    }
+   ],
+   "read": "2026-12-16",
+   "photos": [
+    {
+     "key": "newton-peggy-convertible-crib",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/CAT_Peggy_Honey.jpg?v=1762279160"
+    },
+    {
+     "key": "newton-peggy-convertible-crib_2",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/NB-PeggyCrib-NaturalWalnut_M15401NL_1.jpg?v=1683834564"
+    },
+    {
+     "key": "newton-peggy-convertible-crib_3",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/NB-PeggyCrib-NaturalWalnut_M15401NL_2.jpg?v=1683834564"
+    },
+    {
+     "key": "newton-peggy-convertible-crib_4",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/NB-PeggyCrib-NaturalWalnut_M15401NL_3.jpg?v=1683834564"
+    },
+    {
+     "key": "newton-peggy-convertible-crib_5",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/NB-PeggyCrib-NaturalWalnut_M15401NL_4.jpg?v=1683834564"
+    },
+    {
+     "key": "newton-peggy-convertible-crib_6",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/NB-PeggyCrib-NaturalWalnut_M15401NL_5.jpg?v=1683834564"
+    },
+    {
+     "key": "newton-peggy-convertible-crib_7",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/NB-PeggyCrib-NaturalWalnut_M15401NL_6.jpg?v=1683834564"
+    },
+    {
+     "key": "newton-peggy-convertible-crib_8",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/NB-PeggyCrib-NaturalWalnut_M15401NL_8.jpg?v=1683834564"
+    },
+    {
+     "key": "newton-peggy-convertible-crib_9",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/NB-PeggyCrib-NaturalWalnut_M15401NL_ACCORDION.png?v=1683834564"
+    },
+    {
+     "key": "newton-peggy-convertible-crib_10",
+     "src": "https://cdn.shopify.com/s/files/1/0792/0323/files/NB-PeggyCrib-NaturalWalnut_M15401NL_CAT.jpg?v=1683815215"
+    }
+   ],
+   "img": "newton-peggy-convertible-crib",
+   "img_src": "https://cdn.shopify.com/s/files/1/0792/0323/files/CAT_Peggy_Honey.jpg?v=1762279160"
+  },
+  {
+   "id": "see-kai-run-teddy-boots",
+   "type": "shoes",
+   "brand": "See Kai Run",
+   "line": "Teddy Boots (winter boot)",
+   "uses": [
+    "Natural rubber outsole"
+   ],
+   "free": [
+    "PFAS in the water-repellent treatment",
+    "Animal products"
+   ],
+   "outside": [
+    "Ripstop nylon upper",
+    "DWR water-repellent topical treatment"
+   ],
+   "unconfirmed": [
+    "Fibre of the fleece lining",
+    "Fibre of the 300g insulation layer",
+    "Removable thermal sockliner",
+    "Additives in the natural rubber",
+    "Hook-and-loop closures"
+   ],
+   "facts": {
+    "main": "no",
+    "finish": "no",
+    "rubber": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "rubber": [
+     "Additives in the natural rubber"
+    ],
+    "parts": [
+     "Hook-and-loop closures"
+    ]
+   },
+   "standards": [],
+   "contains": [
+    "latex"
+   ],
+   "quote": "Ripstop nylon textile upper with durable heel cap, rand and pull-loop",
+   "note": "Quilted insulated boot with a double hook-and-loop closure; sizes 5 (12-18 months) to 9 (3-3.5 years). The page says it is made without any animal products.",
+   "products": [
+    {
+     "name": "Teddy Boots - Navy by See Kai Run",
+     "url": "https://pacifierkids.com/products/teddy-boots-navy-by-see-kai-run",
+     "store": "Pacifier",
+     "price": "$62.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-16",
+   "photos": [
+    {
+     "key": "see-kai-run-teddy-boots",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-05T005217.108.jpg?v=1788540767"
+    },
+    {
+     "key": "see-kai-run-teddy-boots_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/81loB4y_P4L._AC_SY695.jpg?v=1788540767"
+    },
+    {
+     "key": "see-kai-run-teddy-boots_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/81frC2QDLQL._AC_SY695.jpg?v=1788540774"
+    },
+    {
+     "key": "see-kai-run-teddy-boots_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/71JPPdmtoDL._AC_SY695.jpg?v=1788540779"
+    }
+   ],
+   "img": "see-kai-run-teddy-boots",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-05T005217.108.jpg?v=1788540767"
+  },
+  {
+   "id": "tovolo-ocean-friends-pop-molds",
+   "type": "pop-molds",
+   "brand": "Tovolo",
+   "line": "Ocean Friends Pop Molds",
+   "uses": [
+    "Silicone"
+   ],
+   "free": [
+    "BPA in the nylon"
+   ],
+   "outside": [
+    "BPA-free nylon parts"
+   ],
+   "unconfirmed": [
+    "Which parts are nylon",
+    "Pigments",
+    "Silicone testing standard"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Materials: Silicone, BPA-free nylon.",
+   "note": "Sea-animal pops (2.64 fl oz each) with drip-guard handles and a slim tray that holds the molds in the freezer. Sold out when read.",
+   "products": [
+    {
+     "name": "Ocean Friends Pop Molds",
+     "url": "https://www.tovolo.com/products/pop-molds-copy-6",
+     "store": "Tovolo",
+     "price": "$15.99 (sold out)",
+     "ships_from": null,
+     "shipping": "Free shipping on orders over $40"
+    }
+   ],
+   "read": "2026-12-16",
+   "photos": [
+    {
+     "key": "tovolo-ocean-friends-pop-molds",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1000474_05_Ocean-Friends_Pop-Mold_DETAIL-02.png?v=1792258761"
+    },
+    {
+     "key": "tovolo-ocean-friends-pop-molds_2",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1000474_02_Ocean-Friends_Pop-Mold_LIFESTYLE-01.jpg?v=1792258761"
+    },
+    {
+     "key": "tovolo-ocean-friends-pop-molds_3",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1000474_04_Ocean-Friends_Pop-Mold_SILO-02_7b48b7c2-08c7-4925-9269-a0cdfad13f14.png?v=1792258762"
+    },
+    {
+     "key": "tovolo-ocean-friends-pop-molds_4",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1000474_01_Ocean-Friends_Pop-Mold_SILO-01_a4302816-ed9d-44ce-92bd-8292b218a39b.png?v=1792258761"
+    }
+   ],
+   "img": "tovolo-ocean-friends-pop-molds",
+   "img_src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1000474_05_Ocean-Friends_Pop-Mold_DETAIL-02.png?v=1792258761"
+  },
+  {
+   "id": "ubbi-food-feeder-freezer-value-set",
+   "type": "freezer-trays",
+   "brand": "Ubbi",
+   "line": "Food Feeder Freezer Value Set (feeders + 8-pod freezer tray with lid)",
+   "uses": [
+    "Food-grade silicone feeder pods",
+    "Flexible silicone freezer tray"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Feeder handles and caps",
+    "Freezer tray lid",
+    "Silicone testing standard",
+    "Pigments"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "accessory": "unknown",
+    "silicone": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Feeder handles and caps"
+    ],
+    "accessory": [
+     "Freezer tray lid"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ],
+    "color": [
+     "Pigments"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "100% food-grade silicone pod",
+   "note": "Ubbi food feeders with an 8-pod freezer tray and lid, for purées, breast milk or ice cubes. Ships within the US only.",
+   "products": [
+    {
+     "name": "Food Feeder Freezer Value Set",
+     "url": "https://www.ubbiworld.com/products/food-feeder-freezer-value-set",
+     "store": "Ubbi",
+     "price": "$24.99",
+     "ships_from": null,
+     "shipping": "Shipping calculated at checkout; US only"
+    }
+   ],
+   "read": "2026-12-16",
+   "photos": [
+    {
+     "key": "ubbi-food-feeder-freezer-value-set",
+     "src": "https://cdn.shopify.com/s/files/1/0597/1889/files/10362_01.jpg?v=1764695120"
+    },
+    {
+     "key": "ubbi-food-feeder-freezer-value-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0597/1889/files/10362_02.jpg?v=1764695975"
+    },
+    {
+     "key": "ubbi-food-feeder-freezer-value-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/0597/1889/files/10362_03.jpg?v=1764695975"
+    },
+    {
+     "key": "ubbi-food-feeder-freezer-value-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/0597/1889/files/10362_04.jpg?v=1764695975"
+    },
+    {
+     "key": "ubbi-food-feeder-freezer-value-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/0597/1889/files/10362_05.jpg?v=1764695975"
+    },
+    {
+     "key": "ubbi-food-feeder-freezer-value-set_6",
+     "src": "https://cdn.shopify.com/s/files/1/0597/1889/files/10362_06.jpg?v=1764695975"
+    },
+    {
+     "key": "ubbi-food-feeder-freezer-value-set_7",
+     "src": "https://cdn.shopify.com/s/files/1/0597/1889/files/10362_07.jpg?v=1764695975"
+    },
+    {
+     "key": "ubbi-food-feeder-freezer-value-set_8",
+     "src": "https://ubbiworld.com/cdn/shop/files/preview_images/a2433635a9f648cab65c1be3de6ff164.thumbnail.0000000000_1800x1800.jpg?v=1764695181"
+    }
+   ],
+   "img": "ubbi-food-feeder-freezer-value-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0597/1889/files/10362_01.jpg?v=1764695120"
+  },
+  {
+   "id": "zimmerman-shoes-milo-boot",
+   "type": "shoes",
+   "brand": "Zimmerman Shoes",
+   "line": "Milo Boot",
+   "uses": [
+    "Top-grain leather upper",
+    "Leather lining",
+    "Cotton laces",
+    "Rubber sole"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Kind of rubber in the sole",
+    "Tanning method",
+    "Dyes",
+    "Thread"
+   ],
+   "facts": {
+    "main": "unknown",
+    "rubber": "unknown",
+    "tanning": "unknown",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Kind of rubber in the sole"
+    ],
+    "rubber": [
+     "Kind of rubber in the sole"
+    ],
+    "tanning": [
+     "Tanning method"
+    ],
+    "color": [
+     "Dyes"
+    ],
+    "parts": [
+     "Thread"
+    ]
+   },
+   "standards": [],
+   "contains": [
+    "leather"
+   ],
+   "quote": "The Milo Boot is made of top-grain leather and fully lined in breathable leather to wick away moisture. The sole is made of durable and flexible rubber",
+   "note": "Lace-up toddler boot with a notched back, made in Zimmerman Shoes’ factory in Pennsylvania. Sizes 4 to 12.",
+   "products": [
+    {
+     "name": "Milo Boot - Camel by Zimmerman Shoes",
+     "url": "https://pacifierkids.com/products/milo-boot-camel-by-zimmerman-shoes",
+     "store": "Pacifier",
+     "price": "$72.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-16",
+   "photos": [
+    {
+     "key": "zimmerman-shoes-milo-boot",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2025-10-13T132612.640.jpg?v=1760333177"
+    },
+    {
+     "key": "zimmerman-shoes-milo-boot_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/d193b4d5013ec3efb6c0477ef6114f2f6e6a0cac8d8eb502b7af5fc65bdd67db_1800x1800_15963cb0-8060-4e1a-bbcf-7bb4e19ba842.jpg?v=1760333178"
+    }
+   ],
+   "img": "zimmerman-shoes-milo-boot",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2025-10-13T132612.640.jpg?v=1760333177"
   }
  ]
 }
