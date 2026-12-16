@@ -3691,7 +3691,8 @@
    "type": "mattresses",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "newton-kids-twin-mattress"
   },
   {
    "url": "https://www.newtonbaby.com/products/baby2baby",
@@ -3738,7 +3739,8 @@
    "type": "cribs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "newton-peggy-convertible-crib"
   },
   {
    "url": "https://www.newtonbaby.com/products/sprout-4-in-1-convertible-crib-with-toddler-bed-conversion-kit",
@@ -3766,7 +3768,8 @@
    "type": "cribs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "newton-lolly-convertible-crib"
   },
   {
    "url": "https://www.newtonbaby.com/products/hudson-3-drawer-changer-dresser-with-removable-changing-tray",
@@ -3803,7 +3806,8 @@
    "type": "cribs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "newton-deluxe-travel-crib-play-yard"
   },
   {
    "url": "https://www.newtonbaby.com/products/pregnancy-pillow",
@@ -3839,7 +3843,8 @@
    "type": "cribs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "newton-bassinet-bedside-sleeper"
   },
   {
    "url": "https://www.newtonbaby.com/products/mini-crib-mattress",
@@ -3996,7 +4001,8 @@
    "type": "mattresses",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "naturepedic-ultra-breathable-2-stage-organic-crib-mattress"
   },
   {
    "url": "https://www.piccalio.com/products/kids-twin-mattress",
@@ -23586,7 +23592,8 @@
    "type": "diapers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "mother-ease-sandys-absorbent-liners"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/try-both-kit-small-1",
@@ -33767,7 +33774,8 @@
    "type": "pop-molds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "tovolo-ocean-friends-pop-molds"
   },
   {
    "url": "https://www.tovolo.com/products/pop-molds-copy-5",
@@ -125552,7 +125560,8 @@
    "type": "shoes",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "see-kai-run-teddy-boots"
   },
   {
    "url": "https://pacifierkids.com/products/stevie-mini-first-walker-shoe-washed-denim-by-see-kai-run",
