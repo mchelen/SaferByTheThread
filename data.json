@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -72808,6 +72808,1134 @@
    ],
    "img": "zimmerman-shoes-milo-boot",
    "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2025-10-13T132612.640.jpg?v=1760333177"
+  },
+  {
+   "id": "abiie-beyond-junior-y-high-chair",
+   "type": "high-chairs",
+   "brand": "Abiie",
+   "line": "Beyond Junior Y High Chair",
+   "uses": [
+    "European beech wood frame",
+    "Plant-based lacquer on the wood"
+   ],
+   "free": [
+    "BPA",
+    "Phthalates",
+    "PVC",
+    "Latex"
+   ],
+   "outside": [
+    "Plastic tray cover"
+   ],
+   "unconfirmed": [
+    "Material of the tray",
+    "Material of the seat and back rest cushions",
+    "Whether the beech wood is solid or layered",
+    "Harness",
+    "Dyes in the cushions"
+   ],
+   "facts": {
+    "main": "unknown",
+    "accessory": "no",
+    "wood": "unknown",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the tray",
+     "Material of the seat and back rest cushions"
+    ],
+    "wood": [
+     "Whether the beech wood is solid or layered"
+    ],
+    "parts": [
+     "Harness"
+    ],
+    "color": [
+     "Dyes in the cushions"
+    ]
+   },
+   "standards": [
+    "fsc"
+   ],
+   "age": {
+    "min_months": 6,
+    "text": "From 6 months"
+   },
+   "quote": "is made from FSC® and PEFC™-certified European beechwood, which adds a warm, natural feel to your space",
+   "note": "Designed in Austin, Texas and built in China, per the page. Comes with seat and back rest cushions, a tray and a plastic tray cover; the seat converts to a chair for older children.",
+   "products": [
+    {
+     "name": "Beyond Junior® Y High Chair",
+     "url": "https://abiie.com/products/beyond-junior-high-chair",
+     "store": "Abiie",
+     "price": "$214.20 (sale; was $238.00)",
+     "ships_from": null,
+     "shipping": "Free Shipping in Contiguous 48 US States"
+    }
+   ],
+   "contains": [],
+   "read": "2026-12-17",
+   "photos": [
+    {
+     "key": "abiie-beyond-junior-y-high-chair",
+     "src": "https://cdn.shopify.com/s/files/1/0440/2416/8604/files/BJR_SoftMocha_ChildtoAdult.jpg?v=1787640612"
+    },
+    {
+     "key": "abiie-beyond-junior-y-high-chair_2",
+     "src": "https://cdn.shopify.com/s/files/1/0440/2416/8604/files/BJRFrontSide_Olive_NormalNoFeet.jpg?v=1730904112"
+    },
+    {
+     "key": "abiie-beyond-junior-y-high-chair_3",
+     "src": "https://cdn.shopify.com/s/files/1/0440/2416/8604/files/BJRFrontView_Olive_NormalNoFeet.jpg?v=1730904024"
+    },
+    {
+     "key": "abiie-beyond-junior-y-high-chair_4",
+     "src": "https://cdn.shopify.com/s/files/1/0440/2416/8604/files/BJRSideview_Olive_NormalNoFeet.jpg?v=1730904016"
+    },
+    {
+     "key": "abiie-beyond-junior-y-high-chair_5",
+     "src": "https://cdn.shopify.com/s/files/1/0440/2416/8604/files/BJRFrontSideNoTray_Olive_NormalNoFeet.jpg?v=1730904010"
+    },
+    {
+     "key": "abiie-beyond-junior-y-high-chair_6",
+     "src": "https://cdn.shopify.com/s/files/1/0440/2416/8604/files/BJRFrontTOPwidtray_Olive_NormalNoFeet.jpg?v=1759886820"
+    },
+    {
+     "key": "abiie-beyond-junior-y-high-chair_7",
+     "src": "https://cdn.shopify.com/s/files/1/0440/2416/8604/files/BJRFronthalf_Olive_Normal.jpg?v=1759886820"
+    },
+    {
+     "key": "abiie-beyond-junior-y-high-chair_8",
+     "src": "https://cdn.shopify.com/s/files/1/0440/2416/8604/files/Resize_1150x898px_img3.jpg?v=1761177060"
+    },
+    {
+     "key": "abiie-beyond-junior-y-high-chair_9",
+     "src": "https://cdn.shopify.com/s/files/1/0440/2416/8604/files/BJR_Mom_with_sibilings_900x600px-04.jpg?v=1761177060"
+    },
+    {
+     "key": "abiie-beyond-junior-y-high-chair_10",
+     "src": "https://cdn.shopify.com/s/files/1/0440/2416/8604/files/Resize_1150x898px_img_1.jpg?v=1761177060"
+    }
+   ],
+   "img": "abiie-beyond-junior-y-high-chair",
+   "img_src": "https://cdn.shopify.com/s/files/1/0440/2416/8604/files/BJR_SoftMocha_ChildtoAdult.jpg?v=1787640612"
+  },
+  {
+   "id": "hatley-cozy-leggings",
+   "type": "clothes",
+   "brand": "Hatley",
+   "line": "Cozy Leggings (brushed cotton-spandex fleece)",
+   "uses": [
+    "Cotton (95%)"
+   ],
+   "outside": [
+    "Spandex (5%)"
+   ],
+   "unconfirmed": [
+    "Waistband elastic",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Waistband elastic"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "quote": "Fabric & Stretch: Soft brushed cotton-spandex fleece, warm and gentle on skin Materials: 95% Cotton, 5% Spandex",
+   "note": "Full-length leggings with no side seams and a fold-over elastic waistband. Read in Pink Yarrow.",
+   "products": [
+    {
+     "name": "Pink Yarrow Cozy Leggings by Hatley",
+     "url": "https://pacifierkids.com/products/pink-yarrow-cozy-leggings-by-hatley",
+     "store": "Pacifier",
+     "price": "$35.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "free": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-17",
+   "photos": [
+    {
+     "key": "hatley-cozy-leggings",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-07-21T170905.739.jpg?v=1784624957"
+    }
+   ],
+   "img": "hatley-cozy-leggings",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-07-21T170905.739.jpg?v=1784624957"
+  },
+  {
+   "id": "kyte-baby-long-sleeve-toddler-pajama-set",
+   "type": "pajamas",
+   "brand": "Kyte Baby",
+   "line": "Long Sleeve Toddler Pajama Set",
+   "uses": [
+    "Rayon made from bamboo (97%)"
+   ],
+   "outside": [
+    "Spandex (3%)"
+   ],
+   "unconfirmed": [
+    "Dyes in the print",
+    "Thread"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes in the print"
+    ],
+    "parts": [
+     "Thread"
+    ]
+   },
+   "quote": "Details: 97% Rayon made from Bamboo, 3% Spandex",
+   "note": "Long-sleeved top and matching pants. Read in the Fishing print; the other prints are listed at the same price.",
+   "products": [
+    {
+     "name": "Long Sleeve Toddler Pajama Set - Fishing by Kyte Baby",
+     "url": "https://pacifierkids.com/products/long-sleeve-toddler-pajama-set-fishing-by-kyte-baby",
+     "store": "Pacifier",
+     "price": "$38.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "free": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-17",
+   "photos": [
+    {
+     "key": "kyte-baby-long-sleeve-toddler-pajama-set",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-06-16T184914.117.jpg?v=1781607415"
+    },
+    {
+     "key": "kyte-baby-long-sleeve-toddler-pajama-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/kyte-baby-toddler-long-sleeve-pajamas-long-sleeve-pajamas-in-fishing-35747713253487_3000x_1760363d-1faf-4e81-8c67-371754362f63.jpg?v=1781607413"
+    },
+    {
+     "key": "kyte-baby-long-sleeve-toddler-pajama-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Fir_Fishing_Father_sDay_05_3000x_06acfd6d-65d3-4bf8-a65b-70f716dc9fde.jpg?v=1781607431"
+    },
+    {
+     "key": "kyte-baby-long-sleeve-toddler-pajama-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/kyte-baby-toddler-long-sleeve-pajamas-long-sleeve-pajamas-in-blush-butterfly-35747716268143_3000x_b12a3d1f-9080-4b66-b472-eb44b3bb954d.jpg?v=1781607429"
+    },
+    {
+     "key": "kyte-baby-long-sleeve-toddler-pajama-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Vintage_Fishing_KB_Swatch_3000x_dc0015de-d5d4-4545-a0a8-714ef5515675.png?v=1781607435"
+    }
+   ],
+   "img": "kyte-baby-long-sleeve-toddler-pajama-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-06-16T184914.117.jpg?v=1781607415"
+  },
+  {
+   "id": "lalo-hook-on-chair",
+   "type": "high-chairs",
+   "brand": "Lalo",
+   "line": "The Hook-On Chair",
+   "uses": [
+    "Aluminum frame",
+    "Silicone tray"
+   ],
+   "free": [
+    "BPA in the tray",
+    "PFAS in the tray"
+   ],
+   "outside": [
+    "100% polyester fabric and fill",
+    "Nylon straps"
+   ],
+   "unconfirmed": [
+    "LFGB or Arrêté test for the silicone tray",
+    "Buckle",
+    "Table clamps"
+   ],
+   "facts": {
+    "main": "no",
+    "silicone": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "silicone": [
+     "LFGB or Arrêté test for the silicone tray"
+    ],
+    "parts": [
+     "Buckle",
+     "Table clamps"
+    ]
+   },
+   "age": {
+    "min_months": 4,
+    "text": "From about 4 to 6 months, once sitting up unaided"
+   },
+   "quote": "Materials: Made with 100% polyester, machine washable fabric and fill, with an aluminum frame and nylon straps. The tray is made from non-toxic, BPA & PFAS-free, FDA-grade silicone.",
+   "note": "Hooks onto tables 0.8 to 2.95 inches thick and folds flat. Sold out on the Lalo site when read.",
+   "products": [
+    {
+     "name": "The Hook-On Chair",
+     "url": "https://meetlalo.com/products/the-hook-on-chair",
+     "store": "Lalo",
+     "price": "$89.99 (sold out)",
+     "ships_from": null,
+     "shipping": "Free Shipping over $100"
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-17",
+   "photos": [
+    {
+     "key": "lalo-hook-on-chair",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/The-Hook-On-Chair-Licorice-01_50895634-15eb-4213-80ba-2e043091e595.jpg?v=1785787199"
+    },
+    {
+     "key": "lalo-hook-on-chair_2",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/The-Hook-On-Chair-Licorice-02_cffe3e52-bf14-434d-a5fa-0a038dc3697f.jpg?v=1785787199"
+    },
+    {
+     "key": "lalo-hook-on-chair_3",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/The-Hook-On-Chair-Licorice-03_ded37875-0db7-4053-b32a-4984adef75f1.jpg?v=1785787199"
+    },
+    {
+     "key": "lalo-hook-on-chair_4",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/The-Hook-On-Chair-Oatmeal-02_1453a086-8ffa-42b1-b00c-cd43694d43c5.jpg?v=1785787199"
+    },
+    {
+     "key": "lalo-hook-on-chair_5",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/The-Hook-On-Chair-Oatmeal-03_d937be65-3faf-4392-add5-f5fe911e4bb8.jpg?v=1785787199"
+    },
+    {
+     "key": "lalo-hook-on-chair_6",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/The-Hook-On-Chair-Sage-02_d589aae5-5712-4028-947b-6fe0e750c786.jpg?v=1785787199"
+    },
+    {
+     "key": "lalo-hook-on-chair_7",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/The-Hook-On-Chair-Sage-05_74a8f2e9-2992-4cad-916e-6e29a745b9b7.jpg?v=1785787199"
+    },
+    {
+     "key": "lalo-hook-on-chair_8",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/The-Hook-On-Chair-Licorice-06_2f7bcb44-3ea2-47de-bf65-00dbd585184e.jpg?v=1785787199"
+    },
+    {
+     "key": "lalo-hook-on-chair_9",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/The-Hook-On-Chair-Licorice-07_505043f2-8bff-4c3a-82f6-e41b46417d77.jpg?v=1785787199"
+    },
+    {
+     "key": "lalo-hook-on-chair_10",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/The-Hook-On-Chair-Licorice-08_9812ddca-bf88-414e-b1cd-6b68ff64d765.jpg?v=1785787199"
+    }
+   ],
+   "img": "lalo-hook-on-chair",
+   "img_src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/The-Hook-On-Chair-Licorice-01_50895634-15eb-4213-80ba-2e043091e595.jpg?v=1785787199"
+  },
+  {
+   "id": "lalo-the-chair-ii",
+   "type": "high-chairs",
+   "brand": "Lalo",
+   "line": "The Chair II (7-in-1 convertible high chair)",
+   "uses": [
+    "Beech wood",
+    "Silicone straps"
+   ],
+   "outside": [
+    "BPA-free plastic, parts not named",
+    "Water based paint, ingredients not named"
+   ],
+   "unconfirmed": [
+    "Which parts are plastic",
+    "Whether the beech wood is solid or layered",
+    "LFGB or Arrêté test for the silicone straps",
+    "Buckle"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "no",
+    "wood": "unknown",
+    "silicone": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Whether the beech wood is solid or layered"
+    ],
+    "silicone": [
+     "LFGB or Arrêté test for the silicone straps"
+    ],
+    "parts": [
+     "Buckle"
+    ]
+   },
+   "age": {
+    "min_months": 4,
+    "text": "From about 4 to 6 months, once sitting up unaided"
+   },
+   "quote": "Materials: Made with sustainably sourced beechwood, non-toxic BPA-free plastic, and FDA-grade silicone straps. Finished with water based paint.",
+   "note": "Converts from high chair to booster and play chair. On backorder when read (shipping December 22 or January 22 depending on colour).",
+   "products": [
+    {
+     "name": "The Chair II",
+     "url": "https://meetlalo.com/products/the-chair-ii",
+     "store": "Lalo",
+     "price": "$249.99 (backorder)",
+     "ships_from": null,
+     "shipping": "Free Shipping over $100"
+    }
+   ],
+   "free": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-17",
+   "photos": [
+    {
+     "key": "lalo-the-chair-ii",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/Product-The-Chair-II-Coconut-01.jpg?v=1784912774"
+    },
+    {
+     "key": "lalo-the-chair-ii_2",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/Product-The-Chair-II-Coconut-02-Configurations.jpg?v=1787590825"
+    },
+    {
+     "key": "lalo-the-chair-ii_3",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/Product-The-Chair-II-Licorice-01.jpg?v=1784912773"
+    },
+    {
+     "key": "lalo-the-chair-ii_4",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/Product-The-Chair-II-Coconut-03-Ergonomics.jpg?v=1786743194"
+    },
+    {
+     "key": "lalo-the-chair-ii_5",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/Product-The-Chair-II-Coconut-07.jpg?v=1786743510"
+    },
+    {
+     "key": "lalo-the-chair-ii_6",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/Product-The-Chair-II-Sage-07.jpg?v=1786743510"
+    },
+    {
+     "key": "lalo-the-chair-ii_7",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/Product-The-Chair-II-Licorice-07.jpg?v=1786743510"
+    },
+    {
+     "key": "lalo-the-chair-ii_8",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/Product-The-Chair-II-Coconut-08.jpg?v=1786743510"
+    },
+    {
+     "key": "lalo-the-chair-ii_9",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/Product-The-Chair-II-Rose-08.jpg?v=1786987695"
+    },
+    {
+     "key": "lalo-the-chair-ii_10",
+     "src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/Product-The-Chair-II-Sage-09.jpg?v=1786743510"
+    }
+   ],
+   "img": "lalo-the-chair-ii",
+   "img_src": "https://cdn.shopify.com/s/files/1/0037/5062/5344/files/Product-The-Chair-II-Coconut-01.jpg?v=1784912774"
+  },
+  {
+   "id": "minitouch-animals-board-book",
+   "type": "books",
+   "brand": "Happy Yak",
+   "line": "MiniTouch: Animals (touch-and-feel board book)",
+   "outside": [
+    "Metallic PVC touch-and-feel patches"
+   ],
+   "unconfirmed": [
+    "Board and paper of the pages",
+    "Fibre of the corduroy patches",
+    "Inks",
+    "Glue"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Board and paper of the pages",
+     "Fibre of the corduroy patches"
+    ],
+    "color": [
+     "Inks"
+    ]
+   },
+   "age": {
+    "min_months": 0,
+    "max_months": 36,
+    "text": "Ages 0 to 3"
+   },
+   "quote": "Fabrics such as corduroy and metallic PVC feel fashionable and contemporary, as well as importantly providing a wide range of textures for a multi-sensory experience.",
+   "note": "10-page board book, 5.9 x 5.9 inches, illustrated by Mini Magique Studio.",
+   "products": [
+    {
+     "name": "MiniTouch: Animals - Board Book",
+     "url": "https://pacifierkids.com/products/minitouch-animals-board-book",
+     "store": "Pacifier",
+     "price": "$10.99",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "uses": [],
+   "free": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-17",
+   "photos": [
+    {
+     "key": "minitouch-animals-board-book",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-04T172257.869.jpg?v=1788513843"
+    },
+    {
+     "key": "minitouch-animals-board-book_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/O_1.jpg?v=1788513911"
+    },
+    {
+     "key": "minitouch-animals-board-book_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/O_2.jpg?v=1788513910"
+    },
+    {
+     "key": "minitouch-animals-board-book_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/O_532eb1d7-7857-4036-95f9-39bc663b82b1.jpg?v=1788513911"
+    }
+   ],
+   "img": "minitouch-animals-board-book",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-04T172257.869.jpg?v=1788513843"
+  },
+  {
+   "id": "minymo-ribbed-long-sleeve-bodysuit",
+   "type": "bodysuits",
+   "brand": "Minymo",
+   "line": "Ribbed Long Sleeve Bodysuit",
+   "uses": [
+    "Modal (50%)",
+    "Cotton (46%)"
+   ],
+   "outside": [
+    "Elastane (4%)"
+   ],
+   "unconfirmed": [
+    "Snap closures",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Snap closures"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "quote": "The soft blend of modal and cotton contains elastane for stretch and freedom of movement. Details: 50% modal, 46% cotton and 4% elastane",
+   "note": "Read in Fawn.",
+   "products": [
+    {
+     "name": "Ribbed Long Sleeve Bodysuit - Fawn by Minymo",
+     "url": "https://pacifierkids.com/products/ribbed-long-sleeve-bodysuit-fawn-by-minymo",
+     "store": "Pacifier",
+     "price": "$32.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "free": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-17",
+   "photos": [
+    {
+     "key": "minymo-ribbed-long-sleeve-bodysuit",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-08-27T220225.846.jpg?v=1787839375"
+    },
+    {
+     "key": "minymo-ribbed-long-sleeve-bodysuit_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/114403_6510_F.webp?v=1787839375"
+    }
+   ],
+   "img": "minymo-ribbed-long-sleeve-bodysuit",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-08-27T220225.846.jpg?v=1787839375"
+  },
+  {
+   "id": "patagonia-baby-reversible-beanie",
+   "type": "accessories",
+   "brand": "Patagonia",
+   "line": "Baby Reversible Beanie",
+   "outside": [
+    "100% recycled polyester sweater-knit side",
+    "100% recycled polyester high-pile fleece side",
+    "Spandex binding"
+   ],
+   "unconfirmed": [
+    "Dyes",
+    "Thread"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes"
+    ]
+   },
+   "quote": "This reversible beanie has sweater-knit 100% recycled polyester on one side and 100% recycled polyester high-pile fleece on the other.",
+   "note": "Made in Vietnam in a Fair Trade Certified factory, per the page. Read in the Diamond Stripe: Vessel colourway.",
+   "products": [
+    {
+     "name": "Baby Reversible Beanie - Diamond Stripe Vessel by Patagonia",
+     "url": "https://pacifierkids.com/products/baby-reversible-beanie-diamond-stripe-vessel-by-patagonia",
+     "store": "Pacifier",
+     "price": "$39.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "uses": [],
+   "free": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-17",
+   "photos": [
+    {
+     "key": "patagonia-baby-reversible-beanie",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitleddesign_60_2fc7969f-7622-4982-b47e-523cabefcc23.png?v=1722590409"
+    }
+   ],
+   "img": "patagonia-baby-reversible-beanie",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitleddesign_60_2fc7969f-7622-4982-b47e-523cabefcc23.png?v=1722590409"
+  },
+  {
+   "id": "patagonia-baby-snow-pile-jacket",
+   "type": "rainwear",
+   "brand": "Patagonia",
+   "line": "Baby Snow Pile Jacket (waterproof, insulated)",
+   "free": [
+    "Intentionally added PFAS in the fabrics, membrane and DWR finish"
+   ],
+   "outside": [
+    "Recycled polyester waterproof shell",
+    "Recycled polyester taffeta lining",
+    "Recycled polyester brushed tricot chin guard, inner collar and pocket bags",
+    "Thermogreen recycled polyester insulation",
+    "Durable water repellent (DWR) finish"
+   ],
+   "unconfirmed": [
+    "Material of the waterproof/breathable barrier",
+    "Zippers",
+    "Hook-and-loop closures",
+    "Reflective tape"
+   ],
+   "facts": {
+    "main": "no",
+    "finish": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Zippers",
+     "Hook-and-loop closures",
+     "Reflective tape"
+    ]
+   },
+   "quote": "All-day, everyday durable, waterproof/breathable, 100% recycled polyester jacket for wet, cold conditions.",
+   "note": "Seam-sealed, with a removable hood and Grow-Fit sleeves that can be lengthened by 1¼ inches. The page says the fabrics are bluesign approved and the jacket is made in Vietnam in a Fair Trade Certified factory.",
+   "products": [
+    {
+     "name": "Baby Snow Pile Jacket - Diver Blue by Patagonia",
+     "url": "https://pacifierkids.com/products/baby-snow-pile-jacket-diver-blue-by-patagonia",
+     "store": "Pacifier",
+     "price": "$159.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "uses": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-17",
+   "photos": [
+    {
+     "key": "patagonia-baby-snow-pile-jacket",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-08-10T210335.147.jpg?v=1786367044"
+    },
+    {
+     "key": "patagonia-baby-snow-pile-jacket_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/61118_DVBL_ALTCHESTPOCKETHOOD.jpg?v=1786367045"
+    },
+    {
+     "key": "patagonia-baby-snow-pile-jacket_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/61118_DVBL_ALTCUFFPOCKETPASSPOCKET.jpg?v=1786367046"
+    },
+    {
+     "key": "patagonia-baby-snow-pile-jacket_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/61118_DVBL_ALTGROWFIT.jpg?v=1786367044"
+    }
+   ],
+   "img": "patagonia-baby-snow-pile-jacket",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-08-10T210335.147.jpg?v=1786367044"
+  },
+  {
+   "id": "quincy-mae-bamboo-pajama-set",
+   "type": "pajamas",
+   "brand": "Quincy Mae",
+   "line": "Bamboo Pajama Set (long sleeve tee and leggings)",
+   "uses": [
+    "Viscose from bamboo (94%)"
+   ],
+   "outside": [
+    "Elastane (6%)"
+   ],
+   "unconfirmed": [
+    "Dyes in the print",
+    "Thread"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes in the print"
+    ],
+    "parts": [
+     "Thread"
+    ]
+   },
+   "quote": "Made from 94% viscose from bamboo, 6% elastane for gentle, flexible comfort.",
+   "note": "Slim-fit long sleeve tee and leggings. Read in the Fall Floral print.",
+   "products": [
+    {
+     "name": "Bamboo Pajama Set - Fall Floral by Quincy Mae",
+     "url": "https://pacifierkids.com/products/bamboo-pajama-set-fall-floral-by-quincy-mae",
+     "store": "Pacifier",
+     "price": "$39.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "free": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-17",
+   "photos": [
+    {
+     "key": "quincy-mae-bamboo-pajama-set",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-08-13T002958.453.jpg?v=1786552233"
+    },
+    {
+     "key": "quincy-mae-bamboo-pajama-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/0c28b5ffa993433c82d2a80f83adfd7c.jpg?v=1786552233"
+    },
+    {
+     "key": "quincy-mae-bamboo-pajama-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/19c016d4c215427897a636068eeac91d.jpg?v=1786552238"
+    },
+    {
+     "key": "quincy-mae-bamboo-pajama-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/b0d0254d4716473986ccbe2b8996af98.jpg?v=1786552245"
+    },
+    {
+     "key": "quincy-mae-bamboo-pajama-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/32e324c87c5e45928c198b83127148d9.jpg?v=1786552250"
+    },
+    {
+     "key": "quincy-mae-bamboo-pajama-set_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/f4304af507794dd5a5efcc34581e0b99.jpg?v=1786552260"
+    }
+   ],
+   "img": "quincy-mae-bamboo-pajama-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-08-13T002958.453.jpg?v=1786552233"
+  },
+  {
+   "id": "quincy-mae-rib-knit-legging",
+   "type": "clothes",
+   "brand": "Quincy Mae",
+   "line": "Rib Knit Legging",
+   "uses": [
+    "Cotton (55%)",
+    "Coconut button"
+   ],
+   "outside": [
+    "Polyester (45%)"
+   ],
+   "unconfirmed": [
+    "Waistband elastic",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Waistband elastic"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "quote": "Made from 55% cotton, 45% polyester for soft, stretchy comfort.",
+   "note": "Ribbed leggings with an elastic waistband and a coconut button detail. Read in Heathered Oatmeal.",
+   "products": [
+    {
+     "name": "Rib Knit Legging - Heathered Oatmeal by Quincy Mae",
+     "url": "https://pacifierkids.com/products/rib-knit-legging-heathered-oatmeal-by-quincy-mae",
+     "store": "Pacifier",
+     "price": "$33.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "free": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-17",
+   "photos": [
+    {
+     "key": "quincy-mae-rib-knit-legging",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground_69.jpg?v=1789045749"
+    },
+    {
+     "key": "quincy-mae-rib-knit-legging_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/859eebde1cbc43b9a99ecbf35c200f8e_3a241ea9-699a-48e1-bca5-32c41f868a1e.jpg?v=1789118778"
+    },
+    {
+     "key": "quincy-mae-rib-knit-legging_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/f56818830e44466bb926d01ebf32938e_0c53b88f-2636-4cba-9987-40d3625874f3.jpg?v=1789118773"
+    },
+    {
+     "key": "quincy-mae-rib-knit-legging_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/QM583SALL-OATMEAL-1-G.jpg?v=1789045749"
+    },
+    {
+     "key": "quincy-mae-rib-knit-legging_5",
+     "src": "https://pacifierkids.com/cdn/shop/files/productphoto-whitebackground-2026-10-19T232249.296.jpg"
+    },
+    {
+     "key": "quincy-mae-rib-knit-legging_6",
+     "src": "https://pacifierkids.com/cdn/shop/files/productphoto-whitebackground-2026-10-19T230022.885.jpg"
+    },
+    {
+     "key": "quincy-mae-rib-knit-legging_7",
+     "src": "https://pacifierkids.com/cdn/shop/files/productphoto-whitebackground-2026-10-19T225429.339.jpg"
+    },
+    {
+     "key": "quincy-mae-rib-knit-legging_8",
+     "src": "https://pacifierkids.com/cdn/shop/files/productphoto-whitebackground_100.jpg"
+    },
+    {
+     "key": "quincy-mae-rib-knit-legging_9",
+     "src": "https://pacifierkids.com/cdn/shop/files/productphoto-whitebackground_99.jpg"
+    },
+    {
+     "key": "quincy-mae-rib-knit-legging_10",
+     "src": "https://pacifierkids.com/cdn/shop/files/productphoto-whitebackground_97_30059b4d-d585-4a5a-bf17-1f0f96fb223c.jpg"
+    }
+   ],
+   "img": "quincy-mae-rib-knit-legging",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground_69.jpg?v=1789045749"
+  },
+  {
+   "id": "rylee-cru-beanie",
+   "type": "accessories",
+   "brand": "Rylee + Cru",
+   "line": "Beanie (slate birdseye knit)",
+   "uses": [
+    "Cotton (24%)",
+    "Viscose (11%)"
+   ],
+   "outside": [
+    "Acrylic (35%)",
+    "Polyamide (22%)",
+    "Polyester (7%)",
+    "Elastane (1%)"
+   ],
+   "unconfirmed": [
+    "Dyes"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes"
+    ]
+   },
+   "quote": "Made from 35% acrylic, 24% cotton, 22% polyamide, 11% viscose, 7% polyester, 1% elastane for a cozy, lightweight feel.",
+   "note": "Knit beanie with a ribbed cuff.",
+   "products": [
+    {
+     "name": "Beanie - Slate Birdseye by Rylee + Cru",
+     "url": "https://pacifierkids.com/products/beanie-slate-birdseye-by-rylee-cru",
+     "store": "Pacifier",
+     "price": "$32.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "free": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-17",
+   "photos": [
+    {
+     "key": "rylee-cru-beanie",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground_26_3346287a-d634-4d76-924f-cbe3134225ba.jpg?v=1791880259"
+    },
+    {
+     "key": "rylee-cru-beanie_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/RC-AW26-D3-STUDIO-WEB-80.jpg?v=1791422766"
+    },
+    {
+     "key": "rylee-cru-beanie_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/RC-AW26-D3-STUDIO-WEB-79.jpg?v=1791422766"
+    },
+    {
+     "key": "rylee-cru-beanie_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/RC-AW26-D3-STUDIO-WEB-18.jpg?v=1791905619"
+    },
+    {
+     "key": "rylee-cru-beanie_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/RCA043SCRG-SLATE-1-D.jpg?v=1791880260"
+    }
+   ],
+   "img": "rylee-cru-beanie",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground_26_3346287a-d634-4d76-924f-cbe3134225ba.jpg?v=1791880259"
+  },
+  {
+   "id": "sweetpea-co-cotton-bodysuit",
+   "type": "bodysuits",
+   "brand": "Sweetpea + Co",
+   "line": "Cotton Bodysuit (screen-printed, short sleeve)",
+   "uses": [
+    "Cotton in the cotton-poly blend"
+   ],
+   "free": [
+    "Lead and phthalates in the inks"
+   ],
+   "outside": [
+    "Polyester in the cotton-poly blend"
+   ],
+   "unconfirmed": [
+    "Share of cotton and polyester",
+    "Kind of ink",
+    "Snap buttons"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Kind of ink"
+    ],
+    "parts": [
+     "Snap buttons"
+    ]
+   },
+   "quote": "Each bodysuit is professionally hand screen printed using vibrant blue and yellow lead and phthalate-free ink that holds up wash after wash.",
+   "note": "Heathered black bodysuit with lap-over sleeves and 3 snaps, printed “Ope! Just Gonna Crawl Right Past Ya”; other slogans at the same price.",
+   "products": [
+    {
+     "name": "Cotton Bodysuit - Ope! by Sweetpea + Co",
+     "url": "https://pacifierkids.com/products/cotton-bodysuit-ope-by-sweetpea-co",
+     "store": "Pacifier",
+     "price": "$26.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-17",
+   "photos": [
+    {
+     "key": "sweetpea-co-cotton-bodysuit",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Ope_-onesie-sweetpeaandco-6_2048x_199b9165-e42a-4fc1-b11d-251ec27e2421.png?v=1751203797"
+    },
+    {
+     "key": "sweetpea-co-cotton-bodysuit_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Ope_-onesie-sweetpeaandco-1_2048x_0d583803-9680-4f1d-8c2b-56403735e00b.png?v=1751203802"
+    },
+    {
+     "key": "sweetpea-co-cotton-bodysuit_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Ope_-onesie-sweetpeaandco-2_2048x_f50b195c-acb3-48f1-8316-b221c0c208d4.png?v=1751203804"
+    },
+    {
+     "key": "sweetpea-co-cotton-bodysuit_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Ope_-onesie-sweetpeaandco-3_2048x_b932d1cb-22ce-4c1d-a966-49a20a661ac1.png?v=1751203809"
+    },
+    {
+     "key": "sweetpea-co-cotton-bodysuit_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Ope_-onesie-sweetpeaandco-5_2048x_3b2e3b69-4478-462b-85bf-f37391303c7a.png?v=1751203819"
+    },
+    {
+     "key": "sweetpea-co-cotton-bodysuit_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Ope_-onesie-sweetpeaandco-4_2048x_19ea89c3-d396-44e3-8299-5d7d61c90c55.png?v=1751203818"
+    }
+   ],
+   "img": "sweetpea-co-cotton-bodysuit",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Ope_-onesie-sweetpeaandco-6_2048x_199b9165-e42a-4fc1-b11d-251ec27e2421.png?v=1751203797"
+  },
+  {
+   "id": "magnetic-me-organic-cotton-magnetic-footie",
+   "type": "pajamas",
+   "brand": "Magnetic Me",
+   "line": "Organic Cotton Magnetic Footie",
+   "uses": [
+    "GOTS organic cotton (100%)"
+   ],
+   "unconfirmed": [
+    "Magnets and the pouch they are sealed in",
+    "Dyes in the print",
+    "Thread"
+   ],
+   "facts": {
+    "main": "yes",
+    "organic": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Magnets and the pouch they are sealed in"
+    ],
+    "color": [
+     "Dyes in the print"
+    ]
+   },
+   "standards": [
+    "gots"
+   ],
+   "quote": "GOTS certified 100% organic cotton, with fluffy softness on delicate skin.",
+   "note": "Footed sleeper that closes with magnets sewn into the seam instead of snaps or a zipper; fold-over mitten cuffs up to 9 months. Read in the Acorns print.",
+   "products": [
+    {
+     "name": "Acorns Organic Cotton Magnetic Footie by Magnetic Me",
+     "url": "https://pacifierkids.com/products/acorns-organic-cotton-magnetic-footie-by-magnetic-me",
+     "store": "Pacifier",
+     "price": "$36.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "contains": [],
+   "read": "2026-12-17",
+   "photos": [
+    {
+     "key": "magnetic-me-organic-cotton-magnetic-footie",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-21T181005.147.jpg?v=1789985778"
+    },
+    {
+     "key": "magnetic-me-organic-cotton-magnetic-footie_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/MF600176_0858.jpg?v=1789985781"
+    }
+   ],
+   "img": "magnetic-me-organic-cotton-magnetic-footie",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-21T181005.147.jpg?v=1789985778"
+  },
+  {
+   "id": "rylee-cru-organic-long-john-pajamas",
+   "type": "pajamas",
+   "brand": "Rylee + Cru",
+   "line": "Organic Long John Pajamas (brushed jersey, front snaps)",
+   "uses": [
+    "Cotton (100%)"
+   ],
+   "unconfirmed": [
+    "Snaps",
+    "Dyes in the stripe",
+    "Thread",
+    "Organic certificate for the cotton"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "organic": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Snaps"
+    ],
+    "color": [
+     "Dyes in the stripe"
+    ],
+    "organic": [
+     "Organic certificate for the cotton"
+    ]
+   },
+   "quote": "Made from 100% cotton for soft, breathable, and gentle comfort.",
+   "note": "One-piece long johns with front snaps. The store’s summary says “Made with organic fabric”; the page names no certificate. Read in Holiday Stripe.",
+   "products": [
+    {
+     "name": "Organic Long John Pajamas - Holiday Stripe by Rylee + Cru",
+     "url": "https://pacifierkids.com/products/organic-long-john-pajamas-holiday-stripe-by-rylee-cru",
+     "store": "Pacifier",
+     "price": "$48.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-17",
+   "photos": [
+    {
+     "key": "rylee-cru-organic-long-john-pajamas",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground_89_5e97c56e-d130-4e01-a68d-8555aab76287.jpg?v=1791383508"
+    },
+    {
+     "key": "rylee-cru-organic-long-john-pajamas_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/RC-AW26-D3-CHRISTMAS-LIFESTYLE-WEB-154.jpg?v=1791422302"
+    },
+    {
+     "key": "rylee-cru-organic-long-john-pajamas_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/RC-AW26-D3-CHRISTMAS-LIFESTYLE-WEB-153.jpg?v=1791422303"
+    },
+    {
+     "key": "rylee-cru-organic-long-john-pajamas_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/RC-AW26-D3-CHRISTMAS-LIFESTYLE-WEB-155.jpg?v=1791422303"
+    },
+    {
+     "key": "rylee-cru-organic-long-john-pajamas_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/RC-AW26-D3-CHRISTMAS-LIFESTYLE-WEB-156.jpg?v=1791422303"
+    },
+    {
+     "key": "rylee-cru-organic-long-john-pajamas_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/RC035CHPT-RUBY-2-D.jpg?v=1791383509"
+    }
+   ],
+   "img": "rylee-cru-organic-long-john-pajamas",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground_89_5e97c56e-d130-4e01-a68d-8555aab76287.jpg?v=1791383508"
   }
  ]
 }

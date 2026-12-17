@@ -120595,7 +120595,8 @@
    "type": "accessories",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "unavailable"
+   "status": "listed",
+   "listing": "rylee-cru-beanie"
   },
   {
    "url": "https://pacifierkids.com/products/aspen-sweater-tree-jacquard-by-rylee-cru",
@@ -120850,7 +120851,8 @@
    "type": "pajamas",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "rylee-cru-organic-long-john-pajamas"
   },
   {
    "url": "https://pacifierkids.com/products/kalen-pant-slate-by-rylee-cru",
@@ -123331,7 +123333,8 @@
    "type": "pajamas",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "magnetic-me-organic-cotton-magnetic-footie"
   },
   {
    "url": "https://pacifierkids.com/products/what-do-we-do-in-preschool-hardcover",
@@ -124317,7 +124320,8 @@
    "type": "clothes",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "quincy-mae-rib-knit-legging"
   },
   {
    "url": "https://pacifierkids.com/products/relaxed-knit-sweater-midnight-stripe-by-quincy-mae",
@@ -125696,7 +125700,8 @@
    "type": "books",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "minitouch-animals-board-book"
   },
   {
    "url": "https://pacifierkids.com/products/air-toobz-evo-by-fat-brain-toys",
@@ -125905,7 +125910,8 @@
    "type": "bodysuits",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "minymo-ribbed-long-sleeve-bodysuit"
   },
   {
    "url": "https://pacifierkids.com/products/puppy-dog-knit-cardigan-beige-melange-by-minymo",
