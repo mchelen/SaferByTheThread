@@ -12428,7 +12428,8 @@
    "type": "rain-boots",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "hunter-little-kids-georgey-waterproof-rain-boots"
   },
   {
    "url": "https://www.hunterboots.com/products/little-kids-georgey-waterproof-rain-boots-in-dark-purple-fhl-k-georgey-dpu01",
@@ -22775,7 +22776,8 @@
    "type": "freezer-trays",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "weesprout-glass-baby-food-jars-with-silicone-lids"
   },
   {
    "url": "https://www.weesprout.com/products/glass-baby-food-jars-with-measurement-markings",
@@ -238988,7 +238990,8 @@
    "type": "push",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "listed",
+   "listing": "rad-childrens-furniture-roly-poly-turtle-push-toy"
   },
   {
    "url": "https://radchildrensfurniture.com/products/easy-grasp-penguin-push-toy-made-in-the-usa",
@@ -240914,7 +240917,8 @@
    "type": "utensils",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "listed",
+   "listing": "wild-mountain-child-bubble-and-scoop-spoon"
   },
   {
    "url": "https://www.sarahssilks.com/products/star-sword-shield-bundle",
@@ -241274,7 +241278,9 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Page names only felt, no fibre",
+   "date": "2026-12-18"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/boon-nursh-silicone-sippy-spout-3pk",
@@ -248838,7 +248844,8 @@
    "type": "blocks",
    "source": "watchlist",
    "first_seen": "2026-12-13",
-   "status": "new"
+   "status": "listed",
+   "listing": "balaton-uplands-building-blocks"
   },
   {
    "url": "https://www.mysweetmuffin.com/products/tender-leaf-toys-edward-and-his-skateboard",
@@ -248956,7 +248963,8 @@
    "type": "food-storage",
    "source": "watchlist",
    "first_seen": "2026-12-13",
-   "status": "new"
+   "status": "listed",
+   "listing": "sugar-and-maple-9-piece-bento-box-set"
   },
   {
    "url": "https://enlightenedbaby.com/products/sugar-and-maple-bear-grip-ball-rattle",
@@ -250027,7 +250035,8 @@
    "type": "sleep-sacks",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "keababies-soothe-sleep-sacks"
   },
   {
    "url": "https://keababies.com/products/2-pack-jumbo-toddler-pillows",
@@ -250063,7 +250072,8 @@
    "type": "plates",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "keababies-prep-silicone-suction-plates"
   },
   {
    "url": "https://keababies.com/products/buddy-toddler-pillow",
@@ -250306,7 +250316,9 @@
    "type": "changing-pads",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Page names no material",
+   "date": "2026-12-18"
   },
   {
    "url": "https://keababies.com/products/baby-bandana-bibs",
@@ -250342,7 +250354,8 @@
    "type": "pillows",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "keababies-toddler-pillow-with-pillowcase"
   },
   {
    "url": "https://keababies.com/products/baby-wrap-carrier",
@@ -250687,7 +250700,8 @@
    "type": "cars",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "green-toys-recycled-train"
   },
   {
    "url": "https://pacifierkids.com/products/riley-block-set-by-maison-rue",
@@ -250696,7 +250710,8 @@
    "type": "blocks",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "maison-rue-riley-block-set"
   },
   {
    "url": "https://pacifierkids.com/products/reve-house-set-by-maison-rue",
@@ -252569,7 +252584,8 @@
    "type": "rattles",
    "source": "watchlist",
    "first_seen": "2026-12-17",
-   "status": "new"
+   "status": "listed",
+   "listing": "tikiri-my-first-zoo-rattle-lion"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/tikiri-my-first-zoo-rattle-zebra",
@@ -252659,7 +252675,8 @@
    "type": "cars",
    "source": "watchlist",
    "first_seen": "2026-12-17",
-   "status": "new"
+   "status": "listed",
+   "listing": "waytoplay-highway"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/waytoplay-arches-creator-set",
