@@ -155431,7 +155431,8 @@
    "type": "stacking",
    "source": "watchlist",
    "first_seen": "2026-10-26",
-   "status": "new"
+   "status": "listed",
+   "listing": "wooden-story-rainbow-ring-stacker"
   },
   {
    "url": "https://www.mysweetmuffin.com/products/wooden-story-natural-wooden-ring-stacker",
@@ -197198,7 +197199,8 @@
    "type": "puzzles",
    "source": "watchlist",
    "first_seen": "2026-11-11",
-   "status": "unavailable"
+   "status": "listed",
+   "listing": "djeco-woodystack-wooden-puzzle"
   },
   {
    "url": "https://pacifierkids.com/products/puzzlo-dino-wooden-puzzle-by-djeco",
