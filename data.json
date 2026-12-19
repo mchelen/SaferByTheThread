@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -75068,6 +75068,1052 @@
    ],
    "img": "wild-mountain-child-bubble-and-scoop-spoon",
    "img_src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/WildMountainChildBubbleandScoopSpoon.jpg?v=1750367265"
+  },
+  {
+   "uses": [
+    "100% cotton"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Dyes",
+    "Thread"
+   ],
+   "outside": [
+    "Polyfill"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "id": "blabla-pear-play-pad",
+   "type": "mats",
+   "brand": "Blabla",
+   "line": "Pear Play Pad, Rose",
+   "quote": "100% cotton, polyfill.",
+   "note": "Pear-shaped foldable tummy-time pad, 35 x 27 inches.",
+   "products": [
+    {
+     "name": "Pear Play Pad - Rose by Blabla",
+     "url": "https://pacifierkids.com/products/pearplaypad-rosebyblabla",
+     "price": "$62.00",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-19",
+   "photos": [
+    {
+     "key": "blabla-pear-play-pad",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/web-playpad_pear_rose_1024x1024_2x_bdb59d86-df6b-4eec-b1a1-55c2427f1ff8.jpg?v=1619563098"
+    },
+    {
+     "key": "blabla-pear-play-pad_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/web_playpad_pear_blush_detail2_1024x1024_2x_947e4978-30f5-438e-9508-563d8a223f3e.jpg?v=1619563098"
+    },
+    {
+     "key": "blabla-pear-play-pad_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/web_playpad_pear_blush_detail1_1024x1024_2x_0851de51-4a3c-4911-a89a-8c7633f6ce25.jpg?v=1619563098"
+    },
+    {
+     "key": "blabla-pear-play-pad_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/web_playpad_pear_celeste_detail1_1024x1024_2x_8070fe15-7ae2-4ecf-bc25-a5f25dee0a76.jpg?v=1619563098"
+    }
+   ],
+   "img": "blabla-pear-play-pad",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/products/web-playpad_pear_rose_1024x1024_2x_bdb59d86-df6b-4eec-b1a1-55c2427f1ff8.jpg?v=1619563098"
+  },
+  {
+   "uses": [
+    "Recycled cardboard printed with soy-based inks"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "What the blue board pieces are made of"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "unknown",
+    "color": "yes"
+   },
+   "unstated": {
+    "main": [
+     "What the blue board pieces are made of"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "id": "crocodile-creek-very-hungry-caterpillar-36-piece-puzzle",
+   "type": "puzzles",
+   "brand": "Crocodile Creek",
+   "line": "The Very Hungry Caterpillar 36-Piece Floor Puzzle",
+   "age": {
+    "min_months": 36,
+    "text": "ages 3 and up"
+   },
+   "quote": "Puzzle pieces are made of strong, high-quality blue board that will not tear or break Printed with soy-based inks on recycled cardboard",
+   "note": "36 thick pieces with Eric Carle artwork, in a shaped storage box.",
+   "products": [
+    {
+     "name": "36 Piece Puzzle - The Very Hungry Caterpillar by Crocodile Creek",
+     "url": "https://pacifierkids.com/products/36-piece-puzzle-the-very-hungry-caterpillar-by-crocodile-creek",
+     "price": "$25.99",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-19",
+   "photos": [
+    {
+     "key": "crocodile-creek-very-hungry-caterpillar-36-piece-puzzle",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-05-19T140131.205.jpg?v=1779170504"
+    },
+    {
+     "key": "crocodile-creek-very-hungry-caterpillar-36-piece-puzzle_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/36-Piece_WEC_Hungry_Caterpillar_40920_Product_3000x_progressive_png.png?v=1779170509"
+    }
+   ],
+   "img": "crocodile-creek-very-hungry-caterpillar-36-piece-puzzle",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-05-19T140131.205.jpg?v=1779170504"
+  },
+  {
+   "uses": [],
+   "free": [],
+   "unconfirmed": [
+    "Fibre of the recycled plush outer",
+    "Embroidery thread",
+    "Whisker thread"
+   ],
+   "outside": [
+    "Polyester fibre fill",
+    "Plastic pellets in the fill"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Embroidery thread",
+     "Whisker thread"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "id": "dinkum-dolls-cozy-dinkum-jinx",
+   "type": "dolls",
+   "brand": "Dinkum Dolls (Olli Ella)",
+   "line": "Cozy Dinkum Doll, Jinx Tabby Cat",
+   "age": {
+    "min_months": 0,
+    "text": "This product is tested and compliant with 0+ standards"
+   },
+   "quote": "Recycled plush outer, interior fill contains polyester fibres and plastic pellets.",
+   "note": "Posable, gently weighted plush cat in a non-removable suit; comes in a cotton drawstring bag.",
+   "products": [
+    {
+     "name": "Cozy Dinkum Doll - Jinx Tabby Cat by Dinkum Dolls",
+     "url": "https://pacifierkids.com/products/cozy-dinkum-doll-jinx-tabby-cat-by-olli-ella",
+     "price": "$44.00",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-19",
+   "photos": [
+    {
+     "key": "dinkum-dolls-cozy-dinkum-jinx",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/TabbyCat.png?v=1727282366"
+    },
+    {
+     "key": "dinkum-dolls-cozy-dinkum-jinx_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/cozy-tabby-cat-jinx-3_800x_f3a788c4-555f-49b7-b222-65087f8feec6.png?v=1727282382"
+    },
+    {
+     "key": "dinkum-dolls-cozy-dinkum-jinx_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/cozy-tabby-cat-jinx-1_800x_e0f17ed3-0c8d-473c-9153-b4b18131e6e2.png?v=1727282393"
+    },
+    {
+     "key": "dinkum-dolls-cozy-dinkum-jinx_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/cozy-tabby-cat-jinx-4_2000x_b01a027b-f2e0-4c49-8503-fb20e0939350.png?v=1727282410"
+    },
+    {
+     "key": "dinkum-dolls-cozy-dinkum-jinx_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/cozy-dinkum-cats-jinx-5_800x_7d370b43-7ed3-4f92-b932-18680f84a771.jpg?v=1727282421"
+    },
+    {
+     "key": "dinkum-dolls-cozy-dinkum-jinx_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/cozy-dinkum-cats-jinx-1_2000x_dfff0d8d-6634-4ea4-bf99-37f3584bf155.jpg?v=1727282428"
+    },
+    {
+     "key": "dinkum-dolls-cozy-dinkum-jinx_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/cozy-dinkum-cats-jinx-3_2000x_cc09d65f-77dc-4e36-a6e8-f3aac31b7ac3.jpg?v=1727282433"
+    },
+    {
+     "key": "dinkum-dolls-cozy-dinkum-jinx_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/cozy-dinkum-cats-jinx-4_2000x_e904eca1-5352-4f90-8093-e2c367a12ef1.jpg?v=1727282441"
+    }
+   ],
+   "img": "dinkum-dolls-cozy-dinkum-jinx",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/TabbyCat.png?v=1727282366"
+  },
+  {
+   "uses": [
+    "Wood"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Paint or print on the animals",
+    "Whether the wood is solid or layered"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Paint or print on the animals"
+    ],
+    "wood": [
+     "Whether the wood is solid or layered"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "id": "djeco-woodystack-wooden-puzzle",
+   "type": "puzzles",
+   "brand": "Djeco",
+   "line": "WoodyStack Wooden Puzzle (5 animal pieces with base)",
+   "age": {
+    "min_months": 18,
+    "text": "Recommended for ages 18 months and up"
+   },
+   "quote": "5-piece wooden puzzle with animal shapes",
+   "note": "Chunky standing animals that fit a base or stack into pyramids; designed by Carly Gledhill.",
+   "products": [
+    {
+     "name": "WoodyStack Wooden Puzzle by Djeco",
+     "url": "https://pacifierkids.com/products/woodystack-wooden-puzzle-by-djeco",
+     "price": "$19.99",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-19",
+   "photos": [
+    {
+     "key": "djeco-woodystack-wooden-puzzle",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-11-11T143754.664.jpg?v=1794379106"
+    },
+    {
+     "key": "djeco-woodystack-wooden-puzzle_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/DJ01090-C1-RVB_540x_2x_804305f3-c82e-4d1b-a639-a74326b4e179.jpg?v=1794379107"
+    },
+    {
+     "key": "djeco-woodystack-wooden-puzzle_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/DJ01090-C2-RVB_540x_2x_dfa6fe2f-e71f-43e9-9cbf-f9db926f1fb2.jpg?v=1794379114"
+    },
+    {
+     "key": "djeco-woodystack-wooden-puzzle_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/DJ01090-C-RVB_540x_2x_ae7b41ab-d8ed-46b4-9dbe-7b3dfe816923.jpg?v=1794379126"
+    }
+   ],
+   "img": "djeco-woodystack-wooden-puzzle",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-11-11T143754.664.jpg?v=1794379106"
+  },
+  {
+   "uses": [
+    "Silicone"
+   ],
+   "free": [
+    "BPA"
+   ],
+   "unconfirmed": [
+    "Colourant in the silicone",
+    "Test standard for the silicone"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Colourant in the silicone"
+    ],
+    "silicone": [
+     "Test standard for the silicone"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "id": "fred-buff-baby-weight-plate-stacker",
+   "type": "stacking",
+   "brand": "Fred + Friends",
+   "line": "Buff Baby Weight Plate Stacking Toy and Teether (6 plates)",
+   "quote": "Includes 6 soft silicone “weight plates”",
+   "note": "Six stackable silicone plates, about 5 inches tall assembled. Made in China.",
+   "products": [
+    {
+     "name": "Buff Baby - Weight Plate Stacking Toy and Teether by Fred + Friends",
+     "url": "https://pacifierkids.com/products/buff-baby-weight-plate-stacking-toy-and-teether-by-fred-friends",
+     "price": "$20.00",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-19",
+   "photos": [
+    {
+     "key": "fred-buff-baby-weight-plate-stacker",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-08-17T182748.065.jpg?v=1786963016"
+    },
+    {
+     "key": "fred-buff-baby-weight-plate-stacker_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/8483f7cbf68bdcd6f3db5e5937594c86f02ce1d91facaf9750c819fe238a69bd.jpg?v=1786963027"
+    },
+    {
+     "key": "fred-buff-baby-weight-plate-stacker_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/8040f8a45609c94fef8a5edb8069f1baadbe6cf1ef44658bbcac49040670679f.jpg?v=1786963017"
+    },
+    {
+     "key": "fred-buff-baby-weight-plate-stacker_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/1f6fc8682762b1d2c710a9f6aaa09db9487dcb8aa17da77d6a77114b99e128d7.jpg?v=1786963023"
+    },
+    {
+     "key": "fred-buff-baby-weight-plate-stacker_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/fca13fadd5c9f920721d959adee697abc0febc8130d832bfdf428f5ad8052890.jpg?v=1786963038"
+    },
+    {
+     "key": "fred-buff-baby-weight-plate-stacker_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/941d022dc5c331c9a8ea46d12422e6ec9a2e48e7e15ebbef2a8d55ee87c37a95.jpg?v=1786963043"
+    },
+    {
+     "key": "fred-buff-baby-weight-plate-stacker_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/b507cf5a711f6362b889793be8a32968b15820adc8d618c7e13374f51bc60379.jpg?v=1786963032"
+    }
+   ],
+   "img": "fred-buff-baby-weight-plate-stacker",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-08-17T182748.065.jpg?v=1786963016"
+  },
+  {
+   "uses": [],
+   "free": [],
+   "unconfirmed": [
+    "Waterproof outer layer",
+    "Snaps"
+   ],
+   "outside": [
+    "Knitted polyester shell",
+    "Polyester lining"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Snaps"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "id": "green-sprouts-eco-snap-swim-diaper",
+   "type": "diapers",
+   "brand": "Green Sprouts (iPlay)",
+   "line": "Eco Snap Swim Diaper with Gusset",
+   "quote": "Materials: Knitted polyester shell; Polyester lining",
+   "note": "Reusable swim diaper with side snaps and leg gussets; UPF 50+, made with recycled materials per the page. Coral Flamingos print read.",
+   "products": [
+    {
+     "name": "Eco Snap Swim Diaper with Gusset - Coral Flamingos by Green Sprouts",
+     "url": "https://pacifierkids.com/products/eco-snap-swim-diaper-with-gusset-coral-flamingos-by-green-sprouts",
+     "price": "$17.99",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-19",
+   "photos": [
+    {
+     "key": "green-sprouts-eco-snap-swim-diaper",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-04-18T142642.278.jpg?v=1776493612"
+    }
+   ],
+   "img": "green-sprouts-eco-snap-swim-diaper",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-04-18T142642.278.jpg?v=1776493612"
+  },
+  {
+   "uses": [
+    "Wood and metal"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Drum head",
+    "Paint or finish",
+    "Whether the wood is solid or layered"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Drum head"
+    ],
+    "color": [
+     "Paint or finish"
+    ],
+    "wood": [
+     "Whether the wood is solid or layered"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "id": "hape-stacking-music-set",
+   "type": "instruments",
+   "brand": "Hape",
+   "line": "Stacking Music Set (drum, xylophone, rattle, scratch board, mini-gong)",
+   "age": {
+    "min_months": 18,
+    "text": "Suitable for children aged 18 months and up"
+   },
+   "quote": "Made from high-quality, durable wood and metal",
+   "note": "Five stackable blocks, each an instrument, plus one baton and a carry handle.",
+   "products": [
+    {
+     "name": "Stacking Music Set by Hape",
+     "url": "https://pacifierkids.com/products/stackingmusicsetbyhape",
+     "price": "$39.99",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-19",
+   "photos": [
+    {
+     "key": "hape-stacking-music-set",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/9DE0336_1_1800x1800_120b47c1-ac1d-4fdc-a7e0-4c4b0ad4f89f.jpg?v=1748061916"
+    },
+    {
+     "key": "hape-stacking-music-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/9DE0336_2_1000x_1000x_7c409de2-6867-4c0a-9f24-d0c09d0cf9b0.jpg?v=1748061916"
+    },
+    {
+     "key": "hape-stacking-music-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/9DE0336_3_1000x_1000x_5c5d0936-2629-4e77-be1b-dd66699d16e6.jpg?v=1748061916"
+    },
+    {
+     "key": "hape-stacking-music-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/E0336_3.jpg?v=1748061916"
+    },
+    {
+     "key": "hape-stacking-music-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/9DE0336_4_1000x_1000x_d13f05fa-40b6-4aa4-a298-3b9dd4386112.jpg?v=1748061916"
+    },
+    {
+     "key": "hape-stacking-music-set_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/E0336_4.jpg?v=1748061916"
+    },
+    {
+     "key": "hape-stacking-music-set_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/9DE0336_5_1000x_1000x_73ee0f90-acb0-4f0e-9050-26b15bd406f1.jpg?v=1748061916"
+    },
+    {
+     "key": "hape-stacking-music-set_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/E0336_6.jpg?v=1748061916"
+    },
+    {
+     "key": "hape-stacking-music-set_9",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/9DE0336_6_1000x_1000x_b618dbb5-a19e-4ecc-a217-33665ee79a15.jpg?v=1748061852"
+    }
+   ],
+   "img": "hape-stacking-music-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/9DE0336_1_1800x1800_120b47c1-ac1d-4fdc-a7e0-4c4b0ad4f89f.jpg?v=1748061916"
+  },
+  {
+   "uses": [
+    "Stainless steel 304"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Which parts are steel and which are PP",
+    "Colourant in the plastic"
+   ],
+   "outside": [
+    "PP (polypropylene)"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Colourant in the plastic"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "id": "kikkerland-munch-mates-fork-and-spoon-set",
+   "type": "utensils",
+   "brand": "Kikkerland",
+   "line": "Munch Mates Fork and Spoon Set",
+   "quote": "stainless steel 304, PP",
+   "note": "Child fork and spoon, 5.25 inches long. Sold out when read. Made in China.",
+   "products": [
+    {
+     "name": "Munch Mates Fork and Spoon Set by Kikkerland",
+     "url": "https://pacifierkids.com/products/munch-mates-fork-and-spoon-set-by-kikkerland",
+     "price": "$11.00",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-19",
+   "photos": [
+    {
+     "key": "kikkerland-munch-mates-fork-and-spoon-set",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground-2026-06-22T210127.528.jpg?v=1782143293"
+    },
+    {
+     "key": "kikkerland-munch-mates-fork-and-spoon-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/229484b1d58c29babc04e33309eb7311de680c64069de93d7a735486bfcb54dd.jpg?v=1782133401"
+    }
+   ],
+   "img": "kikkerland-munch-mates-fork-and-spoon-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground-2026-06-22T210127.528.jpg?v=1782143293"
+  },
+  {
+   "uses": [],
+   "free": [],
+   "unconfirmed": [
+    "Glue in the plywood",
+    "Safety hardware"
+   ],
+   "outside": [
+    "FSC Baltic birch plywood",
+    "Water-based finishes, type not named"
+   ],
+   "facts": {
+    "main": "unknown",
+    "wood": "no",
+    "color": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Glue in the plywood"
+    ],
+    "parts": [
+     "Safety hardware"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "fsc"
+   ],
+   "id": "oeuf-changing-tray",
+   "type": "changing-pads",
+   "brand": "Oeuf",
+   "line": "Changing Tray for Oeuf dressers, White (pad not included)",
+   "quote": "Made of FSC Baltic birch plywood Finishes are non-toxic, water-based and free of VOC health hazards",
+   "note": "Tray that fixes to Oeuf 3-drawer dressers; changing pad sold separately. GREENGUARD Gold certified, per the page. Made in Europe.",
+   "products": [
+    {
+     "name": "Changing Tray - White by Oeuf",
+     "url": "https://pacifierkids.com/products/changing-tray-white-by-oeuf",
+     "price": "$195.00",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-19",
+   "photos": [
+    {
+     "key": "oeuf-changing-tray",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitleddesign_9_4767e60c-b668-400d-92f5-8daa40890908.png?v=1720404080"
+    },
+    {
+     "key": "oeuf-changing-tray_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitleddesign_10_e91af7da-3a91-400a-acac-ea979b789f91.png?v=1720404080"
+    },
+    {
+     "key": "oeuf-changing-tray_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitleddesign_11_161b29d7-94e0-484d-b2ae-e61ec2658568.png?v=1720404080"
+    },
+    {
+     "key": "oeuf-changing-tray_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitleddesign_12_0869bc34-696c-4783-b1ae-9209cb5d315b.png?v=1720404080"
+    },
+    {
+     "key": "oeuf-changing-tray_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_53_e6488590-c5c0-451a-8478-f200514bfdad.png?v=1721013049"
+    }
+   ],
+   "img": "oeuf-changing-tray",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitleddesign_9_4767e60c-b668-400d-92f5-8daa40890908.png?v=1720404080"
+  },
+  {
+   "uses": [],
+   "free": [
+    "Intentionally added PFAS in fabrics, membrane and DWR finishes"
+   ],
+   "unconfirmed": [
+    "Material of the waterproof/breathable barrier",
+    "Zipper",
+    "Snaps"
+   ],
+   "outside": [
+    "100% recycled polyester shell",
+    "Durable water repellent (DWR) finish",
+    "100% recycled polyester taffeta lining",
+    "100% recycled nylon scuff guards with a PU coating",
+    "100% recycled polyester insulation"
+   ],
+   "facts": {
+    "main": "no",
+    "finish": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Zipper",
+     "Snaps"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "id": "patagonia-baby-snow-pile-bibs",
+   "type": "rainwear",
+   "brand": "Patagonia",
+   "line": "Baby Snow Pile Bibs, Diver Blue",
+   "quote": "Fabrics, membrane and DWR finishes made without intentionally added PFAS.",
+   "note": "Insulated, seam-sealed snow bibs with Grow-Fit hems and elastic straps. Fabrics bluesign approved and made in a Fair Trade Certified factory, per the page. Made in Vietnam.",
+   "products": [
+    {
+     "name": "Baby Snow Pile Bibs - Diver Blue by Patagonia",
+     "url": "https://pacifierkids.com/products/baby-snow-pile-bibs-diver-blue-by-patagonia",
+     "price": "$169.00",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-19",
+   "photos": [
+    {
+     "key": "patagonia-baby-snow-pile-bibs",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground-2026-08-10T205146.007.jpg?v=1786366361"
+    },
+    {
+     "key": "patagonia-baby-snow-pile-bibs_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/61112_DVBL_ALTPOCKETSUSPENDER.jpg?v=1786366361"
+    },
+    {
+     "key": "patagonia-baby-snow-pile-bibs_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/61112_DVBL_ALTGROWFIT.jpg?v=1786366361"
+    },
+    {
+     "key": "patagonia-baby-snow-pile-bibs_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/61112_DVBL_ALTCUFF.jpg?v=1786366361"
+    }
+   ],
+   "img": "patagonia-baby-snow-pile-bibs",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/productphoto-whitebackground-2026-08-10T205146.007.jpg?v=1786366361"
+  },
+  {
+   "uses": [
+    "Silk",
+    "Baltic birch wood"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Dyes in the silk",
+    "Whether the wood is solid or layered"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes in the silk"
+    ],
+    "wood": [
+     "Whether the wood is solid or layered"
+    ]
+   },
+   "contains": [],
+   "standards": [],
+   "id": "sarahs-silks-rainbow-streamer-wand",
+   "type": "silks",
+   "brand": "Sarah's Silks",
+   "line": "Streamer Wand, Rainbow",
+   "quote": "Fabric: Silk & Baltic Birch Wood",
+   "note": "Rainbow silk streamers on a 16-inch wooden wand. Made in China.",
+   "products": [
+    {
+     "name": "Streamer Wand - Rainbow by Sarah's Silks",
+     "url": "https://pacifierkids.com/products/streamer-wand-rainbow-by-sarahs-silks",
+     "price": "$15.00",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-19",
+   "photos": [
+    {
+     "key": "sarahs-silks-rainbow-streamer-wand",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Screenshot2023-05-22at9.47.27PM.png?v=1684810078"
+    },
+    {
+     "key": "sarahs-silks-rainbow-streamer-wand_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/43ccc3a877bb2a5304fd1407419ef26f254e1ee4c88f824676a2663674bdb4af.jpg?v=1684810096"
+    },
+    {
+     "key": "sarahs-silks-rainbow-streamer-wand_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/c050bbbd3a1a110e40c159545a283c8bf6bf835071c7ada2b97088002cd9d1c9.jpg?v=1684810111"
+    }
+   ],
+   "img": "sarahs-silks-rainbow-streamer-wand",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Screenshot2023-05-22at9.47.27PM.png?v=1684810078"
+  },
+  {
+   "uses": [
+    "FSC-certified wood"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Metal of the keys",
+    "Colour coating on the keys",
+    "Whether the wood is solid or layered"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Colour coating on the keys"
+    ],
+    "wood": [
+     "Whether the wood is solid or layered"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "fsc"
+   ],
+   "id": "speedy-monkey-xylophone",
+   "type": "instruments",
+   "brand": "Speedy Monkey",
+   "line": "Xylophone (eight metal keys, wooden mallet)",
+   "age": {
+    "min_months": 12,
+    "text": "Recommended Age: 12+ months"
+   },
+   "quote": "This toy is crafted from sustainably sourced wood from FSC certified forests.",
+   "note": "Eight tuned metallic keys on a wooden frame with a one-piece wooden mallet; sold out when read. Made in China.",
+   "products": [
+    {
+     "name": "Xylophone by Speedy Monkey",
+     "url": "https://pacifierkids.com/products/xylophone-by-speedy-monkey",
+     "price": "$19.99",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-19",
+   "photos": [
+    {
+     "key": "speedy-monkey-xylophone",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Xylophone.png?v=1730427689"
+    },
+    {
+     "key": "speedy-monkey-xylophone_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/6f33da3bdbdd6104dde0002d9e18623ba023d5e9992e4c630286394ad95717f2.jpg?v=1730427695"
+    },
+    {
+     "key": "speedy-monkey-xylophone_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/360d8ef3ce3a7761cab135fd5d49369d8cd178c2b78a89be461d13f793aecf8f.jpg?v=1730427700"
+    },
+    {
+     "key": "speedy-monkey-xylophone_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/bddd6546fef92323ae3a395d952c62ca1376a0875eafadd65ad44f9ba784fcaa.jpg?v=1730427706"
+    },
+    {
+     "key": "speedy-monkey-xylophone_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/d97646f80e74f7beb382617974dbe3632bac58bc4b378466a0e5966b93064686.jpg?v=1730427712"
+    }
+   ],
+   "img": "speedy-monkey-xylophone",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Xylophone.png?v=1730427689"
+  },
+  {
+   "uses": [
+    "Wood"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Magnets and how they are fixed",
+    "Paint",
+    "Whether the wood is solid or layered"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Magnets and how they are fixed"
+    ],
+    "color": [
+     "Paint"
+    ],
+    "wood": [
+     "Whether the wood is solid or layered"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "us-toy"
+   ],
+   "id": "tender-leaf-toys-foxy-magnetic-stacker",
+   "type": "stacking",
+   "brand": "Tender Leaf Toys",
+   "line": "Foxy Magnetic Stacker (8 pieces)",
+   "age": {
+    "min_months": 18,
+    "text": "Age range: 18 months +"
+   },
+   "quote": "The Foxy Magnetic Stacker features 8 magnetic wooden pieces consisting of foxy, duck and a three piece tree.",
+   "note": "Magnetic fox, duck and three-piece tree; meets EN71 and AS/NZS ISO too, per the page.",
+   "products": [
+    {
+     "name": "Foxy Stacker Wooden Magnetic Toy by Tender Leaf Toys",
+     "url": "https://pacifierkids.com/products/foxy-stacker-wooden-magnetic-toy-by-tender-leaf-toys",
+     "price": "$22.99",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-19",
+   "photos": [
+    {
+     "key": "tender-leaf-toys-foxy-magnetic-stacker",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/TL8459-foxy-magnetic-stacker-1_1080x_06426015-803d-4e89-88c2-0f69cd21c11f.jpg?v=1621889620"
+    },
+    {
+     "key": "tender-leaf-toys-foxy-magnetic-stacker_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/TL8459-foxy-magnetic-stacker-2_1080x_6946e787-98f3-4471-99a1-2044ee8871a8.jpg?v=1621889620"
+    },
+    {
+     "key": "tender-leaf-toys-foxy-magnetic-stacker_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/photo_white_bg_ae7a584b-9614-49ce-b445-85f085c831b2.jpg?v=1745024192"
+    },
+    {
+     "key": "tender-leaf-toys-foxy-magnetic-stacker_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/TL8459-3_1024x1024_f7b65c5e-5a0b-4ef5-bda7-a7f20a9bf7e3.png?v=1745024192"
+    },
+    {
+     "key": "tender-leaf-toys-foxy-magnetic-stacker_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/TL8459-foxy-magnetic-stacker-4_1296x_7d7af6e9-104f-4075-ac41-edf2152d60c2.jpg?v=1745024179"
+    },
+    {
+     "key": "tender-leaf-toys-foxy-magnetic-stacker_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/TL8459-foxy-magnetic-stacker-5_1296x_e6cba384-8030-479d-9929-43abef33b4d3.jpg?v=1745024186"
+    }
+   ],
+   "img": "tender-leaf-toys-foxy-magnetic-stacker",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/products/TL8459-foxy-magnetic-stacker-1_1080x_06426015-803d-4e89-88c2-0f69cd21c11f.jpg?v=1621889620"
+  },
+  {
+   "uses": [
+    "FSC-certified board printed with soy inks"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "What the FSC-certified board is made of"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "unknown",
+    "color": "yes"
+   },
+   "unstated": {
+    "main": [
+     "What the FSC-certified board is made of"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "fsc"
+   ],
+   "id": "wee-gallery-wild-life-floor-puzzle",
+   "type": "puzzles",
+   "brand": "Wee Gallery",
+   "line": "Wild Life Floor Puzzle (24 pieces)",
+   "age": {
+    "min_months": 36,
+    "text": "Recommended ages 3+"
+   },
+   "quote": "Made with FSC Certified board and printed with nontoxic soy inks",
+   "note": "24 large pieces; 24 x 24 inches when complete.",
+   "products": [
+    {
+     "name": "Wild Life Floor Puzzle by Wee Gallery",
+     "url": "https://pacifierkids.com/products/wildlifefloorpuzzlebyweegallery",
+     "price": "$29.95",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-19",
+   "photos": [
+    {
+     "key": "wee-gallery-wild-life-floor-puzzle",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/kids-large-floor-puzzle-wildlife-animals-wee-gallery_1680x_24930ad9-ad1b-4c0c-9e64-1c0f9d453f30.jpg?v=1746070729"
+    },
+    {
+     "key": "wee-gallery-wild-life-floor-puzzle_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/large-kids-floor-puzzle-wild-life-animals-toddler-playtime-2_1512x_84d15aca-bc3d-4dd4-9044-c5106f10a8b9.jpg?v=1746070488"
+    },
+    {
+     "key": "wee-gallery-wild-life-floor-puzzle_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/kids-large-floor-puzzle-wildlife-animals-wee-gallery-3_1680x_2837f649-4626-4919-b91c-c88976410734.jpg?v=1746070488"
+    },
+    {
+     "key": "wee-gallery-wild-life-floor-puzzle_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/wee-gallery-large-kids-toddler-floor-puzzle-animals-1_1680x_27026d0c-6878-4e84-881d-293e2a70b137.jpg?v=1746070488"
+    },
+    {
+     "key": "wee-gallery-wild-life-floor-puzzle_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/wee-gallery-large-kids-toddler-floor-puzzle-animals-4_1680x_4071e66b-b4bd-454e-a383-9234b40256e7.jpg?v=1746070488"
+    },
+    {
+     "key": "wee-gallery-wild-life-floor-puzzle_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/wee-gallery-large-kids-toddler-floor-puzzle-animals-2_1680x_9b1dbbb1-9fb1-4f95-bff2-7ccc4e276edc.jpg?v=1746070488"
+    },
+    {
+     "key": "wee-gallery-wild-life-floor-puzzle_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/kids-large-floor-puzzle-wildlife-animals-wee-gallery-2_1680x_3cde0555-c947-4213-971e-60535276ce86.jpg?v=1746070488"
+    }
+   ],
+   "img": "wee-gallery-wild-life-floor-puzzle",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/kids-large-floor-puzzle-wildlife-animals-wee-gallery_1680x_24930ad9-ad1b-4c0c-9e64-1c0f9d453f30.jpg?v=1746070729"
+  },
+  {
+   "uses": [
+    "FSC-certified wood coloured with natural, eco-certified paints",
+    "Beeswax and botanical oil finish"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Whether the wood is solid or layered"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "yes",
+    "color": "yes",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Whether the wood is solid or layered"
+    ]
+   },
+   "contains": [],
+   "standards": [
+    "fsc"
+   ],
+   "id": "wooden-story-rainbow-ring-stacker",
+   "type": "stacking",
+   "brand": "Wooden Story",
+   "line": "Rainbow Wooden Ring Stacker",
+   "age": {
+    "min_months": 12,
+    "text": "AGE 1 years +"
+   },
+   "quote": "Made of selected wood that comes from FSC certified suppliers. Colored with all natural, eco-certified paints",
+   "note": "Handmade in Poland; largest ring 4.75 inches across. Backordered when read.",
+   "products": [
+    {
+     "name": "Wooden Story Rainbow Wooden Ring Stacker",
+     "url": "https://www.mysweetmuffin.com/products/rainbow-wooden-ring-stacker",
+     "price": "$52.00",
+     "store": "My Sweet Muffin",
+     "ships_from": "US",
+     "shipping": "Free standard shipping over $75; $7 flat rate under $75"
+    }
+   ],
+   "read": "2026-12-19",
+   "photos": [
+    {
+     "key": "wooden-story-rainbow-ring-stacker",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/twringstack_16214e2d-5507-4046-9a56-11dd4f4ec097.jpg?v=1609984970"
+    },
+    {
+     "key": "wooden-story-rainbow-ring-stacker_2",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/twringstack2_fe984942-d180-458f-acb9-f2c51fee8b47.jpg?v=1609984970"
+    },
+    {
+     "key": "wooden-story-rainbow-ring-stacker_3",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/twringstack1_e801ea2e-8fd8-4e7f-8198-ce057636ed6d.jpg?v=1609984970"
+    },
+    {
+     "key": "wooden-story-rainbow-ring-stacker_4",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/twringstack5.jpg?v=1609984970"
+    },
+    {
+     "key": "wooden-story-rainbow-ring-stacker_5",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/twringstack.jpg?v=1609984970"
+    },
+    {
+     "key": "wooden-story-rainbow-ring-stacker_6",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/twringstack2.jpg?v=1609984970"
+    },
+    {
+     "key": "wooden-story-rainbow-ring-stacker_7",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/twringstack1.jpg?v=1609984970"
+    },
+    {
+     "key": "wooden-story-rainbow-ring-stacker_8",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/twextra_201999ff-e5da-4573-a51d-a3c145dc12c2.jpg?v=1623421766"
+    }
+   ],
+   "img": "wooden-story-rainbow-ring-stacker",
+   "img_src": "https://cdn.shopify.com/s/files/1/0897/1230/products/twringstack_16214e2d-5507-4046-9a56-11dd4f4ec097.jpg?v=1609984970"
   }
  ]
 }
