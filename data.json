@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -76114,6 +76114,1086 @@
    ],
    "img": "wooden-story-rainbow-ring-stacker",
    "img_src": "https://cdn.shopify.com/s/files/1/0897/1230/products/twringstack_16214e2d-5507-4046-9a56-11dd4f4ec097.jpg?v=1609984970"
+  },
+  {
+   "id": "bibs-glow-pacifier",
+   "type": "pacifiers",
+   "brand": "BIBS",
+   "line": "Glow Pacifier, 2 pack (glow-in-the-dark handle)",
+   "uses": [
+    "Natural rubber latex nipple"
+   ],
+   "free": [
+    "BPA, PVC and phthalates"
+   ],
+   "unconfirmed": [
+    "Material of the shield (\"100% food-safe material\")",
+    "Material of the glow-in-the-dark handle",
+    "Plasticisers or other additives in the rubber",
+    "Pigments for the shield colours"
+   ],
+   "facts": {
+    "main": "unknown",
+    "rubber": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the shield (\"100% food-safe material\")",
+     "Material of the glow-in-the-dark handle"
+    ],
+    "rubber": [
+     "Plasticisers or other additives in the rubber"
+    ],
+    "color": [
+     "Pigments for the shield colours"
+    ]
+   },
+   "contains": [
+    "latex"
+   ],
+   "age": {
+    "min_months": 0,
+    "max_months": 18,
+    "text": "Size 1 (0-6M) Size 2 (6-18M)"
+   },
+   "quote": "This night version has a glow-in-the-dark handle.",
+   "note": "The round-nipple BIBS pacifier with a vented round shield and a handle that glows in the dark. Designed and manufactured in Denmark/EU (store page).",
+   "products": [
+    {
+     "name": "Glow Pacifier 2 Pack - Sage + Cloud By BIBS",
+     "url": "https://pacifierkids.com/products/bibs-glow-pacifier-2pk-sage-cloud",
+     "store": "Pacifier",
+     "price": "$17.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "outside": [],
+   "standards": [],
+   "read": "2026-12-20",
+   "photos": [
+    {
+     "key": "bibs-glow-pacifier",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/GUEST_b296a7df-7c6e-4332-9c17-ec60da848fd8.webp?v=1696618001"
+    },
+    {
+     "key": "bibs-glow-pacifier_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/GUEST_06f1f1d9-a8da-455a-9441-7c6fd60ba9c0.webp?v=1696618006"
+    },
+    {
+     "key": "bibs-glow-pacifier_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/GUEST_cf9e8717-0db0-488b-a6f7-97ac9fbe8e67.webp?v=1696618010"
+    },
+    {
+     "key": "bibs-glow-pacifier_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/GUEST_e61ad937-aa20-4e41-9c81-37f1fb9ab18c.webp?v=1696618016"
+    },
+    {
+     "key": "bibs-glow-pacifier_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/GUEST_a4252dcd-5f81-44a7-b14d-b1beb8bd59e4.webp?v=1696618020"
+    }
+   ],
+   "img": "bibs-glow-pacifier",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/GUEST_b296a7df-7c6e-4332-9c17-ec60da848fd8.webp?v=1696618001"
+  },
+  {
+   "id": "crocodile-creek-5-inch-playground-ball",
+   "type": "balls",
+   "brand": "Crocodile Creek",
+   "line": "5\" Playground Ball (Purple Unicorn)",
+   "uses": [
+    "Natural rubber (part of the ball's rubber blend)"
+   ],
+   "outside": [
+    "Synthetic rubber (blended with natural rubber)"
+   ],
+   "unconfirmed": [
+    "Inks of the unicorn print",
+    "Additives in the rubber",
+    "Valve"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "rubber": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Inks of the unicorn print"
+    ],
+    "rubber": [
+     "Additives in the rubber"
+    ]
+   },
+   "contains": [
+    "latex"
+   ],
+   "age": {
+    "min_months": 36,
+    "text": "For Ages 3 and up"
+   },
+   "quote": "Made of textured natural and synthetic rubber",
+   "note": "Inflatable 5 inch ball with a textured surface, shipped inflated. Made in China.",
+   "products": [
+    {
+     "name": "5\" Playground Ball - Purple Unicorn by Crocodile Creek",
+     "url": "https://pacifierkids.com/products/5-playground-ball-purple-unicorn-by-crocodile-creek",
+     "store": "Pacifier",
+     "price": "$12.99",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "free": [],
+   "standards": [],
+   "read": "2026-12-20",
+   "photos": [
+    {
+     "key": "crocodile-creek-5-inch-playground-ball",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-08-11T194307.775.jpg?v=1786448606"
+    },
+    {
+     "key": "crocodile-creek-5-inch-playground-ball_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/6b6682c51012fdac481e8707cb07b43214f20a986aa6b4b25d6b29b28621d673.jpg?v=1786448607"
+    }
+   ],
+   "img": "crocodile-creek-5-inch-playground-ball",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-08-11T194307.775.jpg?v=1786448606"
+  },
+  {
+   "id": "cybex-callisto-g-360-car-seat",
+   "type": "car-seats",
+   "brand": "Cybex",
+   "line": "Callisto G 360 Select Rotating All-in-One Convertible Car Seat",
+   "uses": [
+    "Reinforced steel frame"
+   ],
+   "free": [
+    "Fire retardant chemicals in the fabric"
+   ],
+   "unconfirmed": [
+    "Fibre of the seat cover fabric",
+    "Material of the shell",
+    "Fill of the infant insert",
+    "Harness straps and buckle"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "flame": "yes"
+   },
+   "unstated": {
+    "main": [
+     "Fibre of the seat cover fabric",
+     "Material of the shell"
+    ],
+    "parts": [
+     "Harness straps and buckle"
+    ]
+   },
+   "age": {
+    "min_months": 0,
+    "text": "Age Range: from newborn up to approx.10 years"
+   },
+   "quote": "GREENGUARD Gold Certified Fire Retardant Chemical Free Fabric",
+   "note": "All-in-one seat that rotates 360°, 4 to 65 lbs harnessed and up to 120 lbs as a booster, with an anti-rebound base.",
+   "products": [
+    {
+     "name": "Callisto G 360 Select Rotating All-in-One Convertible Car Seat by Cybex",
+     "url": "https://pacifierkids.com/products/callisto-g-360-select-rotating-all-in-one-convertible-car-seat-by-cybex",
+     "store": "Pacifier",
+     "price": "$649.95",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-20",
+   "photos": [
+    {
+     "key": "cybex-callisto-g-360-car-seat",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/cyb_25_us_y000_callistog360select_grey_boarding_toddlermode_198363f67126a570.jpg?v=1767013596"
+    },
+    {
+     "key": "cybex-callisto-g-360-car-seat_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/cyb_25_us_y090_callistog360select_grey_baby_recline_198369c4c3ce3970.jpg?v=1767013544"
+    },
+    {
+     "key": "cybex-callisto-g-360-car-seat_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/cyb_25_us_y270_callistog360select_grey_toddler_semi_recline_198369fa3a73c170.jpg?v=1767013544"
+    },
+    {
+     "key": "cybex-callisto-g-360-car-seat_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/cyb_25_us_y000_callistog360select_grey_babymode_19836494d3f33f70.jpg?v=1767013544"
+    },
+    {
+     "key": "cybex-callisto-g-360-car-seat_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/cyb_25_us_y000_callistog360select_grey_boostermode_198364e515cc4470.jpg?v=1767013544"
+    },
+    {
+     "key": "cybex-callisto-g-360-car-seat_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/cyb_25_us_y045_callistog360select_grey_toddlermode_1983650fa7a0d270.jpg?v=1767013544"
+    }
+   ],
+   "img": "cybex-callisto-g-360-car-seat",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/cyb_25_us_y000_callistog360select_grey_boarding_toddlermode_198363f67126a570.jpg?v=1767013596"
+  },
+  {
+   "id": "honeysticks-bath-crayons-super-jumbos",
+   "type": "art",
+   "brand": "Honeysticks",
+   "line": "Super Jumbo Bath Crayons (6 pack)",
+   "uses": [
+    "Natural waxes, including beeswax"
+   ],
+   "free": [
+    "Paraffin wax",
+    "Artificial fillers"
+   ],
+   "unconfirmed": [
+    "Which other natural waxes",
+    "What the colourants are made of"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "What the colourants are made of"
+    ]
+   },
+   "quote": "Made with natural waxes, including 100% pure beeswax",
+   "note": "Chunky bath crayons in a resealable canister that doubles as a sprinkler toy. Designed in New Zealand, made in China.",
+   "products": [
+    {
+     "name": "Honeysticks Super Jumbo Bath Crayons (6 pack)",
+     "url": "https://www.thenaturalbabyco.com/products/honeysticks-bath-crayons-super-jumbos-6pk",
+     "store": "The Natural Baby Co",
+     "price": "$19.95",
+     "ships_from": "US"
+    }
+   ],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-20",
+   "photos": [
+    {
+     "key": "honeysticks-bath-crayons-super-jumbos",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/a7e8d899886e071d63a6938bae6736ef3aee76f949d1aa41c2e06b72df0758bd.png?v=1794691031"
+    },
+    {
+     "key": "honeysticks-bath-crayons-super-jumbos_2",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/0e2b4cc184708f984fbc00b28dd0deefbb8784944e2381f714f29987a37168dd.jpg?v=1794707831"
+    },
+    {
+     "key": "honeysticks-bath-crayons-super-jumbos_3",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/81d4cd7e8be8ff66295bad5f18619c2d83368b884b198dccd88beb6ecfe34254.jpg?v=1794707831"
+    },
+    {
+     "key": "honeysticks-bath-crayons-super-jumbos_4",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/dc9c7fa9250f347b0070b576b61642bf2e6cd6dd60991c8e74c4f9ae8ae72053.jpg?v=1794707831"
+    }
+   ],
+   "img": "honeysticks-bath-crayons-super-jumbos",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/files/a7e8d899886e071d63a6938bae6736ef3aee76f949d1aa41c2e06b72df0758bd.png?v=1794691031"
+  },
+  {
+   "id": "kitpas-window-art-crayons",
+   "type": "art",
+   "brand": "Kitpas",
+   "line": "Window Crayons (12 rice bran wax sticks)",
+   "uses": [
+    "Rice bran wax"
+   ],
+   "free": [
+    "Lead and phthalates"
+   ],
+   "unconfirmed": [
+    "What the pigment is made of",
+    "What the emulsifiers are"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "What the pigment is made of"
+    ]
+   },
+   "age": {
+    "min_months": 36,
+    "text": "Not for children under 3 years."
+   },
+   "quote": "MATERIALS : Rice bran wax, non-toxic, lead-free, and phthalate-free Pigment, Emulsifiers",
+   "note": "Crayons that draw on windows, mirrors and paper and wipe off with water. Made in Japan.",
+   "products": [
+    {
+     "name": "Window Crayons - 12 Sticks",
+     "url": "https://www.bellalunatoys.com/products/kitpas-window-art-crayons-12-sticks",
+     "store": "Bella Luna Toys",
+     "price": "$21.99",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $99"
+    }
+   ],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-20",
+   "photos": [
+    {
+     "key": "kitpas-window-art-crayons",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/kitpas-art-crayons-medium-open.jpg?v=1663826275"
+    },
+    {
+     "key": "kitpas-window-art-crayons_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/Kitpas-art-crayons-medium.jpg?v=1663826278"
+    },
+    {
+     "key": "kitpas-window-art-crayons_3",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/Kitpas-Lifestyle.jpg?v=1663826277"
+    },
+    {
+     "key": "kitpas-window-art-crayons_4",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/Kitpas-lifestyle-11_f53ad64a-cf88-42fc-90a4-5c87a9b8a7a4.jpg?v=1663826286"
+    },
+    {
+     "key": "kitpas-window-art-crayons_5",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/Kitpas-lifestyle-12_ffb280db-0f03-4c8e-972d-16b16f81df90.jpg?v=1663826280"
+    },
+    {
+     "key": "kitpas-window-art-crayons_6",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/Kitpas-lifestyle-2_bcf44c3d-325c-468b-af76-cc691373d381.jpg?v=1663826284"
+    },
+    {
+     "key": "kitpas-window-art-crayons_7",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/Kitpas-lifestyle-6_e9c6f36a-5d6a-4500-a503-bc45e04290c9.jpg?v=1663826282"
+    }
+   ],
+   "img": "kitpas-window-art-crayons",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/products/kitpas-art-crayons-medium-open.jpg?v=1663826275"
+  },
+  {
+   "id": "konges-storma-boot",
+   "type": "shoes",
+   "brand": "Konges Sløjd",
+   "line": "Storma Boot (thermo winter boot)",
+   "outside": [
+    "100% polyester upper",
+    "Thermoplastic rubber sole"
+   ],
+   "unconfirmed": [
+    "Fibre of the teddy fleece lining",
+    "Material of the laminated water-repellent membrane",
+    "Removable thermo insoles",
+    "Elastic loop-and-toggle closure"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "finish": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Elastic loop-and-toggle closure"
+    ],
+    "finish": [
+     "Material of the laminated water-repellent membrane"
+    ]
+   },
+   "quote": "Upper: 100% Polyester Sole: Thermoplastic Rubber",
+   "note": "Winter boot lined with teddy fleece, with removable thermo insoles; EU sizes 23 to 31.",
+   "products": [
+    {
+     "name": "STORMA BOOT - dot nuit petite",
+     "url": "https://kongessloejd.com/en-us/products/ks105771-storma-boot-boots-dot-nuit-petite",
+     "store": "Konges Sløjd",
+     "price": "$102.00",
+     "ships_from": null,
+     "shipping": "free standard delivery for orders over $150"
+    }
+   ],
+   "uses": [],
+   "free": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-20",
+   "photos": [
+    {
+     "key": "konges-storma-boot",
+     "src": "https://kongessloejd.com/cdn/shop/files/PACK_KS105771_P30120_1_251013033051.jpg?v=1787555163&width=1920"
+    }
+   ],
+   "img": "konges-storma-boot",
+   "img_src": "https://kongessloejd.com/cdn/shop/files/PACK_KS105771_P30120_1_251013033051.jpg?v=1787555163&width=1920"
+  },
+  {
+   "id": "kushies-silibib",
+   "type": "bibs",
+   "brand": "Kushies",
+   "line": "Silibib (silicone bib with catch-all pocket)",
+   "uses": [
+    "100% food-grade silicone"
+   ],
+   "unconfirmed": [
+    "Pigments for the colours and prints",
+    "Silicone testing (no LFGB or French test named)"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments for the colours and prints"
+    ],
+    "silicone": [
+     "Silicone testing (no LFGB or French test named)"
+    ]
+   },
+   "quote": "100% food-grade silicone.",
+   "note": "Adjustable neckline and a catch-all pocket. Kushies' Canadian store, prices in CAD.",
+   "products": [
+    {
+     "name": "Silibib",
+     "url": "https://kushies.com/products/silibib-spot-sand",
+     "store": "Kushies",
+     "price": "$16.99 CAD",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-20",
+   "photos": [
+    {
+     "key": "kushies-silibib",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/B308_SPOT.jpg?v=1669753305"
+    },
+    {
+     "key": "kushies-silibib_2",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/B308_SPOT_LS.jpg?v=1669753472"
+    },
+    {
+     "key": "kushies-silibib_3",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/B308_SPOT_LS-2.jpg?v=1669753679"
+    }
+   ],
+   "img": "kushies-silibib",
+   "img_src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/B308_SPOT.jpg?v=1669753305"
+  },
+  {
+   "id": "kushies-silisippy-cup-with-straw",
+   "type": "cups",
+   "brand": "Kushies",
+   "line": "SiliSippy Cup with Straw, 4 oz",
+   "uses": [
+    "100% food-grade silicone cup"
+   ],
+   "free": [
+    "BPA, PVC and phthalates"
+   ],
+   "unconfirmed": [
+    "Material of the screw-on spill-proof lid",
+    "Material of the straw",
+    "Pigments for the colours",
+    "Silicone testing (no LFGB or French test named)"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the screw-on spill-proof lid",
+     "Material of the straw"
+    ],
+    "color": [
+     "Pigments for the colours"
+    ],
+    "silicone": [
+     "Silicone testing (no LFGB or French test named)"
+    ]
+   },
+   "quote": "Made with super soft 100% food-grade silicone",
+   "note": "A 4 oz (120 mL) toddler cup with matte handles, a straw and a screw-on lid. Kushies' Canadian store, prices in CAD.",
+   "products": [
+    {
+     "name": "SiliSippy Cup | with Straw",
+     "url": "https://kushies.com/products/silisippy-cup-with-straw-lilac",
+     "store": "Kushies",
+     "price": "$14.99 CAD",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-20",
+   "photos": [
+    {
+     "key": "kushies-silisippy-cup-with-straw",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/F127-LILAC.jpg?v=1671125178"
+    },
+    {
+     "key": "kushies-silisippy-cup-with-straw_2",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/F127-LILA-PKG.jpg?v=1671125178"
+    },
+    {
+     "key": "kushies-silisippy-cup-with-straw_3",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/sili-sippy-cup-pink-baby-girl_023c0b82-cabd-44be-b06c-19dfffa252e2.jpg?v=1671125178"
+    },
+    {
+     "key": "kushies-silisippy-cup-with-straw_4",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/sili-sippy-cup-sand-baby-boy_9d8fb32c-4069-42c3-a15d-3205ab9a3119.jpg?v=1671125178"
+    },
+    {
+     "key": "kushies-silisippy-cup-with-straw_5",
+     "src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/sili-sippy-cup-blue-feeding-group_58cebd4a-dd83-41b0-8989-0141e1389864.jpg?v=1671125178"
+    }
+   ],
+   "img": "kushies-silisippy-cup-with-straw",
+   "img_src": "https://cdn.shopify.com/s/files/1/0503/4908/0775/products/F127-LILAC.jpg?v=1671125178"
+  },
+  {
+   "id": "mobi-woblii-sensory-ball",
+   "type": "balls",
+   "brand": "Mobi Games",
+   "line": "WOBLII Sensory Ball",
+   "uses": [
+    "100% food-grade silicone"
+   ],
+   "free": [
+    "BPA and phthalates"
+   ],
+   "unconfirmed": [
+    "Pigments for the bright colours",
+    "Silicone testing (no LFGB or French test named)"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments for the bright colours"
+    ],
+    "silicone": [
+     "Silicone testing (no LFGB or French test named)"
+    ]
+   },
+   "age": {
+    "min_months": 3,
+    "text": "Ages 3 months+"
+   },
+   "quote": "Crafted from 100% food-grade silicone",
+   "note": "A wobbling ball with push-and-pull nubs and sensory textures. Made in China.",
+   "products": [
+    {
+     "name": "WOBLII Sensory Ball by Mobi Games",
+     "url": "https://pacifierkids.com/products/woblii-sensory-ball-by-mobi-games",
+     "store": "Pacifier",
+     "price": "$22.99",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-20",
+   "photos": [
+    {
+     "key": "mobi-woblii-sensory-ball",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_3_620509f1-3ba0-4c66-a463-aec1da861b92.jpg?v=1744124087"
+    },
+    {
+     "key": "mobi-woblii-sensory-ball_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitleddesign_12_cfc72623-9edf-44b6-b8ef-a63940be1d1c.png?v=1744124087"
+    },
+    {
+     "key": "mobi-woblii-sensory-ball_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitleddesign_14_1dcdb292-9a65-4d23-8f69-a6c36da4ff16.png?v=1744124087"
+    },
+    {
+     "key": "mobi-woblii-sensory-ball_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitleddesign_13_70b1a361-e8e5-4411-b475-75f22767b1c6.png?v=1744124087"
+    },
+    {
+     "key": "mobi-woblii-sensory-ball_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/WobliiImageWithhands.jpg?v=1744125292"
+    },
+    {
+     "key": "mobi-woblii-sensory-ball_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/SquareWobliiInfographic.jpg?v=1744125300"
+    }
+   ],
+   "img": "mobi-woblii-sensory-ball",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_3_620509f1-3ba0-4c66-a463-aec1da861b92.jpg?v=1744124087"
+  },
+  {
+   "id": "mon-ami-mother-goose-bib-set",
+   "type": "bibs",
+   "brand": "Mon Ami",
+   "line": "Mother Goose Bib Set (2 bibs)",
+   "uses": [
+    "Cotton muslin fronts",
+    "Cotton terry backs"
+   ],
+   "unconfirmed": [
+    "Snaps",
+    "Dyes and print of the goose pattern"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Snaps"
+    ],
+    "color": [
+     "Dyes and print of the goose pattern"
+    ]
+   },
+   "quote": "Cotton muslin fronts, cotton terry backs, and adjustable double snaps.",
+   "note": "Two 12 x 10 in bibs, one yellow and one white, with adjustable double snaps. The store says Mon Ami lists no age.",
+   "products": [
+    {
+     "name": "MON AMI Mother Goose Bib Set",
+     "url": "https://www.mytoywagon.com/products/mother-goose-bib-set",
+     "store": "My Toy Wagon",
+     "price": "$19.99",
+     "ships_from": "US",
+     "shipping": "$10.95, or free on orders $150+ (lower 48)"
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-20",
+   "photos": [
+    {
+     "key": "mon-ami-mother-goose-bib-set",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/BB1014.jpg?v=1760242649"
+    }
+   ],
+   "img": "mon-ami-mother-goose-bib-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/BB1014.jpg?v=1760242649"
+  },
+  {
+   "id": "naturepedic-breathable-waterproof-mattress-cover",
+   "type": "protectors",
+   "brand": "Naturepedic",
+   "line": "Breathable, Waterproof Mattress Cover (for the Naturepedic Organic Crib Mattress)",
+   "uses": [
+    "Organic cotton surface"
+   ],
+   "free": [
+    "Vinyl, PVC and polyurethane"
+   ],
+   "unconfirmed": [
+    "Material of the waterproof backing",
+    "Certificate for the organic cotton",
+    "Thread"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the waterproof backing"
+    ],
+    "parts": [
+     "Thread"
+    ]
+   },
+   "quote": "With an organic cotton surface, waterproof backing and machine washable convenience",
+   "note": "Replacement or extra cover for the Naturepedic Organic Crib Mattress; machine washable. The page calls it Greenguard Gold Certified.",
+   "products": [
+    {
+     "name": "Naturepedic Breathable, Waterproof Mattress Cover",
+     "url": "https://nestig.com/products/naturepedic-breathable-waterproof-mattress-cover",
+     "store": "Nestig",
+     "price": "$119",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "outside": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-20",
+   "photos": [
+    {
+     "key": "naturepedic-breathable-waterproof-mattress-cover",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Naturapedic_1R_web.jpg?v=1726855692"
+    }
+   ],
+   "img": "naturepedic-breathable-waterproof-mattress-cover",
+   "img_src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Naturapedic_1R_web.jpg?v=1726855692"
+  },
+  {
+   "id": "nestig-breathable-waterproof-mini-mattress-cover",
+   "type": "protectors",
+   "brand": "Nestig",
+   "line": "Breathable Waterproof Mini Mattress Cover, 20 x 27.5 in",
+   "free": [
+    "Fragrances"
+   ],
+   "outside": [
+    "100% polyester mesh jersey layer",
+    "Waterproof lining, 98% polyester and 2% polyurethane"
+   ],
+   "unconfirmed": [
+    "Flame retardants"
+   ],
+   "facts": {
+    "main": "no",
+    "flame": "unknown"
+   },
+   "unstated": {
+    "flame": [
+     "Flame retardants"
+    ]
+   },
+   "quote": "Breathable mesh jersey layer: 100% Polyester - Waterproof lining 2: 98% Polyester, 2% Polyurethane",
+   "note": "Two-layer cover made to fit Nestig mini crib and bassinet mattresses; single or set of 2.",
+   "products": [
+    {
+     "name": "Nestig Breathable Waterproof Mini Mattress Cover",
+     "url": "https://nestig.com/products/breathable-waterproof-mini-mattress-cover",
+     "store": "Nestig",
+     "price": "$49",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "uses": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-20",
+   "photos": [
+    {
+     "key": "nestig-breathable-waterproof-mini-mattress-cover",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/04_Breathable_Waterproof_Cover_3446fee9-ed25-4824-bc7e-e064b37dc470.jpg?v=1783347308"
+    },
+    {
+     "key": "nestig-breathable-waterproof-mini-mattress-cover_2",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/04_Breathable_Waterproof_Cover_Close_2.jpg?v=1783347308"
+    },
+    {
+     "key": "nestig-breathable-waterproof-mini-mattress-cover_3",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/04_Breathable_Waterproof_Cover_Macro.jpg?v=1783347308"
+    },
+    {
+     "key": "nestig-breathable-waterproof-mini-mattress-cover_4",
+     "src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/Dobrado4k.jpg?v=1784054854"
+    }
+   ],
+   "img": "nestig-breathable-waterproof-mini-mattress-cover",
+   "img_src": "https://cdn.shopify.com/s/files/1/0089/8357/6638/files/04_Breathable_Waterproof_Cover_3446fee9-ed25-4824-bc7e-e064b37dc470.jpg?v=1783347308"
+  },
+  {
+   "id": "nuna-triv-next-stroller",
+   "type": "strollers",
+   "brand": "Nuna",
+   "line": "TRIV next Stroller with Magnetic Buckle",
+   "uses": [
+    "Merino wool and TENCEL lyocell in the removable insert"
+   ],
+   "outside": [
+    "Leatherette accents on the pushbar"
+   ],
+   "unconfirmed": [
+    "Fibre of the all-season seat fabric and mesh",
+    "Frame material",
+    "Canopy fabric",
+    "Kind of rubber in the tires (natural or synthetic)",
+    "Water-repellent treatment of the canopy",
+    "Foam inside the tires",
+    "Flame retardants"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "no",
+    "flame": "unknown",
+    "finish": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Fibre of the all-season seat fabric and mesh",
+     "Frame material",
+     "Canopy fabric",
+     "Kind of rubber in the tires (natural or synthetic)"
+    ],
+    "finish": [
+     "Water-repellent treatment of the canopy"
+    ],
+    "flame": [
+     "Flame retardants"
+    ]
+   },
+   "quote": "Removable insert is lightweight and lightly textured with Merino wool and TENCEL* lyocell",
+   "note": "Compact-fold stroller with a reversible seat, all-wheel suspension and a ring adapter for Nuna PIPA car seats; up to 50 lbs. The store page calls it GREENGUARD Gold Certified.",
+   "products": [
+    {
+     "name": "TRIV Next Stroller with Magnetic Buckle by Nuna",
+     "url": "https://pacifierkids.com/products/nuna-triv-next-stroller-with-magnetic-buckle",
+     "store": "Pacifier",
+     "price": "$800.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "free": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-20",
+   "photos": [
+    {
+     "key": "nuna-triv-next-stroller",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2025-10-17T122001.152.jpg?v=1760674898"
+    },
+    {
+     "key": "nuna-triv-next-stroller_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/nuna_09052022_us_trivnext_citylife_7473_web_bca2.jpg?v=1760674898"
+    },
+    {
+     "key": "nuna-triv-next-stroller_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/nuna_09052022_us_trivnext_citylife_7685_web_2bc0.jpg?v=1760674898"
+    },
+    {
+     "key": "nuna-triv-next-stroller_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/nuna_09052022_us_trivnext_citylife_7937_web_93cb.jpg?v=1760674898"
+    },
+    {
+     "key": "nuna-triv-next-stroller_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/NunaxBMW_2408_TRIVnext_E30_DSF9802__1100x1100_web_b7bb.jpg?v=1760674898"
+    },
+    {
+     "key": "nuna-triv-next-stroller_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/nuna_09052022_us_trivnext_citylife_7306_web_cf9c.jpg?v=1760674898"
+    },
+    {
+     "key": "nuna-triv-next-stroller_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/NunaxBMW_2408_TRIVnext_E30_DSCF1185__1100x1100_web_a864.jpg?v=1760674898"
+    },
+    {
+     "key": "nuna-triv-next-stroller_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/NunaxBMW_2408_TRIVnext_E30_DSF9781__1100x1100_web_4187.jpg?v=1760674898"
+    },
+    {
+     "key": "nuna-triv-next-stroller_9",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/NunaxBMW_2408_TRIVnext_garage_DSF9885__1100x1100_web_e942.jpg?v=1760674898"
+    },
+    {
+     "key": "nuna-triv-next-stroller_10",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/nuna_trivnext_caviar_profile_fw_recline_3_canopy_fru_us_2_8x8_1100web_58e1.jpg?v=1760674898"
+    }
+   ],
+   "img": "nuna-triv-next-stroller",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2025-10-17T122001.152.jpg?v=1760674898"
+  },
+  {
+   "id": "uppababy-rove-convertible-car-seat",
+   "type": "car-seats",
+   "brand": "UPPAbaby",
+   "line": "Rove Convertible Car Seat",
+   "outside": [
+    "100% polyester coverings, inlay, strap covers and binding",
+    "100% polyester batting filling",
+    "100% polyurethane foam padding"
+   ],
+   "unconfirmed": [
+    "Material of the shell",
+    "Harness webbing and buckle",
+    "Flame retardants"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "flame": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Harness webbing and buckle"
+    ],
+    "flame": [
+     "Flame retardants"
+    ]
+   },
+   "age": {
+    "min_months": 12,
+    "text": "Suitable for approximately 1 to 6 years old or up to 49” tall."
+   },
+   "quote": "Filling is made of 100% polyester batting. Padding is made of 100% polyurethane foam.",
+   "note": "Rear-facing 14 to 50 lbs, forward-facing 30 to 65 lbs; FAA-certified and made in a Fair Trade Certified factory, per the page, which also calls it GREENGUARD Gold Certified. Expires 7 years after manufacture.",
+   "products": [
+    {
+     "name": "Rove Convertible Car Seat by UPPAbaby",
+     "url": "https://pacifierkids.com/products/rove-convertible-car-seat-by-uppababy",
+     "store": "Pacifier",
+     "price": "$499.99",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "uses": [],
+   "free": [],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-20",
+   "photos": [
+    {
+     "key": "uppababy-rove-convertible-car-seat",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2025-11-05T235444.271.jpg?v=1762358118"
+    },
+    {
+     "key": "uppababy-rove-convertible-car-seat_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/1103-ROV-CDY_1-4_Lifestyle.webp?v=1762358118"
+    },
+    {
+     "key": "uppababy-rove-convertible-car-seat_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/1103-ROV_1-7-1.webp?v=1762358118"
+    },
+    {
+     "key": "uppababy-rove-convertible-car-seat_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/1103-ROV-CDY_1-2.webp?v=1762358118"
+    },
+    {
+     "key": "uppababy-rove-convertible-car-seat_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/1103-ROV-CDY_1-5.webp?v=1762358118"
+    },
+    {
+     "key": "uppababy-rove-convertible-car-seat_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/1103-ROV-CDY_1-6.webp?v=1762358118"
+    },
+    {
+     "key": "uppababy-rove-convertible-car-seat_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/1103-ROV-CDY_1-8.webp?v=1762358118"
+    }
+   ],
+   "img": "uppababy-rove-convertible-car-seat",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2025-11-05T235444.271.jpg?v=1762358118"
+  },
+  {
+   "id": "wayb-pico-portable-car-seat",
+   "type": "car-seats",
+   "brand": "WAYB",
+   "line": "Pico Portable Car Seat (forward-facing travel seat)",
+   "uses": [
+    "Responsibly sourced wool pads (part of the AstroKnit blend) on a space-grade aluminum alloy frame"
+   ],
+   "free": [
+    "PU foam"
+   ],
+   "outside": [
+    "Polyester (blended with wool in the AstroKnit pads)",
+    "Polyester covering on the frame sections",
+    "Plastic components (few, parts not named)"
+   ],
+   "unconfirmed": [
+    "Harness webbing and buckle",
+    "Flame retardants",
+    "Treatment of the wool"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "flame": "unknown",
+    "wool": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Harness webbing and buckle"
+    ],
+    "flame": [
+     "Flame retardants"
+    ],
+    "wool": [
+     "Treatment of the wool"
+    ]
+   },
+   "age": {
+    "min_months": 24,
+    "text": "Recommended for ages 2+."
+   },
+   "quote": "the Pico car seat uses minimal plastic components and no PU foam.",
+   "note": "An 8 lb forward-facing travel seat for 22 to 50 lbs and 30 to 45 inches, FAA approved per the page. Care: wash with a wool detergent, per the page.",
+   "products": [
+    {
+     "name": "Pico Portable Car Seat by WAYB",
+     "url": "https://pacifierkids.com/products/pico-portable-car-seat-by-wayb",
+     "store": "Pacifier",
+     "price": "$499.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "contains": [],
+   "standards": [],
+   "read": "2026-12-20",
+   "photos": [
+    {
+     "key": "wayb-pico-portable-car-seat",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-02-11T100227.415.jpg?v=1770775872"
+    },
+    {
+     "key": "wayb-pico-portable-car-seat_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/earth-extra-1.jpg?v=1770775872"
+    },
+    {
+     "key": "wayb-pico-portable-car-seat_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/pico-jet-2.jpg?v=1770812915"
+    },
+    {
+     "key": "wayb-pico-portable-car-seat_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/pico-jet-3.jpg?v=1770812915"
+    },
+    {
+     "key": "wayb-pico-portable-car-seat_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/pico-jet-4.jpg?v=1770812915"
+    },
+    {
+     "key": "wayb-pico-portable-car-seat_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/pico-jet-5.jpg?v=1770812915"
+    },
+    {
+     "key": "wayb-pico-portable-car-seat_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/jet-extra-2.jpg?v=1770775872"
+    },
+    {
+     "key": "wayb-pico-portable-car-seat_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/jet-extra-1.jpg?v=1770775872"
+    },
+    {
+     "key": "wayb-pico-portable-car-seat_9",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/earth-extra-2.jpg?v=1770775872"
+    },
+    {
+     "key": "wayb-pico-portable-car-seat_10",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/ms-extra-2.jpg?v=1770775872"
+    }
+   ],
+   "img": "wayb-pico-portable-car-seat",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-02-11T100227.415.jpg?v=1770775872"
   }
  ]
 }

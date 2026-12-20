@@ -19536,7 +19536,8 @@
    "type": "freezer-trays",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate of the listed Souper Cubes 2 Tablespoon tray"
   },
   {
    "url": "https://www.soupercubes.com/products/two-cup-food-freezer-tray",
@@ -214051,7 +214052,8 @@
    "type": "art",
    "source": "watchlist",
    "first_seen": "2026-11-19",
-   "status": "new"
+   "status": "listed",
+   "listing": "honeysticks-bath-crayons-super-jumbos"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/2-3years-plan-toys-oval-xylophone",
