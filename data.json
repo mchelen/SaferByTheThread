@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -77194,6 +77194,960 @@
    ],
    "img": "wayb-pico-portable-car-seat",
    "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-02-11T100227.415.jpg?v=1770775872"
+  },
+  {
+   "contains": [
+    "latex"
+   ],
+   "standards": [],
+   "free": [],
+   "outside": [],
+   "uses": [
+    "Natural rubber upper",
+    "Wool lining",
+    "Removable wool soles"
+   ],
+   "unconfirmed": [
+    "Whether the sole rubber is natural or synthetic",
+    "Rubber additives",
+    "Treatment of the wool",
+    "Glue"
+   ],
+   "unstated": {
+    "main": [
+     "Whether the sole rubber is natural or synthetic"
+    ],
+    "rubber": [
+     "Whether the sole rubber is natural or synthetic",
+     "Rubber additives"
+    ],
+    "wool": [
+     "Treatment of the wool"
+    ],
+    "parts": [
+     "Glue"
+    ]
+   },
+   "id": "bundgaard-rain-warm-boots",
+   "type": "rain-boots",
+   "brand": "Bundgaard",
+   "line": "Rain Warm Boots",
+   "facts": {
+    "main": "unknown",
+    "rubber": "unknown",
+    "wool": "unknown",
+    "parts": "unknown"
+   },
+   "quote": "Crafted from soft natural rubber and lined with warm wool",
+   "note": "Wool-lined barefoot-style rain boots for cold, wet weather, with a wide fit. Designed in Denmark, made in China.",
+   "products": [
+    {
+     "name": "Bundgaard Rain Warm Boots",
+     "url": "https://pedterra.com/products/bundgaard-rain-warm-boots",
+     "store": "PedTerra",
+     "price": "$94.00",
+     "ships_from": "US",
+     "shipping": "Free standard shipping on all domestic orders"
+    }
+   ],
+   "read": "2026-12-21",
+   "photos": [
+    {
+     "key": "bundgaard-rain-warm-boots",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/28_e9488826-820d-4f00-8e68-c1ee01589780.png?v=1759432779"
+    },
+    {
+     "key": "bundgaard-rain-warm-boots_2",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/27_93ef31bd-5b3c-4a86-bf30-10a90d1593ab.png?v=1759432779"
+    },
+    {
+     "key": "bundgaard-rain-warm-boots_3",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/26_37f528f1-1347-4fc2-b488-b7829dfdfb3e.png?v=1759432779"
+    },
+    {
+     "key": "bundgaard-rain-warm-boots_4",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/20_2.png?v=1759432779"
+    },
+    {
+     "key": "bundgaard-rain-warm-boots_5",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/29_c2725587-842e-4d62-84d6-76e9853cee0c.png?v=1795055000"
+    },
+    {
+     "key": "bundgaard-rain-warm-boots_6",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/31_d2ae0af1-72aa-41d4-b86e-174b70e646a6.png?v=1795055000"
+    },
+    {
+     "key": "bundgaard-rain-warm-boots_7",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/30_c7d37bd0-c6b6-404b-879f-974ec49cd692.png?v=1795055000"
+    },
+    {
+     "key": "bundgaard-rain-warm-boots_8",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/Size_Charts_ca5dc180-81de-4fe5-ab09-1f767281e33f.png?v=1759601758"
+    }
+   ],
+   "img": "bundgaard-rain-warm-boots",
+   "img_src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/28_e9488826-820d-4f00-8e68-c1ee01589780.png?v=1759432779"
+  },
+  {
+   "contains": [],
+   "standards": [],
+   "free": [],
+   "outside": [
+    "TSCA-compliant MDF"
+   ],
+   "uses": [
+    "Solid rubberwood legs"
+   ],
+   "unconfirmed": [
+    "Glue and resin in the MDF",
+    "Material of the two removable rails",
+    "Ingredients of the finish (“baby-safe”, not named)",
+    "Hardware"
+   ],
+   "unstated": {
+    "main": [
+     "Glue and resin in the MDF",
+     "Material of the two removable rails"
+    ],
+    "color": [
+     "Ingredients of the finish (“baby-safe”, not named)"
+    ],
+    "parts": [
+     "Hardware"
+    ]
+   },
+   "id": "dadada-muse-toddler-bed",
+   "type": "toddler-beds",
+   "brand": "dadada",
+   "line": "Muse Toddler Bed",
+   "facts": {
+    "main": "unknown",
+    "wood": "no",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "quote": "Eco-friendly solid rubberwood legs Fits standard crib mattress Includes two removable rails Holds up to 50 lbs. Made from TSCA-compliant MDF, baby-safe finish",
+   "note": "Toddler bed for a standard crib mattress, 55.15 x 31.26 x 17.95 in assembled, with two removable rails; holds up to 50 lb. Made in China; the store asks to allow up to 6 weeks for delivery.",
+   "products": [
+    {
+     "name": "dadada Muse Toddler Bed",
+     "url": "https://enlightenedbaby.com/products/dadada-muse-toddler-bed",
+     "store": "Enlightened Baby",
+     "price": "$199.00",
+     "ships_from": null,
+     "shipping": null
+    }
+   ],
+   "read": "2026-12-21",
+   "photos": [
+    {
+     "key": "dadada-muse-toddler-bed",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/1164659f-5ddc-41d4-9c9f-f5306077ea68.png?v=1730854513"
+    },
+    {
+     "key": "dadada-muse-toddler-bed_2",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/muse-dadada-3-1000x1000-1.jpg?v=1730854513"
+    },
+    {
+     "key": "dadada-muse-toddler-bed_3",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/muse-dadada-5-1000x1000-1.jpg?v=1730854513"
+    },
+    {
+     "key": "dadada-muse-toddler-bed_4",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/muse-dadada-8-1000x1000-1.jpg?v=1730854513"
+    }
+   ],
+   "img": "dadada-muse-toddler-bed",
+   "img_src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/1164659f-5ddc-41d4-9c9f-f5306077ea68.png?v=1730854513"
+  },
+  {
+   "contains": [],
+   "standards": [],
+   "free": [],
+   "outside": [
+    "PVC upper",
+    "Synthetic textile removable insole",
+    "Synthetic textile lining"
+   ],
+   "uses": [],
+   "unconfirmed": [
+    "Rubber sole (natural or synthetic rubber not stated)",
+    "Plasticisers in the PVC",
+    "Dyes"
+   ],
+   "unstated": {
+    "rubber": [
+     "Rubber sole (natural or synthetic rubber not stated)",
+     "Plasticisers in the PVC"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "id": "igor-yogi-rainboots",
+   "type": "rain-boots",
+   "brand": "Igor",
+   "line": "Yogi Rainboots",
+   "facts": {
+    "main": "no",
+    "rubber": "unknown",
+    "color": "unknown"
+   },
+   "quote": "UPPER MATERIALS PVC Rubber INSOLE MATERIALS Removable Synthetic Textile LINING MATERIALS Sythetic textile SOLE MATERIALS Rubber Sole",
+   "note": "Barefoot-style rain boots with a matte finish, zero drop and a wide toe box; made in Spain, per the page.",
+   "products": [
+    {
+     "name": "Igor Yogi Rainboots",
+     "url": "https://pedterra.com/products/igor-yogi-rainboots-1",
+     "store": "PedTerra",
+     "price": "$69.00",
+     "ships_from": "US",
+     "shipping": "Free standard shipping on all domestic orders"
+    }
+   ],
+   "read": "2026-12-21",
+   "photos": [
+    {
+     "key": "igor-yogi-rainboots",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/11_f08eb66c-19f5-4b32-a6fe-e6217736b79d.png?v=1705090019"
+    },
+    {
+     "key": "igor-yogi-rainboots_2",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/10_ef2da39d-deca-477d-8cde-35b657830956.png?v=1705090019"
+    },
+    {
+     "key": "igor-yogi-rainboots_3",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/12_4733a564-1627-438c-a3d8-3c9042772ffc.png?v=1705090019"
+    },
+    {
+     "key": "igor-yogi-rainboots_4",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/13_f23a73ba-a26d-42c9-abfa-3c12e7a9ccad.png?v=1705090019"
+    },
+    {
+     "key": "igor-yogi-rainboots_5",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/3_818a4e91-5fd0-47d9-8e70-918eaf633abb.png?v=1705090019"
+    },
+    {
+     "key": "igor-yogi-rainboots_6",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/4_5f302600-e37d-4c41-b9ce-cc052d4f01b6.png?v=1705090019"
+    },
+    {
+     "key": "igor-yogi-rainboots_7",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/5_a06fbbb7-2776-41f6-aa3b-b53fa7afb91a.png?v=1705090019"
+    },
+    {
+     "key": "igor-yogi-rainboots_8",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/9_133776a8-88aa-4bad-8305-b1b67ff0f796.png?v=1705089581"
+    },
+    {
+     "key": "igor-yogi-rainboots_9",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/W10291-013_3.jpg?v=1711052866"
+    },
+    {
+     "key": "igor-yogi-rainboots_10",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/W10291-013_4.jpg?v=1711052867"
+    }
+   ],
+   "img": "igor-yogi-rainboots",
+   "img_src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/11_f08eb66c-19f5-4b32-a6fe-e6217736b79d.png?v=1705090019"
+  },
+  {
+   "contains": [],
+   "standards": [],
+   "free": [
+    "Phthalates in the upper",
+    "Latex"
+   ],
+   "outside": [
+    "Synthetic rubber upper",
+    "Synthetic GROUND-CTRL Rubber outsole"
+   ],
+   "uses": [],
+   "unconfirmed": [
+    "Lining",
+    "Insole",
+    "Decorative side buckle",
+    "Dyes"
+   ],
+   "unstated": {
+    "parts": [
+     "Decorative side buckle"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "id": "kamik-raindrops-kids-rain-boots",
+   "type": "rain-boots",
+   "brand": "Kamik",
+   "line": "Raindrops Rain Boots (Kids)",
+   "facts": {
+    "main": "no",
+    "rubber": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "quote": "100% waterproof phthalate-free synthetic rubber rainboot.",
+   "note": "Made in Canada, with a decorative side buckle and a reflective binding. Kids’ sizes 11 to 6. The page showed Canadian shipping terms when read.",
+   "products": [
+    {
+     "name": "Raindrops - Rain Boots - Kids",
+     "url": "https://www.kamik.com/products/raindrops",
+     "store": "Kamik",
+     "price": "$47.99 (was $59.99)",
+     "ships_from": null,
+     "shipping": "Page showed Canadian terms: free over $129.99"
+    }
+   ],
+   "read": "2026-12-21",
+   "photos": [
+    {
+     "key": "kamik-raindrops-kids-rain-boots",
+     "src": "https://cdn.shopify.com/s/files/1/0281/2156/3273/files/K_RAINDROPS_CHA-03.jpg?v=1766504851"
+    },
+    {
+     "key": "kamik-raindrops-kids-rain-boots_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/2156/3273/files/K_RAINDROPS_CHA-25.jpg?v=1766504851"
+    },
+    {
+     "key": "kamik-raindrops-kids-rain-boots_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/2156/3273/files/K_RAINDROPS_CHA-13.jpg?v=1766504851"
+    },
+    {
+     "key": "kamik-raindrops-kids-rain-boots_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/2156/3273/files/K_RAINDROPS_CHA-26.jpg?v=1766504851"
+    },
+    {
+     "key": "kamik-raindrops-kids-rain-boots_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/2156/3273/files/K_RAINDROPS_NTE-04.jpg?v=1766504851"
+    },
+    {
+     "key": "kamik-raindrops-kids-rain-boots_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/2156/3273/files/K_RAINDROPS_NTE-03_4ae134f5-f140-465e-b79b-1d9250734ec6.jpg?v=1766504851"
+    },
+    {
+     "key": "kamik-raindrops-kids-rain-boots_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/2156/3273/files/K_RAINDROPS_NTE-08.jpg?v=1766504851"
+    },
+    {
+     "key": "kamik-raindrops-kids-rain-boots_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/2156/3273/files/K_RAINDROPS_NTE-01.jpg?v=1766504851"
+    },
+    {
+     "key": "kamik-raindrops-kids-rain-boots_9",
+     "src": "https://cdn.shopify.com/s/files/1/0281/2156/3273/files/K_RAINDROPS_NTE-09.jpg?v=1766504851"
+    },
+    {
+     "key": "kamik-raindrops-kids-rain-boots_10",
+     "src": "https://cdn.shopify.com/s/files/1/0281/2156/3273/files/K_RAINDROPS_NTE-07.jpg?v=1766504851"
+    }
+   ],
+   "img": "kamik-raindrops-kids-rain-boots",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/2156/3273/files/K_RAINDROPS_CHA-03.jpg?v=1766504851"
+  },
+  {
+   "contains": [],
+   "standards": [],
+   "free": [],
+   "outside": [],
+   "uses": [],
+   "unconfirmed": [
+    "Rubber upper and anti-slip rubber sole (natural or synthetic rubber not stated)",
+    "Fibre of the textile insole",
+    "Fibre of the textile lining",
+    "Plasticisers in the rubber",
+    "Dyes in the prints"
+   ],
+   "unstated": {
+    "main": [
+     "Rubber upper and anti-slip rubber sole (natural or synthetic rubber not stated)",
+     "Fibre of the textile insole",
+     "Fibre of the textile lining"
+    ],
+    "rubber": [
+     "Rubber upper and anti-slip rubber sole (natural or synthetic rubber not stated)",
+     "Plasticisers in the rubber"
+    ],
+    "color": [
+     "Dyes in the prints"
+    ]
+   },
+   "id": "koel-wellie-boots",
+   "type": "rain-boots",
+   "brand": "Koel",
+   "line": "Wellie Boots (kids)",
+   "facts": {
+    "main": "unknown",
+    "rubber": "unknown",
+    "color": "unknown"
+   },
+   "quote": "UPPER MATERIALS 100% Rubber INSOLE MATERIALS Textile LINING MATERIALS Textile SOLE MATERIALS Anti-Slip Rubber",
+   "note": "Barefoot-style printed rain boots with a wide toe box and zero drop, in toddler to big-kid sizes. PedTerra tags them vegan.",
+   "products": [
+    {
+     "name": "Koel Wellie Boots",
+     "url": "https://pedterra.com/products/koel-wellie-print-boots",
+     "store": "PedTerra",
+     "price": "$75.00",
+     "ships_from": "US",
+     "shipping": "Free standard shipping on all domestic orders"
+    }
+   ],
+   "read": "2026-12-21",
+   "photos": [
+    {
+     "key": "koel-wellie-boots",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/products/21M001.70E.700.1.webp?v=1742585967"
+    },
+    {
+     "key": "koel-wellie-boots_2",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/52_a095140e-25d2-4458-9a56-fc22a7f3d5dd.png?v=1742585967"
+    },
+    {
+     "key": "koel-wellie-boots_3",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/products/21M001.70E.700.2.webp?v=1742585967"
+    },
+    {
+     "key": "koel-wellie-boots_4",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/products/21M001.70E.700.3.webp?v=1742585967"
+    },
+    {
+     "key": "koel-wellie-boots_5",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/51_83dfb6de-e384-46bd-b8c1-0d40e29fcc13.png?v=1742585967"
+    },
+    {
+     "key": "koel-wellie-boots_6",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/48_2cad0c31-bc57-44cb-8ef2-32a4e20a6e81.png?v=1742585967"
+    },
+    {
+     "key": "koel-wellie-boots_7",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/49_b315386e-2a7a-4cda-b360-c58dd12e4861.png?v=1742585967"
+    },
+    {
+     "key": "koel-wellie-boots_8",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/products/21M001.70E.110.1.webp?v=1742585967"
+    },
+    {
+     "key": "koel-wellie-boots_9",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/products/21M001.70E.110.3.webp?v=1742585967"
+    },
+    {
+     "key": "koel-wellie-boots_10",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/63_50af0607-703f-49c5-867c-5e87d7aa86f0.png?v=1742585967"
+    }
+   ],
+   "img": "koel-wellie-boots",
+   "img_src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/products/21M001.70E.700.1.webp?v=1742585967"
+  },
+  {
+   "contains": [],
+   "standards": [],
+   "free": [],
+   "outside": [],
+   "uses": [
+    "Silicone tray in a steel frame"
+   ],
+   "unconfirmed": [
+    "Material of the lid",
+    "Pigments",
+    "Silicone grade or testing standard"
+   ],
+   "unstated": {
+    "accessory": [
+     "Material of the lid"
+    ],
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone grade or testing standard"
+    ]
+   },
+   "id": "moss-and-fawn-ice-cube-tray",
+   "type": "freezer-trays",
+   "brand": "Moss & Fawn",
+   "line": "Ice Cube Tray (for the Forage Feeder)",
+   "facts": {
+    "main": "yes",
+    "accessory": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "quote": "Use non-stick silicone for easy release and simple cleaning.• Rely on a sturdy steel frame to prevent spills during handling.• Use a snug lid to keep contents fresh and protected.",
+   "note": "Lidded tray whose cubes are sized for small feeder openings, for breast milk, formula, broth, purees or yogurt; six colours.",
+   "products": [
+    {
+     "name": "Ice Cube Tray",
+     "url": "https://easytot.com/products/ice-cube-tray",
+     "store": "EasyTot",
+     "price": "$22.00",
+     "ships_from": null,
+     "shipping": "$10 shipping credit on $100+"
+    }
+   ],
+   "read": "2026-12-21",
+   "photos": [
+    {
+     "key": "moss-and-fawn-ice-cube-tray",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/ice_tray_packaging_DEW_amazon_v3_c8e67ac5-078b-459a-9e51-27a2ef9386b3.png?v=1796672843"
+    },
+    {
+     "key": "moss-and-fawn-ice-cube-tray_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/ice_cube_2_90fe3228-a50a-4055-9494-92b6c7991ea1.png?v=1796672844"
+    },
+    {
+     "key": "moss-and-fawn-ice-cube-tray_3",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/ice_cube_41d457f3-9943-49ab-9023-34aa12f15cc9.png?v=1796672844"
+    },
+    {
+     "key": "moss-and-fawn-ice-cube-tray_4",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/square_DSCF4981_websize-_fixed_color.jpg?v=1796672844"
+    },
+    {
+     "key": "moss-and-fawn-ice-cube-tray_5",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/baby_first_bites_infographic_611cf95c-c975-4f3f-b9b0-a802a9af6457.jpg?v=1796672844"
+    },
+    {
+     "key": "moss-and-fawn-ice-cube-tray_6",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/Silicon_Freeze_Tray-2_green-_fixed_color.jpg?v=1796672844"
+    },
+    {
+     "key": "moss-and-fawn-ice-cube-tray_7",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/ice_cube_terracotta_4.jpg?v=1796672844"
+    },
+    {
+     "key": "moss-and-fawn-ice-cube-tray_8",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/photo_ice_tray_ECRU_1.jpg?v=1796672844"
+    },
+    {
+     "key": "moss-and-fawn-ice-cube-tray_9",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/text_product_photo_2_1e19e441-174d-4349-a338-7d52b5772096.jpg?v=1796672843"
+    }
+   ],
+   "img": "moss-and-fawn-ice-cube-tray",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/ice_tray_packaging_DEW_amazon_v3_c8e67ac5-078b-459a-9e51-27a2ef9386b3.png?v=1796672843"
+  },
+  {
+   "contains": [],
+   "standards": [],
+   "free": [],
+   "outside": [
+    "Baltic birch plywood"
+   ],
+   "uses": [],
+   "unconfirmed": [
+    "Glue and resin in the plywood",
+    "Ingredients of the water-based finishes (“non-toxic”, not named)"
+   ],
+   "unstated": {
+    "main": [
+     "Glue and resin in the plywood"
+    ],
+    "color": [
+     "Ingredients of the water-based finishes (“non-toxic”, not named)"
+    ]
+   },
+   "id": "oeuf-bear-play-chairs",
+   "type": "furniture",
+   "brand": "Oeuf",
+   "line": "Bear Play Chairs (Set of 2), Birch",
+   "facts": {
+    "main": "unknown",
+    "wood": "no",
+    "color": "unknown"
+   },
+   "age": {
+    "min_months": 24,
+    "text": "Low seat for children from age 2 to 6"
+   },
+   "quote": "Made of Baltic birch plywood Finishes are non-toxic, water-based and free of VOC health hazards",
+   "note": "Bent plywood chairs with bear ears, sold in sets of two, sized for the Oeuf Play Table. Produced in Europe.",
+   "products": [
+    {
+     "name": "Bear Play Chairs (Set of 2) - Birch by Oeuf",
+     "url": "https://pacifierkids.com/products/bear-play-chairs-set-of-2-birch-by-oeuf",
+     "store": "Pacifier",
+     "price": "$340.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-21",
+   "photos": [
+    {
+     "key": "oeuf-bear-play-chairs",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitleddesign_2_f33e1053-4985-4868-b1d7-50e0d25ed345.png?v=1720401772"
+    },
+    {
+     "key": "oeuf-bear-play-chairs_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_4_76f2e099-9164-40d3-8e75-95dc9f75b104.png?v=1720401897"
+    },
+    {
+     "key": "oeuf-bear-play-chairs_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_5_d50d7b64-8015-4232-a26c-7892618de56e.png?v=1720401898"
+    },
+    {
+     "key": "oeuf-bear-play-chairs_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_3_1d4b9250-e3e8-4fd9-95ac-4cfb377ab00c.png?v=1720401899"
+    },
+    {
+     "key": "oeuf-bear-play-chairs_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitled_design_6_9bb59cb0-3b36-43be-b1ef-d0e1fe9ceb6e.png?v=1720401895"
+    }
+   ],
+   "img": "oeuf-bear-play-chairs",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Untitleddesign_2_f33e1053-4985-4868-b1d7-50e0d25ed345.png?v=1720401772"
+  },
+  {
+   "contains": [],
+   "standards": [
+    "us-toy"
+   ],
+   "free": [],
+   "outside": [],
+   "uses": [
+    "Rubberwood"
+   ],
+   "unconfirmed": [
+    "Construction of the rubberwood (solid or layered, not stated)",
+    "Ingredients of the water-based color",
+    "Chalkboard coating on the top",
+    "Material of the lift-out storage bowl"
+   ],
+   "unstated": {
+    "wood": [
+     "Construction of the rubberwood (solid or layered, not stated)"
+    ],
+    "color": [
+     "Ingredients of the water-based color",
+     "Chalkboard coating on the top"
+    ],
+    "parts": [
+     "Material of the lift-out storage bowl"
+    ]
+   },
+   "id": "plantoys-round-table",
+   "type": "furniture",
+   "brand": "PlanToys",
+   "line": "Round Table",
+   "facts": {
+    "main": "yes",
+    "wood": "unknown",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "age": {
+    "min_months": 36,
+    "text": "From age three and up"
+   },
+   "quote": "Material Rubberwood, water-based color",
+   "note": "Round toddler table, 21.9 x 21.9 x 11.8 in, with a top that takes chalk and a storage bowl in the middle that lifts out. Made in Thailand. The store lists ASTM F963 and EN 71 testing.",
+   "products": [
+    {
+     "name": "Plan Toys Round Table",
+     "url": "https://mytoywagon.com/products/plan-toys-round-table",
+     "store": "My Toy Wagon",
+     "price": "$107.99",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders $150+, lower 48 only"
+    }
+   ],
+   "read": "2026-12-21",
+   "photos": [
+    {
+     "key": "plantoys-round-table",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/8605_-_Packshot_-_01.jpg?v=1714614820"
+    },
+    {
+     "key": "plantoys-round-table_2",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/8605_-_Packshot_-_02.jpg?v=1714614821"
+    },
+    {
+     "key": "plantoys-round-table_3",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/8605_-_Packshot_-_04.jpg?v=1714614820"
+    },
+    {
+     "key": "plantoys-round-table_4",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/8605_-_Packshot_-_05.jpg?v=1714614821"
+    },
+    {
+     "key": "plantoys-round-table_5",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/8605_-_Lifestyle_-_01.jpg?v=1714614821"
+    },
+    {
+     "key": "plantoys-round-table_6",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/8605_-_info_PlanWood.jpg?v=1714614821"
+    }
+   ],
+   "img": "plantoys-round-table",
+   "img_src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/8605_-_Packshot_-_01.jpg?v=1714614820"
+  },
+  {
+   "contains": [],
+   "standards": [],
+   "free": [],
+   "outside": [],
+   "uses": [
+    "Handwoven natural rattan"
+   ],
+   "unconfirmed": [
+    "Ingredients of the water-based finish"
+   ],
+   "unstated": {
+    "color": [
+     "Ingredients of the water-based finish"
+    ]
+   },
+   "id": "poppie-bow-chair",
+   "type": "furniture",
+   "brand": "Poppie Toys",
+   "line": "Poppie Bow Chair (ages 2 to 7)",
+   "facts": {
+    "main": "yes",
+    "color": "unknown"
+   },
+   "age": {
+    "min_months": 24,
+    "text": "Recommended age: 2 to 7 years."
+   },
+   "quote": "Handwoven natural rattan with a water-based finish.",
+   "note": "Rattan bow-back chair in a size for ages 2 to 7; a Big Bow size for older children and adults is sold on the same page.",
+   "products": [
+    {
+     "name": "Poppie Bow Chair",
+     "url": "https://mytoywagon.com/products/poppie-bow-chair",
+     "store": "My Toy Wagon",
+     "price": "$169.00 (one chair); $338.00 (set of 2)",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders $150+, lower 48 only"
+    }
+   ],
+   "read": "2026-12-21",
+   "photos": [
+    {
+     "key": "poppie-bow-chair",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/1813PoppieBowChairProduct9.jpg?v=1714840319"
+    },
+    {
+     "key": "poppie-bow-chair_2",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/poppie_toys_1606503831_2451854302776465690_6977751193.jpg?v=1714844692"
+    },
+    {
+     "key": "poppie-bow-chair_3",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/1813PoppieBowChairProduct1.jpg?v=1714844692"
+    },
+    {
+     "key": "poppie-bow-chair_4",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/1813PoppieBowChairProduct3.jpg?v=1714844692"
+    },
+    {
+     "key": "poppie-bow-chair_5",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/1813PoppieBowChairDouble.jpg?v=1714844692"
+    },
+    {
+     "key": "poppie-bow-chair_6",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/bigbow_sRGB.jpg?v=1714844692"
+    }
+   ],
+   "img": "poppie-bow-chair",
+   "img_src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/1813PoppieBowChairProduct9.jpg?v=1714840319"
+  },
+  {
+   "contains": [],
+   "standards": [],
+   "free": [],
+   "outside": [],
+   "uses": [
+    "Rubberwood"
+   ],
+   "unconfirmed": [
+    "Construction of the rubberwood (solid or layered, not stated)",
+    "Ingredients of the water-based paints (“nontoxic”, not named)"
+   ],
+   "unstated": {
+    "wood": [
+     "Construction of the rubberwood (solid or layered, not stated)"
+    ],
+    "color": [
+     "Ingredients of the water-based paints (“nontoxic”, not named)"
+    ]
+   },
+   "id": "tender-leaf-toys-forest-fox-chair",
+   "type": "furniture",
+   "brand": "Tender Leaf Toys",
+   "line": "Wooden Forest Fox Chair",
+   "facts": {
+    "main": "yes",
+    "wood": "unknown",
+    "color": "unknown"
+   },
+   "quote": "MATERIALS : Made from sustainably sourced rubberwood with nontoxic water-based paints.",
+   "note": "Child’s chair with a fox-shaped back, 11.8 x 11.8 x 18.9 in, seat height 10.7 in, weight limit 65 lb. Made in Indonesia; ships separately, directly from the manufacturer.",
+   "products": [
+    {
+     "name": "Wooden Forest Fox Chair",
+     "url": "https://www.bellalunatoys.com/products/tender-leaf-toys-forest-fox-chair",
+     "store": "Bella Luna Toys",
+     "price": "$64.99",
+     "ships_from": "US",
+     "shipping": "Ships separately from the manufacturer; free shipping on orders $99+"
+    }
+   ],
+   "read": "2026-12-21",
+   "photos": [
+    {
+     "key": "tender-leaf-toys-forest-fox-chair",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/TL8813-forest-fox-chair-1.jpg?v=1687358285"
+    },
+    {
+     "key": "tender-leaf-toys-forest-fox-chair_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/TL8813-forest-fox-chair-3.jpg?v=1687358285"
+    },
+    {
+     "key": "tender-leaf-toys-forest-fox-chair_3",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/TL8813-forest-fox-chair-2_0277e052-9d45-4248-b29f-f7efc3c5b16e.jpg?v=1687358285"
+    },
+    {
+     "key": "tender-leaf-toys-forest-fox-chair_4",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/TL8813-forest-fox-chair-4.jpg?v=1687358285"
+    }
+   ],
+   "img": "tender-leaf-toys-forest-fox-chair",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/products/TL8813-forest-fox-chair-1.jpg?v=1687358285"
+  },
+  {
+   "contains": [],
+   "standards": [],
+   "free": [],
+   "outside": [
+    "Rubberwood fiberboard"
+   ],
+   "uses": [],
+   "unconfirmed": [
+    "Binder in the fiberboard",
+    "Ingredients of the water-based paints (“nontoxic”, not named)"
+   ],
+   "unstated": {
+    "main": [
+     "Binder in the fiberboard"
+    ],
+    "color": [
+     "Ingredients of the water-based paints (“nontoxic”, not named)"
+    ]
+   },
+   "id": "tender-leaf-toys-wooden-toadstool-seat",
+   "type": "furniture",
+   "brand": "Tender Leaf Toys",
+   "line": "Wooden Toadstool Seat",
+   "facts": {
+    "main": "unknown",
+    "wood": "no",
+    "color": "unknown"
+   },
+   "quote": "MATERIALS : Made from sustainably manufactured rubberwood fiberboard with nontoxic water-based paints.",
+   "note": "Toadstool-shaped seat, 13.58 x 13.58 x 11.02 in, 5.04 lb, weight limit 66 lb. Made in Indonesia; ships separately, directly from the manufacturer.",
+   "products": [
+    {
+     "name": "Wooden Toadstool Seat",
+     "url": "https://www.bellalunatoys.com/products/tender-leaf-toys-wooden-toadstool",
+     "store": "Bella Luna Toys",
+     "price": "$64.99",
+     "ships_from": "US",
+     "shipping": "Ships separately from the manufacturer; free shipping on orders $99+"
+    }
+   ],
+   "read": "2026-12-21",
+   "photos": [
+    {
+     "key": "tender-leaf-toys-wooden-toadstool-seat",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/TL8815-toadstool-1_42668230-b1ea-4f09-ab39-2b44411d2f7c.jpg?v=1687358804"
+    },
+    {
+     "key": "tender-leaf-toys-wooden-toadstool-seat_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/TL8815-toadstool-3.jpg?v=1687358804"
+    },
+    {
+     "key": "tender-leaf-toys-wooden-toadstool-seat_3",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/TL8815-toadstool-TL8114-doctors-bag-TL8816-pull-along-bear-cart-TL8809-forest-coat-stand-1_d499f28e-a66e-4aa1-8606-d1b1a307d003.jpg?v=1687358804"
+    },
+    {
+     "key": "tender-leaf-toys-wooden-toadstool-seat_4",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/TL8815-toadstool-size.jpg?v=1687358804"
+    }
+   ],
+   "img": "tender-leaf-toys-wooden-toadstool-seat",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/products/TL8815-toadstool-1_42668230-b1ea-4f09-ab39-2b44411d2f7c.jpg?v=1687358804"
+  },
+  {
+   "contains": [],
+   "standards": [],
+   "free": [
+    "BPA in the nylon"
+   ],
+   "outside": [
+    "BPA-free nylon (part not named)"
+   ],
+   "uses": [
+    "Silicone"
+   ],
+   "unconfirmed": [
+    "Which part is nylon",
+    "Pigments",
+    "Silicone testing standard"
+   ],
+   "unstated": {
+    "main": [
+     "Which part is nylon"
+    ],
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "id": "tovolo-dino-pop-molds",
+   "type": "pop-molds",
+   "brand": "Tovolo",
+   "line": "Dino Pop Molds",
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "quote": "Materials: Silicone, BPA-free nylon.",
+   "note": "Dinosaur-shaped pop molds, 2.64 fl oz each, with drip-guard handles; go in the dishwasher.",
+   "products": [
+    {
+     "name": "Dino Pop Molds",
+     "url": "https://www.tovolo.com/products/pop-molds-copy-2",
+     "store": "Tovolo",
+     "price": "$15.99",
+     "ships_from": "US",
+     "shipping": "Free ground shipping on orders over $40 in the continental US"
+    }
+   ],
+   "read": "2026-12-21",
+   "photos": [
+    {
+     "key": "tovolo-dino-pop-molds",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-17092C_01_Dino_Pop_Mold_Pops.png?v=1792258745"
+    },
+    {
+     "key": "tovolo-dino-pop-molds_2",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/e9cc46e0-09fd-4e92-b8e4-f0e867b739ef.png?v=1793638598"
+    },
+    {
+     "key": "tovolo-dino-pop-molds_3",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-17092C_04_Dino-3d-Pop-Mold_SILO-02_CMYK.png?v=1792258746"
+    },
+    {
+     "key": "tovolo-dino-pop-molds_4",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-17092C_05_Dino_Pop_Molds_Pops_Sticks.png?v=1792258745"
+    }
+   ],
+   "img": "tovolo-dino-pop-molds",
+   "img_src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-17092C_01_Dino_Pop_Mold_Pops.png?v=1792258745"
   }
  ]
 }
