@@ -7579,7 +7579,8 @@
    "type": "rain-boots",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate of Kamik Raindrops"
   },
   {
    "url": "https://www.kamik.com/products/abigail-2",
@@ -7624,7 +7625,8 @@
    "type": "rain-boots",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "kamik-raindrops-kids-rain-boots"
   },
   {
    "url": "https://www.kamik.com/products/jennifer",
@@ -33824,7 +33826,8 @@
    "type": "pop-molds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "tovolo-dino-pop-molds"
   },
   {
    "url": "https://www.tovolo.com/products/pop-molds-copy-1",
@@ -34022,7 +34025,8 @@
    "type": "freezer-trays",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Not a baby or kids product"
   },
   {
    "url": "https://www.tovolo.com/products/flipping-flex-turner",
@@ -79263,7 +79267,8 @@
    "type": "push",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "bundgaard-rain-warm-boots"
   },
   {
    "url": "https://pedterra.com/products/bundgaard-malik-warm-boots",
@@ -81207,7 +81212,8 @@
    "type": "rain-boots",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "igor-yogi-rainboots"
   },
   {
    "url": "https://pedterra.com/products/anatomic-starters-black-new",
@@ -188685,7 +188691,8 @@
    "type": "nursing-pillows",
    "source": "watchlist",
    "first_seen": "2026-11-07",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate of Little Mae gingham ruffle cover"
   },
   {
    "url": "https://easytot.com/products/a-kids-book-about-neurodiversity",
@@ -208461,7 +208468,8 @@
    "type": "toddler-beds",
    "source": "watchlist",
    "first_seen": "2026-11-17",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate of Halo Woodland Toddler Bed"
   },
   {
    "url": "https://easytot.com/products/pink-puppy-embroidery-ruffle-dress",
@@ -243400,7 +243408,8 @@
    "type": "ice-trays",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "listed",
+   "listing": "moss-and-fawn-ice-cube-tray"
   },
   {
    "url": "https://easytot.com/products/anywhere-ruffle-travel-nursing-pillow-cover",
