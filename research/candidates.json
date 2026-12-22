@@ -35326,7 +35326,8 @@
    "type": "ice-trays",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "zoku-cheers-ice-tray"
   },
   {
    "url": "https://www.zokuhome.com/products/naughty-or-nice-ice",
@@ -49129,7 +49130,8 @@
    "type": "teethers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "duplicate of bella-luna-wooden-heart-teether (same maker and material line)"
   },
   {
    "url": "https://www.bellalunatoys.com/products/wooden-rocket-baby-teether",
@@ -50347,7 +50349,8 @@
    "type": "dolls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "bella-luna-weighted-waldorf-baby-doll"
   },
   {
    "url": "https://www.bellalunatoys.com/products/bella-luna-waldorf-doll-light-skin-tone",

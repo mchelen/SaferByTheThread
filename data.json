@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -78148,6 +78148,754 @@
    ],
    "img": "tovolo-dino-pop-molds",
    "img_src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-17092C_01_Dino_Pop_Mold_Pops.png?v=1792258745"
+  },
+  {
+   "id": "antonio-juan-organic-doll-dou-dou",
+   "type": "dolls",
+   "brand": "Antonio Juan",
+   "line": "Organic Doll Dou Dou",
+   "uses": [
+    "Organic cotton clothes",
+    "100% silicone face"
+   ],
+   "free": [],
+   "outside": [
+    "PET fibre filling of the toy pacifier, from recycled plastic bottles"
+   ],
+   "unconfirmed": [
+    "Fibre of the organic fabrics of the body and limbs",
+    "Body filling",
+    "Fibre of the recycled threads in the clothes",
+    "Dyes",
+    "Bio-based material of the toy pacifier",
+    "Silicone testing standard"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown",
+    "silicone": "unknown",
+    "organic": "yes"
+   },
+   "unstated": {
+    "parts": [
+     "Fibre of the recycled threads in the clothes"
+    ],
+    "color": [
+     "Dyes"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 10,
+    "text": "Recommended age: +10 months"
+   },
+   "quote": "The body and limbs are made with organic fabrics, and a sweet little face made of 100% silicone",
+   "note": "26 cm baby doll with hat, romper and a toy pacifier on a ribbon. Made in Spain.",
+   "products": [
+    {
+     "name": "Antonio Juan Organic Doll - Dou Dou Lilac",
+     "url": "https://www.thenaturalbabyco.com/products/antonio-juan-organic-doll-dou-dou-lilac",
+     "price": "$71.99",
+     "store": "The Natural Baby Co",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-22",
+   "photos": [
+    {
+     "key": "antonio-juan-organic-doll-dou-dou",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/86329_1.jpg?v=1730930198"
+    }
+   ],
+   "img": "antonio-juan-organic-doll-dou-dou",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/files/86329_1.jpg?v=1730930198"
+  },
+  {
+   "id": "bella-luna-weighted-waldorf-baby-doll",
+   "type": "dolls",
+   "brand": "Bella Luna Toys",
+   "line": "Bella Luna Waldorf Doll (weighted baby doll)",
+   "uses": [
+    "Organic cotton weighted with mustard seeds",
+    "Beeswax crayon"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Embroidery thread",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "organic": "yes"
+   },
+   "unstated": {
+    "parts": [
+     "Embroidery thread"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "MATERIALS : Made from organic cotton, mustard seeds, beeswax crayon",
+   "note": "Soft weighted baby doll, 14 in long and about 2 lb, with embroidered face; clothing in blue, green or rose. Made in India; ships from the store’s New York warehouse, not to Ohio or Pennsylvania.",
+   "products": [
+    {
+     "name": "Bella Luna Waldorf Doll - Dark Skin Tone",
+     "url": "https://www.bellalunatoys.com/products/bella-luna-waldorf-doll-dark-skin-tone",
+     "price": "$95.00",
+     "store": "Bella Luna Toys",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $99 (contiguous 48 states)"
+    }
+   ],
+   "read": "2026-12-22",
+   "photos": [
+    {
+     "key": "bella-luna-weighted-waldorf-baby-doll",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/Bella-Luna-Toys-Waldorf-Baby-Doll-Dark-Skin_8cf0cc8e-31fd-4508-8494-4d4fa776e54f.jpg?v=1737467789"
+    },
+    {
+     "key": "bella-luna-weighted-waldorf-baby-doll_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/bella-luna-toys-waldorf-baby-doll-ls.jpg?v=1737467789"
+    },
+    {
+     "key": "bella-luna-weighted-waldorf-baby-doll_3",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/bella-luna-toys-waldorf-baby-doll-dark-skin-tidewater_cheeks.jpg?v=1737467789"
+    },
+    {
+     "key": "bella-luna-weighted-waldorf-baby-doll_4",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/bella-luna-toys-waldorf-baby-doll-ls-4.jpg?v=1737467789"
+    },
+    {
+     "key": "bella-luna-weighted-waldorf-baby-doll_5",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/bella-luna-toys-waldorf-baby-doll-ls-2.jpg?v=1737467789"
+    },
+    {
+     "key": "bella-luna-weighted-waldorf-baby-doll_6",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/bella-luna-toys-waldorf-baby-doll-ls-3.jpg?v=1737467789"
+    },
+    {
+     "key": "bella-luna-weighted-waldorf-baby-doll_7",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/bella-luna-toys-waldorf-baby-doll-ls-5.jpg?v=1737467789"
+    }
+   ],
+   "img": "bella-luna-weighted-waldorf-baby-doll",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/files/Bella-Luna-Toys-Waldorf-Baby-Doll-Dark-Skin_8cf0cc8e-31fd-4508-8494-4d4fa776e54f.jpg?v=1737467789"
+  },
+  {
+   "id": "calmies-natural-rubber-teether",
+   "type": "teethers",
+   "brand": "Calmies",
+   "line": "Calmies Teether",
+   "uses": [
+    "100% natural rubber from the Hevea tree"
+   ],
+   "free": [
+    "BPA, PVC, parabens, phthalates and colorants",
+    "Chemical softeners and masking agents"
+   ],
+   "outside": [],
+   "unconfirmed": [],
+   "facts": {
+    "main": "yes",
+    "color": "yes",
+    "rubber": "yes"
+   },
+   "standards": [],
+   "contains": [
+    "latex"
+   ],
+   "quote": "100% all natural rubber teether",
+   "note": "Natural rubber teether shaped for small hands; colour and scent vary with the rubber harvest.",
+   "products": [
+    {
+     "name": "Calmies Teether",
+     "url": "https://www.thenaturalbabyco.com/products/calmies%E2%84%A2-teether",
+     "price": "$16.99",
+     "store": "The Natural Baby Co",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-22",
+   "photos": [
+    {
+     "key": "calmies-natural-rubber-teether",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/products/9f01d23e21869d274579e4fbcbf2c13c.jpg?v=1683438090"
+    },
+    {
+     "key": "calmies-natural-rubber-teether_2",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/products/7bd86ad8cae9553dc83546412159f289.jpg?v=1683438090"
+    },
+    {
+     "key": "calmies-natural-rubber-teether_3",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/calmies.jpg?v=1793065219"
+    },
+    {
+     "key": "calmies-natural-rubber-teether_4",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/products/03259b39eddb0b2b1cdab61c30f319bc.jpg?v=1683438112"
+    },
+    {
+     "key": "calmies-natural-rubber-teether_5",
+     "src": "https://review-images.judgeme.com/the-natural-baby-company/1654789484__b135e07e-5372-4049-9d9c-219692f15f41__original.jpeg?quality=80&width=1024"
+    }
+   ],
+   "img": "calmies-natural-rubber-teether",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/products/9f01d23e21869d274579e4fbcbf2c13c.jpg?v=1683438090"
+  },
+  {
+   "id": "comfycubs-muslin-cotton-washcloths",
+   "type": "towels",
+   "brand": "Comfycubs",
+   "line": "100% Muslin Cotton Baby Washcloths (10 pack)",
+   "uses": [
+    "100% muslin cotton"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Dyes",
+    "Sewing thread"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes"
+    ],
+    "parts": [
+     "Sewing thread"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Ten individual 100% Muslin Cotton washcloths",
+   "note": "Ten 10 x 10 in muslin washcloths in a choice of colours.",
+   "products": [
+    {
+     "name": "Comfycubs 100% Muslin Cotton Baby Washcloths",
+     "url": "https://www.thenaturalbabyco.com/products/comfycubs-100-muslin-cotton-baby-washcloths",
+     "price": "$19.99",
+     "store": "The Natural Baby Co",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-22",
+   "photos": [
+    {
+     "key": "comfycubs-muslin-cotton-washcloths",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Cream.jpg?v=1782430700"
+    },
+    {
+     "key": "comfycubs-muslin-cotton-washcloths_2",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Screenshot_2025-05-02_at_9.58.29_AM.png?v=1746283607"
+    },
+    {
+     "key": "comfycubs-muslin-cotton-washcloths_3",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Screenshot2025-02-05at11.30.23AM.png?v=1738809459"
+    }
+   ],
+   "img": "comfycubs-muslin-cotton-washcloths",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Cream.jpg?v=1782430700"
+  },
+  {
+   "id": "djeco-babysabli-rattle",
+   "type": "rattles",
+   "brand": "Djeco",
+   "line": "BabySabli Infant Rattle",
+   "uses": [
+    "Natural wood"
+   ],
+   "free": [],
+   "outside": [
+    "Plastic"
+   ],
+   "unconfirmed": [
+    "Kind of wood, solid or layered",
+    "Material of the little coloured beads",
+    "Paint on the bear decoration"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Material of the little coloured beads"
+    ],
+    "color": [
+     "Paint on the bear decoration"
+    ],
+    "wood": [
+     "Kind of wood, solid or layered"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 3,
+    "text": "for babies 3 months and up"
+   },
+   "quote": "Contents: 1 rattle (wood and plastic) with little colored beads",
+   "note": "Small rolling rattle with a see-through section of coloured beads and a pastel bear; design by Christophe Gilet, France.",
+   "products": [
+    {
+     "name": "Djeco BabySabli Infant Rattle",
+     "url": "https://www.thenaturalbabyco.com/products/djeco-babysabli-infant-rattle",
+     "price": "$9.99",
+     "store": "The Natural Baby Co",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-22",
+   "photos": [
+    {
+     "key": "djeco-babysabli-rattle",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/BabySabli_d7f08bcc-b210-4dbf-9ef8-a23105cdcdd9.jpg?v=1775509631"
+    }
+   ],
+   "img": "djeco-babysabli-rattle",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/files/BabySabli_d7f08bcc-b210-4dbf-9ef8-a23105cdcdd9.jpg?v=1775509631"
+  },
+  {
+   "id": "educating-amy-little-safari-quiet-book",
+   "type": "books",
+   "brand": "Educating AMY",
+   "line": "Little Safari Cognitive Skills Quiet Book",
+   "uses": [
+    "Cotton blend fabric"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Other fibres in the cotton blend",
+    "Fibre of the OEKO-TEX felt",
+    "Elastic cord, zippers and Velcro",
+    "Buttons",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Other fibres in the cotton blend",
+     "Fibre of the OEKO-TEX felt"
+    ],
+    "parts": [
+     "Elastic cord, zippers and Velcro",
+     "Buttons"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "contains": [],
+   "age": {
+    "min_months": 18,
+    "max_months": 42,
+    "text": "Recommended age: 18 months–3.5 years"
+   },
+   "quote": "Crafted from premium cotton blend and OEKO-TEX® felt",
+   "note": "Sewn fabric quiet book with lacing, buttoning, zipping and Velcro pages, a button maze, an animal matching game and finger puppets.",
+   "products": [
+    {
+     "name": "Little Safari Cognitive Skills Quiet Book",
+     "url": "https://easytot.com/products/little-safari-cognitive-skills-quiet-book-1",
+     "store": "EasyTot",
+     "price": "$98.00",
+     "ships_from": null
+    }
+   ],
+   "read": "2026-12-22",
+   "photos": [
+    {
+     "key": "educating-amy-little-safari-quiet-book",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/206A5435.jpg?v=1783205628"
+    },
+    {
+     "key": "educating-amy-little-safari-quiet-book_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/206A4611.jpg?v=1783205629"
+    },
+    {
+     "key": "educating-amy-little-safari-quiet-book_3",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/206A5421.jpg?v=1783205628"
+    },
+    {
+     "key": "educating-amy-little-safari-quiet-book_4",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/206A5533.jpg?v=1783205629"
+    },
+    {
+     "key": "educating-amy-little-safari-quiet-book_5",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/206A5535.jpg?v=1783205629"
+    },
+    {
+     "key": "educating-amy-little-safari-quiet-book_6",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/206A5538.jpg?v=1783205629"
+    },
+    {
+     "key": "educating-amy-little-safari-quiet-book_7",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/206A5539.jpg?v=1783205628"
+    },
+    {
+     "key": "educating-amy-little-safari-quiet-book_8",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/206A5540.jpg?v=1783205629"
+    },
+    {
+     "key": "educating-amy-little-safari-quiet-book_9",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/206A5542.jpg?v=1783205629"
+    },
+    {
+     "key": "educating-amy-little-safari-quiet-book_10",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/206A5545.jpg?v=1783205629"
+    }
+   ],
+   "img": "educating-amy-little-safari-quiet-book",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/206A5435.jpg?v=1783205628"
+  },
+  {
+   "id": "grimms-wooden-fish-rattle",
+   "type": "rattles",
+   "brand": "Grimm’s Spiel & Holz",
+   "line": "Wooden Fish Baby Rattle",
+   "uses": [
+    "European hardwood finished with vegetable oil, with semi-precious stones inside"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Kind of hardwood, solid or layered"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "yes",
+    "color": "yes",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Kind of hardwood, solid or layered"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "MATERIALS : Sustainably harvested European hardwood",
+   "note": "Fish-shaped wooden rattle and grasping toy, 4 x 2.25 in, with tiny stones inside. Ships from the store’s New York warehouse.",
+   "products": [
+    {
+     "name": "Grimm's Wooden Fish Baby Rattle",
+     "url": "https://www.bellalunatoys.com/products/grimms-wooden-rattle-fish",
+     "price": "$28.50",
+     "store": "Bella Luna Toys",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $99 (contiguous 48 states)"
+    }
+   ],
+   "read": "2026-12-22",
+   "photos": [
+    {
+     "key": "grimms-wooden-fish-rattle",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/grimms-spiel-holz-wooden-fish-rattle-08000.jpeg?v=1700098135"
+    }
+   ],
+   "img": "grimms-wooden-fish-rattle",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/products/grimms-spiel-holz-wooden-fish-rattle-08000.jpeg?v=1700098135"
+  },
+  {
+   "id": "konges-slojd-my-sticker-book",
+   "type": "books",
+   "brand": "Konges Sløjd",
+   "line": "My Sticker Book",
+   "uses": [
+    "100% paper board pages"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Material of the reusable stickers",
+    "Printing inks"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the reusable stickers"
+    ],
+    "color": [
+     "Printing inks"
+    ]
+   },
+   "standards": [
+    "fsc"
+   ],
+   "contains": [],
+   "age": {
+    "min_months": 36,
+    "text": "Suitable from 3y+"
+   },
+   "quote": "Materials 100% PAPER",
+   "note": "Sticker book with 8 board pages of scenes and reusable stickers.",
+   "products": [
+    {
+     "name": "MY STICKER BOOK - green",
+     "url": "https://kongessloejd.com/en-us/products/my-sticker-book-fsc-creative-play-green",
+     "store": "Konges Sløjd",
+     "price": "$28.00",
+     "ships_from": "US",
+     "shipping": "Free standard delivery on orders over $150"
+    }
+   ],
+   "read": "2026-12-22",
+   "photos": [
+    {
+     "key": "konges-slojd-my-sticker-book",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS100992_S20014_1_240624014233.jpg?v=1728499752"
+    },
+    {
+     "key": "konges-slojd-my-sticker-book_2",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/FLAT_KS100992_S20014_1_240326083907.jpg?v=1728499755"
+    },
+    {
+     "key": "konges-slojd-my-sticker-book_3",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS100992_S20014_2_240624014234.jpg?v=1728499757"
+    },
+    {
+     "key": "konges-slojd-my-sticker-book_4",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS100992_S20014_3_240624014234.jpg?v=1728499759"
+    },
+    {
+     "key": "konges-slojd-my-sticker-book_5",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS100992_S20014_4_240624014234.jpg?v=1728499761"
+    },
+    {
+     "key": "konges-slojd-my-sticker-book_6",
+     "src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS100992_S20014_7_240624014235.jpg?v=1728499764"
+    }
+   ],
+   "img": "konges-slojd-my-sticker-book",
+   "img_src": "https://cdn.shopify.com/s/files/1/0572/3000/0309/files/PACK_KS100992_S20014_1_240624014233.jpg?v=1728499752"
+  },
+  {
+   "id": "manhattan-toy-skwish-rattle",
+   "type": "rattles",
+   "brand": "Manhattan Toy",
+   "line": "Skwish Wooden Baby Rattle & Teething Toy",
+   "uses": [
+    "Rubberwood rods"
+   ],
+   "free": [],
+   "outside": [
+    "Nylon string",
+    "Water-based stains (ingredients not named)"
+   ],
+   "unconfirmed": [
+    "Material of the sliding beads",
+    "Whether the rubberwood is solid"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "no",
+    "color": "no",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Whether the rubberwood is solid"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "MATERIALS : Sustainable rubberwood, non-toxic water-based stains, nylon string",
+   "note": "Elastic strung between wooden rods with sliding beads, 6 x 6 x 6 in. Designed in the USA, made in Thailand; ships from the store’s New York warehouse.",
+   "products": [
+    {
+     "name": "Manhattan Toy Skwish Wooden Baby Rattle & Teething Toy",
+     "url": "https://www.bellalunatoys.com/products/wooden-baby-rattle-teether-toy-manhattan-toy-skwish",
+     "price": "$25.00",
+     "store": "Bella Luna Toys",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $99 (contiguous 48 states)"
+    }
+   ],
+   "read": "2026-12-22",
+   "photos": [
+    {
+     "key": "manhattan-toy-skwish-rattle",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/artful-skwish-bella-luna-toys.jpg?v=1663827443"
+    },
+    {
+     "key": "manhattan-toy-skwish-rattle_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/Lifestyle__0009_Easter-Basket-Baby-4.jpg?v=1723065438"
+    },
+    {
+     "key": "manhattan-toy-skwish-rattle_3",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/lifestyle__0002_DSC_5078.jpg?v=1723058503"
+    },
+    {
+     "key": "manhattan-toy-skwish-rattle_4",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/Lifestyle__0013_DSC_3067.jpg?v=1723122077"
+    },
+    {
+     "key": "manhattan-toy-skwish-rattle_5",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/29CC4A58-C5E5-4507-AC04-75E606BC51AB.jpg?v=1723122079"
+    },
+    {
+     "key": "manhattan-toy-skwish-rattle_6",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/products/214250-Artful-Skwish_1498x1498_004bc772-b896-4d3d-ac4d-ecdb278f2207.jpg?v=1723122079"
+    }
+   ],
+   "img": "manhattan-toy-skwish-rattle",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/products/artful-skwish-bella-luna-toys.jpg?v=1663827443"
+  },
+  {
+   "id": "oli-carol-watermelon-rattle",
+   "type": "rattles",
+   "brand": "Oli & Carol",
+   "line": "Watermelon Rattle Toy",
+   "uses": [
+    "100% natural rubber, no holes",
+    "Upcycled cherry seeds inside"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Hand-painted dyes (“natural dyes”, not named)"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "yes",
+    "color": "unknown",
+    "rubber": "yes"
+   },
+   "unstated": {
+    "color": [
+     "Hand-painted dyes (“natural dyes”, not named)"
+    ]
+   },
+   "standards": [],
+   "contains": [
+    "latex"
+   ],
+   "quote": "Crafted from 100% natural rubber with upcycled cherry seeds inside",
+   "note": "Ring-shaped watermelon rattle and teether.",
+   "products": [
+    {
+     "name": "Oli & Carol Watermelon Rattle Toy",
+     "url": "https://www.thenaturalbabyco.com/products/watermelon-rattle-toy",
+     "price": "$26.99",
+     "store": "The Natural Baby Co",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-22",
+   "photos": [
+    {
+     "key": "oli-carol-watermelon-rattle",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/6c8847f5960301ecb1ee3dd60da76c5abcb9520d4b21489e1eb039111039f84d.jpg?v=1781983372"
+    },
+    {
+     "key": "oli-carol-watermelon-rattle_2",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/7ae2d84691017a2ff019d23025b516f5ee47343d289a87991709a61e074ea061.jpg?v=1781983405"
+    },
+    {
+     "key": "oli-carol-watermelon-rattle_3",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/7acdd915924bb2dd2235047b6e0b040999894f950ec514086412ceba7636ec4c.jpg?v=1781998074"
+    }
+   ],
+   "img": "oli-carol-watermelon-rattle",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/files/6c8847f5960301ecb1ee3dd60da76c5abcb9520d4b21489e1eb039111039f84d.jpg?v=1781983372"
+  },
+  {
+   "id": "zoku-cheers-ice-tray",
+   "type": "ice-trays",
+   "brand": "Zoku",
+   "line": "Cheers Ice Tray (4 word molds)",
+   "uses": [
+    "Silicone tray"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Pigments",
+    "Silicone testing standard"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Includes: 1 Silicone tray with 4 large word ice molds",
+   "note": "One tray making four large word-shaped ice pieces (two “Cheers”, two “Salute”), about 3 fl oz each. Ships from New Jersey.",
+   "products": [
+    {
+     "name": "Zoku Cheers Ice Tray",
+     "url": "https://www.zokuhome.com/products/cheers-ice-tray",
+     "store": "Zoku",
+     "price": "$9.99",
+     "ships_from": "US",
+     "shipping": "Free Shipping on Orders Over $50"
+    }
+   ],
+   "read": "2026-12-22",
+   "photos": [
+    {
+     "key": "zoku-cheers-ice-tray",
+     "src": "https://cdn.shopify.com/s/files/1/0038/1592/products/WordIce_1.jpg?v=1632933134"
+    },
+    {
+     "key": "zoku-cheers-ice-tray_2",
+     "src": "https://cdn.shopify.com/s/files/1/0038/1592/products/ZK139_CheersIceTray_A.jpg?v=1632933135"
+    },
+    {
+     "key": "zoku-cheers-ice-tray_3",
+     "src": "https://cdn.shopify.com/s/files/1/0038/1592/products/ZK139_CheersIceTray_B.jpg?v=1632933135"
+    },
+    {
+     "key": "zoku-cheers-ice-tray_4",
+     "src": "https://cdn.shopify.com/s/files/1/0038/1592/products/WordIce_5.jpg?v=1632933425"
+    },
+    {
+     "key": "zoku-cheers-ice-tray_5",
+     "src": "https://cdn.shopify.com/s/files/1/0038/1592/products/ZK139_CheersIceTray_C.jpg?v=1632933427"
+    },
+    {
+     "key": "zoku-cheers-ice-tray_6",
+     "src": "https://cdn.shopify.com/s/files/1/0038/1592/products/ZK139_CheersIceTray_D.jpg?v=1632933427"
+    }
+   ],
+   "img": "zoku-cheers-ice-tray",
+   "img_src": "https://cdn.shopify.com/s/files/1/0038/1592/products/WordIce_1.jpg?v=1632933134"
   }
  ]
 }
