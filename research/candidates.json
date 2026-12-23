@@ -33259,7 +33259,8 @@
    "type": "ice-trays",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Not a baby or kids product: 2 in cocktail ice cubes for hosting"
   },
   {
    "url": "https://www.tovolo.com/products/perfect-cube-ice-mold-with-lid",
@@ -223182,7 +223183,8 @@
    "type": "mattresses",
    "source": "watchlist",
    "first_seen": "2026-11-26",
-   "status": "new"
+   "status": "listed",
+   "listing": "sprout-kids-8-inch-memory-foam-mattress"
   },
   {
    "url": "https://enlightenedbaby.com/products/romina-new-york-full-bed",
@@ -249742,7 +249744,8 @@
    "type": "sheets",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "keababies-lyra-muslin-crib-sheets"
   },
   {
    "url": "https://keababies.com/products/2-pack-soothe-protect-waterproof-bassinet-sheets",
@@ -250098,7 +250101,8 @@
    "type": "pillows",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "keababies-buddy-toddler-pillow"
   },
   {
    "url": "https://keababies.com/products/d-lite-wrap-carrier-graphite",
@@ -250107,7 +250111,8 @@
    "type": "carriers",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "keababies-d-lite-wrap-carrier"
   },
   {
    "url": "https://keababies.com/products/mini-toddler-pillow-acorn",
@@ -252537,7 +252542,8 @@
    "type": "pacifiers",
    "source": "watchlist",
    "first_seen": "2026-12-17",
-   "status": "new"
+   "status": "listed",
+   "listing": "tikiri-havah-bunny-squeaker-toy"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/tikiri-sunrise-dragon",
@@ -253934,7 +253940,8 @@
    "type": "mattresses",
    "source": "watchlist",
    "first_seen": "2026-12-17",
-   "status": "new"
+   "status": "listed",
+   "listing": "kalon-studios-organic-crib-mattress"
   },
   {
    "url": "https://www.deltachildren.com/products/serta-icomfort-harmony-two-stage-crib-and-toddler-mattress",
@@ -254897,7 +254904,8 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-12-19",
-   "status": "new"
+   "status": "listed",
+   "listing": "sophie-la-girafe-fanfan-the-fawn"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/cuddle-kind-baby-sea-turtle-kelp-green",
@@ -254915,7 +254923,8 @@
    "type": "animals",
    "source": "watchlist",
    "first_seen": "2026-12-19",
-   "status": "new"
+   "status": "skipped",
+   "reason": "duplicate of cuddle-kind-baby-bear-lovey (same lovey line and material line)"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/cuddle-kind-baby-bear-lovey-honey",
@@ -254924,7 +254933,8 @@
    "type": "animals",
    "source": "watchlist",
    "first_seen": "2026-12-19",
-   "status": "new"
+   "status": "listed",
+   "listing": "cuddle-kind-baby-bear-lovey"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/cuddle-kind-baby-bunny-lovey-oatmeal",
@@ -254933,7 +254943,8 @@
    "type": "animals",
    "source": "watchlist",
    "first_seen": "2026-12-19",
-   "status": "new"
+   "status": "skipped",
+   "reason": "duplicate of cuddle-kind-baby-bear-lovey (same lovey line and material line)"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/cuddle-kind-clover-the-bunny",
@@ -255248,7 +255259,8 @@
    "type": "bodysuits",
    "source": "watchlist",
    "first_seen": "2026-12-19",
-   "status": "new"
+   "status": "listed",
+   "listing": "abby-evie-bamboo-romper"
   },
   {
    "url": "https://easytot.com/products/green-clover-bamboo-jumpsuit",
@@ -256346,7 +256358,8 @@
    "type": "blankets",
    "source": "watchlist",
    "first_seen": "2026-12-19",
-   "status": "new"
+   "status": "listed",
+   "listing": "mebie-baby-ribbed-bamboo-fleece-quilt"
   },
   {
    "url": "https://easytot.com/products/blue-duck-embroidery-seersucker-shorts-set",
@@ -258101,7 +258114,8 @@
    "type": "blankets",
    "source": "watchlist",
    "first_seen": "2026-12-21",
-   "status": "new"
+   "status": "listed",
+   "listing": "bam-stitch-playfully-strong-kids-blanket"
   },
   {
    "url": "https://thebabypenguin.com/products/children-of-the-world-blanket",
@@ -258128,7 +258142,8 @@
    "type": "bodysuits",
    "source": "watchlist",
    "first_seen": "2026-12-21",
-   "status": "new"
+   "status": "listed",
+   "listing": "bam-stitch-convertible-romper"
   },
   {
    "url": "https://thebabypenguin.com/products/its-morphing-time-long-sleeve-pajamas",
@@ -258371,7 +258386,8 @@
    "type": "blankets",
    "source": "watchlist",
    "first_seen": "2026-12-21",
-   "status": "new"
+   "status": "skipped",
+   "reason": "duplicate of viverano-organics-jacquard-knit-baby-blanket (same maker and material line)"
   },
   {
    "url": "https://pacifierkids.com/products/organic-darling-heart-pointelle-intarsia-baby-blanket-by-viverano-organics",

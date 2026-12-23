@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -78896,6 +78896,907 @@
    ],
    "img": "zoku-cheers-ice-tray",
    "img_src": "https://cdn.shopify.com/s/files/1/0038/1592/products/WordIce_1.jpg?v=1632933134"
+  },
+  {
+   "id": "abby-evie-bamboo-romper",
+   "type": "bodysuits",
+   "brand": "Abby & Evie",
+   "line": "Bamboo Romper",
+   "uses": [
+    "Bamboo (95%)"
+   ],
+   "outside": [
+    "Spandex (5%)"
+   ],
+   "unconfirmed": [
+    "Fibre the bamboo is made into (viscose or other)",
+    "Zipper",
+    "Dyes in the print"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Zipper"
+    ],
+    "color": [
+     "Dyes in the print"
+    ]
+   },
+   "age": {
+    "min_months": 3,
+    "text": "Size: 3 Months"
+   },
+   "quote": "Made from soft bamboo fabric with stretch • Includes 95% bamboo and 5% spandex",
+   "note": "Zippered romper with a red baseball print, sizes 3 months to 2 years. All sizes showed as sold out when read.",
+   "products": [
+    {
+     "name": "Red Baseball Bamboo Romper",
+     "url": "https://easytot.com/products/red-baseball-bamboo-romper",
+     "store": "EasyTot",
+     "price": "$34.99",
+     "ships_from": null
+    }
+   ],
+   "free": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-23",
+   "photos": [
+    {
+     "key": "abby-evie-bamboo-romper",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/MC607537_1.jpg?v=1797469283"
+    },
+    {
+     "key": "abby-evie-bamboo-romper_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/MC607537_3.jpg?v=1797469283"
+    },
+    {
+     "key": "abby-evie-bamboo-romper_3",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/MC607537_2.jpg?v=1797469283"
+    },
+    {
+     "key": "abby-evie-bamboo-romper_4",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/MC607537_4.jpg?v=1797469283"
+    },
+    {
+     "key": "abby-evie-bamboo-romper_5",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/MC607537_5.jpg?v=1797469283"
+    },
+    {
+     "key": "abby-evie-bamboo-romper_6",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/Size_Bamboo_baby_romper_7bdd6d27-b085-42dc-b0d1-cbabf551a1e0.jpg?v=1797469283"
+    }
+   ],
+   "img": "abby-evie-bamboo-romper",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/MC607537_1.jpg?v=1797469283"
+  },
+  {
+   "id": "bam-stitch-convertible-romper",
+   "type": "bodysuits",
+   "brand": "Bam & Stitch",
+   "line": "Convertible Romper",
+   "uses": [
+    "Viscose made from bamboo (95%)"
+   ],
+   "outside": [
+    "Spandex (5%)"
+   ],
+   "unconfirmed": [
+    "Two-way zipper",
+    "Gripping details on the feet",
+    "Dyes in the print"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Two-way zipper"
+    ],
+    "color": [
+     "Dyes in the print"
+    ]
+   },
+   "age": {
+    "min_months": 0,
+    "text": "Sizes listed: Newborn, 0-3 Months, 3-6 Months, 6-12 Months, 12-18 Months, 18-24 Months, 2T"
+   },
+   "quote": "Fabric: 95% viscose made from bamboo, 5% spandex.",
+   "note": "Zip romper with fold-over feet and, up to 12-18 months, fold-over mittens; several prints at the same price. The page says the garment is not flame resistant and is to be worn snug-fitting.",
+   "products": [
+    {
+     "name": "Bam & Stitch It's Morphing Time! Convertible Romper",
+     "url": "https://thebabypenguin.com/products/its-morphing-time-convertible-romper",
+     "store": "The Baby Penguin",
+     "price": "$35.99",
+     "ships_from": "US",
+     "shipping": "Free standard shipping on orders of $50 or more within the contiguous United States"
+    }
+   ],
+   "free": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-23",
+   "photos": [
+    {
+     "key": "bam-stitch-convertible-romper",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/It_s-Morphing-Time_-Convertible-Romper-Bam-_-Stitch-123720568.jpg?v=1781461093"
+    },
+    {
+     "key": "bam-stitch-convertible-romper_2",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/It_s-Morphing-Time_-Convertible-Romper-Bam-_-Stitch-123720690.jpg?v=1781461095"
+    },
+    {
+     "key": "bam-stitch-convertible-romper_3",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/It_s-Morphing-Time_-Convertible-Romper-Bam-_-Stitch-123720730.jpg?v=1781461095"
+    },
+    {
+     "key": "bam-stitch-convertible-romper_4",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/It_s-Morphing-Time_-Convertible-Romper-Bam-_-Stitch-123720878.jpg?v=1781461096"
+    },
+    {
+     "key": "bam-stitch-convertible-romper_5",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/It_s-Morphing-Time_-Convertible-Romper-Bam-_-Stitch-123720921.jpg?v=1781461098"
+    },
+    {
+     "key": "bam-stitch-convertible-romper_6",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/It_s-Morphing-Time_-Convertible-Romper-Bam-_-Stitch-123721044.jpg?v=1781461098"
+    }
+   ],
+   "img": "bam-stitch-convertible-romper",
+   "img_src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/It_s-Morphing-Time_-Convertible-Romper-Bam-_-Stitch-123720568.jpg?v=1781461093"
+  },
+  {
+   "id": "bam-stitch-playfully-strong-kids-blanket",
+   "type": "blankets",
+   "brand": "Bam & Stitch",
+   "line": "Playfully Strong Kids Blanket",
+   "uses": [
+    "Viscose made from bamboo blend"
+   ],
+   "unconfirmed": [
+    "Other fibres in the blend",
+    "Dyes in the print"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Other fibres in the blend"
+    ],
+    "color": [
+     "Dyes in the print"
+    ]
+   },
+   "quote": "Quilted, double-layered construction. Manufacturer thermal rating: 1 TOG. Fabric: viscose made from bamboo blend.",
+   "note": "48 x 48 in quilted, double-layered blanket with an elephant print; the page says to keep loose blankets out of infant sleep spaces.",
+   "products": [
+    {
+     "name": "Bam & Stitch Playfully Strong Kids Blanket",
+     "url": "https://thebabypenguin.com/products/playfully-strong-blanket",
+     "store": "The Baby Penguin",
+     "price": "$71.99",
+     "ships_from": "US",
+     "shipping": "Free standard shipping on orders of $50 or more within the contiguous United States"
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-23",
+   "photos": [
+    {
+     "key": "bam-stitch-playfully-strong-kids-blanket",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Playfully-Strong-Blanket-Bam-_-Stitch-123714221.jpg?v=1781461031"
+    },
+    {
+     "key": "bam-stitch-playfully-strong-kids-blanket_2",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Playfully-Strong-Blanket-Bam-_-Stitch-123714386.jpg?v=1781461031"
+    },
+    {
+     "key": "bam-stitch-playfully-strong-kids-blanket_3",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Playfully-Strong-Blanket-Bam-_-Stitch-123714426.jpg?v=1781461034"
+    },
+    {
+     "key": "bam-stitch-playfully-strong-kids-blanket_4",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Playfully-Strong-Blanket-Bam-_-Stitch-123714576.jpg?v=1781461034"
+    },
+    {
+     "key": "bam-stitch-playfully-strong-kids-blanket_5",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Playfully-Strong-Blanket-Bam-_-Stitch-123714685.jpg?v=1781461034"
+    }
+   ],
+   "img": "bam-stitch-playfully-strong-kids-blanket",
+   "img_src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Playfully-Strong-Blanket-Bam-_-Stitch-123714221.jpg?v=1781461031"
+  },
+  {
+   "id": "cuddle-kind-baby-bear-lovey",
+   "type": "animals",
+   "brand": "Cuddle + Kind",
+   "line": "Baby Bear Lovey",
+   "uses": [
+    "Hand-knit organic cotton yarn (100%)"
+   ],
+   "outside": [
+    "Polyfill stuffing"
+   ],
+   "unconfirmed": [
+    "Embroidery thread",
+    "Dyes in the honey colour"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown",
+    "organic": "yes"
+   },
+   "unstated": {
+    "parts": [
+     "Embroidery thread"
+    ],
+    "color": [
+     "Dyes in the honey colour"
+    ]
+   },
+   "quote": "Hand-knit with 100% organic cotton yarn Designed with a beautifully scalloped trim Stuffed with hypoallergenic polyfill",
+   "note": "Knitted bear head on a 14 in square lovey with scalloped trim, handmade in Peru.",
+   "products": [
+    {
+     "name": "Cuddle + Kind Baby Bear Lovey- Honey",
+     "url": "https://www.thenaturalbabyco.com/products/cuddle-kind-baby-bear-lovey-honey",
+     "store": "The Natural Baby Co",
+     "price": "$49.00",
+     "ships_from": "US"
+    }
+   ],
+   "free": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-23",
+   "photos": [
+    {
+     "key": "cuddle-kind-baby-bear-lovey",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Screenshot_2026-12-18_at_1.07.51_PM.png?v=1797648962"
+    },
+    {
+     "key": "cuddle-kind-baby-bear-lovey_2",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Screenshot_2026-12-18_at_1.08.01_PM.png?v=1797648962"
+    },
+    {
+     "key": "cuddle-kind-baby-bear-lovey_3",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Screenshot_2026-12-18_at_1.08.13_PM.png?v=1797648961"
+    }
+   ],
+   "img": "cuddle-kind-baby-bear-lovey",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Screenshot_2026-12-18_at_1.07.51_PM.png?v=1797648962"
+  },
+  {
+   "id": "kalon-studios-organic-crib-mattress",
+   "type": "mattresses",
+   "brand": "Kalon Studios",
+   "line": "Organic Crib Mattress (two-stage)",
+   "uses": [
+    "Organic coir",
+    "Organic natural latex",
+    "Natural wool",
+    "Organic cotton fabric and thread"
+   ],
+   "free": [
+    "Additives and chemical flame retardants",
+    "Chemical treatment"
+   ],
+   "unconfirmed": [],
+   "facts": {
+    "main": "yes",
+    "parts": "yes",
+    "flame": "yes",
+    "organic": "yes",
+    "wool": "yes"
+   },
+   "unstated": {},
+   "standards": [
+    "gots",
+    "gols",
+    "oeko-tex"
+   ],
+   "contains": [
+    "latex"
+   ],
+   "quote": "made in the U.S.A. exclusively from four 100% organic pure materials: organic coir, organic natural latex, natural wool, and organic cotton.",
+   "note": "Two-stage crib mattress (one side for infants, one for toddlers), made in the USA.",
+   "products": [
+    {
+     "name": "Organic Crib Mattress",
+     "url": "https://kalonstudios.com/shop/caravan/organic-crib-mattress/",
+     "store": "Kalon Studios",
+     "price": "$695.00",
+     "ships_from": "US"
+    }
+   ],
+   "outside": [],
+   "read": "2026-12-23",
+   "photos": [
+    {
+     "key": "kalon-studios-organic-crib-mattress",
+     "src": "https://images.kalonstudios.com/cb:EU5d~4b753/w:1620/h:1080/q:90/f:best/ig:avif/https://kalonstudios.com/wp-content/uploads/2015/07/Kalon-Organic-Crib-Mattress-1.jpg"
+    },
+    {
+     "key": "kalon-studios-organic-crib-mattress_2",
+     "src": "https://images.kalonstudios.com/cb:EU5d~4b753/w:1620/h:1080/q:90/f:best/ig:avif/https://kalonstudios.com/wp-content/uploads/2023/10/Echo-677-Edit-Edit.jpg"
+    },
+    {
+     "key": "kalon-studios-organic-crib-mattress_3",
+     "src": "https://images.kalonstudios.com/cb:EU5d~4b753/w:719/h:1080/q:90/f:best/ig:avif/https://kalonstudios.com/wp-content/uploads/2023/10/Echo-709-Edit-Edit.jpg"
+    },
+    {
+     "key": "kalon-studios-organic-crib-mattress_4",
+     "src": "https://images.kalonstudios.com/cb:EU5d~4b753/w:1620/h:1080/q:90/f:best/ig:avif/https://kalonstudios.com/wp-content/uploads/2023/10/Echo-685-Edit-Edit.jpg"
+    },
+    {
+     "key": "kalon-studios-organic-crib-mattress_5",
+     "src": "https://images.kalonstudios.com/cb:EU5d~4b753/w:980/h:798/q:90/f:best/ig:avif/https://kalonstudios.com/wp-content/uploads/2015/07/Dream-BlueLinenMattress-1.jpg"
+    },
+    {
+     "key": "kalon-studios-organic-crib-mattress_6",
+     "src": "https://images.kalonstudios.com/cb:EU5d~4b753/w:1200/h:800/q:90/f:best/ig:avif/https://kalonstudios.com/wp-content/uploads/2016/05/Ticking.jpg"
+    },
+    {
+     "key": "kalon-studios-organic-crib-mattress_7",
+     "src": "https://images.kalonstudios.com/cb:EU5d~4b753/w:1330/h:1080/q:90/f:best/ig:avif/https://kalonstudios.com/wp-content/uploads/2016/05/sdvszd.jpg"
+    },
+    {
+     "key": "kalon-studios-organic-crib-mattress_8",
+     "src": "https://images.kalonstudios.com/cb:EU5d~4b753/w:300/h:300/q:90/rt:fill/g:ce/f:best/ig:avif/https://kalonstudios.com/wp-content/uploads/2015/07/Kalon-Organic-Crib-Mattress-1.jpg"
+    },
+    {
+     "key": "kalon-studios-organic-crib-mattress_9",
+     "src": "https://images.kalonstudios.com/cb:EU5d~4b753/w:600/h:400/q:eco/f:best/ig:avif/https://kalonstudios.com/wp-content/uploads/2015/07/Kalon-Organic-Crib-Mattress-1.jpg"
+    }
+   ],
+   "img": "kalon-studios-organic-crib-mattress",
+   "img_src": "https://images.kalonstudios.com/cb:EU5d~4b753/w:1620/h:1080/q:90/f:best/ig:avif/https://kalonstudios.com/wp-content/uploads/2015/07/Kalon-Organic-Crib-Mattress-1.jpg"
+  },
+  {
+   "id": "keababies-buddy-toddler-pillow",
+   "type": "pillows",
+   "brand": "KeaBabies",
+   "line": "Buddy Toddler Pillow, 10 x 18 in",
+   "uses": [
+    "OEKO-TEX Standard 100 certified cotton"
+   ],
+   "unconfirmed": [
+    "Fill of the pillow",
+    "Whether the cotton is organic (the page names GOTS certificate CU 1042833 without saying which part)",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Fill of the pillow"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "age": {
+    "min_months": 24,
+    "max_months": 60,
+    "text": "toddlers aged 2 to 5 years old"
+   },
+   "quote": "OEKO-TEX 100 Standard Certified Cotton, and GOTS Certified CU 1042833",
+   "note": "Small 10 x 18 in pillow for naps, travel and preschool.",
+   "products": [
+    {
+     "name": "Buddy Toddler Pillow",
+     "url": "https://keababies.com/products/buddy-toddler-pillow",
+     "store": "KeaBabies",
+     "price": "$23.96",
+     "ships_from": "US",
+     "shipping": "Free USA shipping storewide"
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "contains": [],
+   "read": "2026-12-23",
+   "photos": [
+    {
+     "key": "keababies-buddy-toddler-pillow",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20251210_-_Buddy_Toddler_Pillow_Soft_White__Main_1C_1.jpg?v=1781780093"
+    },
+    {
+     "key": "keababies-buddy-toddler-pillow_2",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Buddy_Toddler_Pillow_Soft_White__Listing_2-min.jpg?v=1720410942"
+    },
+    {
+     "key": "keababies-buddy-toddler-pillow_3",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Buddy_Toddler_Pillow_Soft_White__Listing_3-min.jpg?v=1741940043"
+    },
+    {
+     "key": "keababies-buddy-toddler-pillow_4",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Buddy_Toddler_Pillow_Soft_White__Listing_4-min.jpg?v=1741940043"
+    },
+    {
+     "key": "keababies-buddy-toddler-pillow_5",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Buddy_Toddler_Pillow_Soft_White__Listing_5-min.jpg?v=1741940043"
+    },
+    {
+     "key": "keababies-buddy-toddler-pillow_6",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Buddy_Toddler_Pillow_Soft_White__Listing_6-min.jpg?v=1741940043"
+    },
+    {
+     "key": "keababies-buddy-toddler-pillow_7",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Buddy_Toddler_Pillow_Soft_White__Listing_7-min.jpg?v=1741940043"
+    },
+    {
+     "key": "keababies-buddy-toddler-pillow_8",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Buddy_Toddler_Pillow_Soft_White__Listing_8-min.jpg?v=1741940043"
+    },
+    {
+     "key": "keababies-buddy-toddler-pillow_9",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/Buddy_Toddler_Pillow_Soft_White__Listing_9-min.jpg?v=1741940043"
+    },
+    {
+     "key": "keababies-buddy-toddler-pillow_10",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/BuddyToddlerPillow_Savannah_1.jpg?v=1741939531"
+    }
+   ],
+   "img": "keababies-buddy-toddler-pillow",
+   "img_src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20251210_-_Buddy_Toddler_Pillow_Soft_White__Main_1C_1.jpg?v=1781780093"
+  },
+  {
+   "id": "keababies-d-lite-wrap-carrier",
+   "type": "carriers",
+   "brand": "KeaBabies",
+   "line": "D-Lite Wrap Carrier",
+   "uses": [],
+   "unconfirmed": [
+    "Side rings",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Side rings"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "age": {
+    "min_months": 0,
+    "text": "Manufacturer recommended age : 0 month - 3 years"
+   },
+   "quote": "Made with soft, breathable organic cotton, spandex smart stretch fabric",
+   "note": "Pre-shaped wrap with a back-contouring panel and side rings for adjusting; for babies 7 to 44 lb. Out of stock in some colours when read.",
+   "products": [
+    {
+     "name": "D-Lite Wrap Carrier",
+     "url": "https://keababies.com/products/d-lite-wrap-carrier-graphite",
+     "store": "KeaBabies",
+     "price": "$39.96",
+     "ships_from": "US",
+     "shipping": "Free USA shipping storewide"
+    }
+   ],
+   "free": [],
+   "outside": [
+    "Organic cotton and spandex stretch fabric"
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-23",
+   "photos": [
+    {
+     "key": "keababies-d-lite-wrap-carrier",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20231219_-_D-Lite_Baby_Wrap_Trendy_Black_Main_1A..jpg?v=1780992261"
+    },
+    {
+     "key": "keababies-d-lite-wrap-carrier_2",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/D-Lite_Wrap_Carrier_Trendy_Black__Listing_2..jpg?v=1780992911"
+    },
+    {
+     "key": "keababies-d-lite-wrap-carrier_3",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/D-Lite_Wrap_Carrier_Trendy_Black__Listing_3..jpg?v=1780992912"
+    },
+    {
+     "key": "keababies-d-lite-wrap-carrier_4",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/D-Lite_Wrap_Carrier_Trendy_Black__Listing_4._13f72860-f0f7-4b17-bea9-18465f6f6205.jpg?v=1780992911"
+    },
+    {
+     "key": "keababies-d-lite-wrap-carrier_5",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/D-Lite_Wrap_Carrier_Trendy_Black__Listing_5..jpg?v=1780992911"
+    },
+    {
+     "key": "keababies-d-lite-wrap-carrier_6",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/D-Lite_Wrap_Carrier_Trendy_Black__Listing_6..jpg?v=1780992911"
+    },
+    {
+     "key": "keababies-d-lite-wrap-carrier_7",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/D-Lite_Wrap_Carrier_Trendy_Black__Listing_7..jpg?v=1780992912"
+    },
+    {
+     "key": "keababies-d-lite-wrap-carrier_8",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/D-Lite_Wrap_Carrier_Trendy_Black__Listing_8..jpg?v=1780992912"
+    },
+    {
+     "key": "keababies-d-lite-wrap-carrier_9",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/D-Lite_Wrap_Carrier_Trendy_Black__Listing_9..jpg?v=1780992912"
+    },
+    {
+     "key": "keababies-d-lite-wrap-carrier_10",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/products/20230405-DLiteWrapCarrierWarmHearthMain1A-min.jpg?v=1762990331"
+    }
+   ],
+   "img": "keababies-d-lite-wrap-carrier",
+   "img_src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20231219_-_D-Lite_Baby_Wrap_Trendy_Black_Main_1A..jpg?v=1780992261"
+  },
+  {
+   "id": "keababies-lyra-muslin-crib-sheets",
+   "type": "sheets",
+   "brand": "KeaBabies",
+   "line": "Lyra Muslin Crib Sheets, 2-pack",
+   "uses": [
+    "Organic cotton muslin (100%)"
+   ],
+   "unconfirmed": [
+    "SnugFit elastic bands",
+    "Dyes in the prints"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "organic": "yes"
+   },
+   "unstated": {
+    "parts": [
+     "SnugFit elastic bands"
+    ],
+    "color": [
+     "Dyes in the prints"
+    ]
+   },
+   "quote": "crafted from 100% organic cotton muslin",
+   "note": "Two fitted sheets for standard 52 x 28 in crib mattresses 3 to 8 in thick, in printed sets.",
+   "products": [
+    {
+     "name": "2-Pack Lyra Muslin Crib Sheets",
+     "url": "https://keababies.com/products/2-pack-lyra-muslin-crib-sheets",
+     "store": "KeaBabies",
+     "price": "$26.96",
+     "ships_from": "US",
+     "shipping": "Free USA shipping storewide"
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-23",
+   "photos": [
+    {
+     "key": "keababies-lyra-muslin-crib-sheets",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20260429_-_2-Pack_Lyra_Muslin_Crib_Sheets_Woodland_Main_1A_00ee9858-0dec-47a9-9d5a-5539608d0afd.jpg?v=1778635589"
+    },
+    {
+     "key": "keababies-lyra-muslin-crib-sheets_2",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Lyra_Muslin_Crib_Sheets_Woodland__Listing_2_1e9d7db2-93fb-4f0e-bfb3-b7281876ca24.jpg?v=1768178340"
+    },
+    {
+     "key": "keababies-lyra-muslin-crib-sheets_3",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Lyra_Muslin_Crib_Sheets_Woodland__Listing_3_e4876e0d-456f-4418-a733-f62f2613796e.jpg?v=1768178340"
+    },
+    {
+     "key": "keababies-lyra-muslin-crib-sheets_4",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20260227_-_2-Pack_Lyra_Muslin_Crib_Sheets_Woodland__Listing_4..jpg?v=1773838174"
+    },
+    {
+     "key": "keababies-lyra-muslin-crib-sheets_5",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Lyra_Muslin_Crib_Sheets_Woodland__Listing_5_efc0adf7-c1e9-4049-b180-9b0a19ce0f77.jpg?v=1773838174"
+    },
+    {
+     "key": "keababies-lyra-muslin-crib-sheets_6",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Lyra_Muslin_Crib_Sheets_Woodland__Listing_6_226001b6-6225-4a27-9846-11f46c91c1e9.jpg?v=1773838174"
+    },
+    {
+     "key": "keababies-lyra-muslin-crib-sheets_7",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Lyra_Muslin_Crib_Sheets_Woodland__Listing_7_b57107a4-86fe-438d-8dde-88b97e4b94be.jpg?v=1773838174"
+    },
+    {
+     "key": "keababies-lyra-muslin-crib-sheets_8",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Lyra_Muslin_Crib_Sheets_Woodland__Listing_8_00c69e96-5765-42e0-8a1d-ff1aabfbe828.jpg?v=1773838174"
+    },
+    {
+     "key": "keababies-lyra-muslin-crib-sheets_9",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Lyra_Muslin_Crib_Sheets_Woodland__Listing_9_6471f07e-34c2-4ed1-bbc4-7e801adb3b5c.jpg?v=1773838174"
+    },
+    {
+     "key": "keababies-lyra-muslin-crib-sheets_10",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20250724_-_2-Pack_Lyra_Muslin_Crib_Sheets_Nordic_Main_1A.jpg?v=1773838174"
+    }
+   ],
+   "img": "keababies-lyra-muslin-crib-sheets",
+   "img_src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20260429_-_2-Pack_Lyra_Muslin_Crib_Sheets_Woodland_Main_1A_00ee9858-0dec-47a9-9d5a-5539608d0afd.jpg?v=1778635589"
+  },
+  {
+   "id": "mebie-baby-ribbed-bamboo-fleece-quilt",
+   "type": "blankets",
+   "brand": "Mebie Baby",
+   "line": "Ribbed Bamboo Fleece Quilt",
+   "uses": [
+    "Ribbed bamboo fabric"
+   ],
+   "outside": [
+    "Polyester fleece backing"
+   ],
+   "unconfirmed": [
+    "Fibre the bamboo fabric is made into (viscose or other)",
+    "Dyes in the heart print"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes in the heart print"
+    ]
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "quote": "Made with stretchy ribbed bamboo fabric • Includes a warm polyester fleece backing",
+   "note": "59 x 39 in quilt with a heart print, for babies, toddlers and kids.",
+   "products": [
+    {
+     "name": "Love Ribbed Bamboo Fleece Quilt",
+     "url": "https://easytot.com/products/love-ribbed-bamboo-fleece-quilt",
+     "store": "EasyTot",
+     "price": "$49.00",
+     "ships_from": null
+    }
+   ],
+   "free": [],
+   "contains": [],
+   "read": "2026-12-23",
+   "photos": [
+    {
+     "key": "mebie-baby-ribbed-bamboo-fleece-quilt",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/Heart_Ribbed_Bamboo_Fleece_Blanket.jpg?v=1797611013"
+    },
+    {
+     "key": "mebie-baby-ribbed-bamboo-fleece-quilt_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/Z4A1019_websize_3c37ea63-fa2a-4140-a151-2f543c5f7941.jpg?v=1797611012"
+    },
+    {
+     "key": "mebie-baby-ribbed-bamboo-fleece-quilt_3",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/Valentine_s_Collection_Pajama_s_and_Blankets_8079db27-58a3-4976-a357-afc9369c725a.jpg?v=1797611013"
+    },
+    {
+     "key": "mebie-baby-ribbed-bamboo-fleece-quilt_4",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/Z4A0649_websize_dbb1f94c-d596-45cd-944a-006dc572ddc5.jpg?v=1797611013"
+    }
+   ],
+   "img": "mebie-baby-ribbed-bamboo-fleece-quilt",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/Heart_Ribbed_Bamboo_Fleece_Blanket.jpg?v=1797611013"
+  },
+  {
+   "id": "sophie-la-girafe-fanfan-the-fawn",
+   "type": "teethers",
+   "brand": "Sophie la Girafe",
+   "line": "Fanfan the Fawn",
+   "uses": [
+    "Natural rubber (100%) from rubber tree latex",
+    "Food-grade paint (100%)"
+   ],
+   "unconfirmed": [
+    "Pigments in the food-grade paint",
+    "Squeaker"
+   ],
+   "facts": {
+    "main": "yes",
+    "rubber": "unknown",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments in the food-grade paint"
+    ],
+    "parts": [
+     "Squeaker"
+    ]
+   },
+   "contains": [
+    "latex"
+   ],
+   "quote": "Made using 100% natural rubber from rubber tree latex and food-grade paint.",
+   "note": "Sophie’s fawn friend with a squeaker and several chewable parts (ears, legs). Made in China; sold by The Natural Baby Co.",
+   "products": [
+    {
+     "name": "Sophie la Giraffe- Fanfan Fawn Brown",
+     "url": "https://www.thenaturalbabyco.com/products/sophie-la-giraffe-fanfan-fawn-brown",
+     "store": "The Natural Baby Co",
+     "price": "$35.98",
+     "ships_from": "US"
+    }
+   ],
+   "free": [],
+   "outside": [],
+   "standards": [],
+   "read": "2026-12-23",
+   "photos": [
+    {
+     "key": "sophie-la-girafe-fanfan-the-fawn",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/fan2.png?v=1704854272"
+    },
+    {
+     "key": "sophie-la-girafe-fanfan-the-fawn_2",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/fanfan.png?v=1704854268"
+    },
+    {
+     "key": "sophie-la-girafe-fanfan-the-fawn_3",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/fan5.png?v=1704854270"
+    },
+    {
+     "key": "sophie-la-girafe-fanfan-the-fawn_4",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/fan4.png?v=1704854266"
+    },
+    {
+     "key": "sophie-la-girafe-fanfan-the-fawn_5",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/fan3.png?v=1704854269"
+    }
+   ],
+   "img": "sophie-la-girafe-fanfan-the-fawn",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/files/fan2.png?v=1704854272"
+  },
+  {
+   "id": "sprout-kids-8-inch-memory-foam-mattress",
+   "type": "mattresses",
+   "brand": "Sprout",
+   "line": "8-Inch Memory Foam Mattress (twin)",
+   "uses": [],
+   "outside": [
+    "Polyurethane foam core (75%) and memory foam (25%)",
+    "Top cover of 89% polyester, 10% organic cotton and 1% spandex",
+    "Polyester bottom cover (100%)"
+   ],
+   "free": [
+    "PFCs/PFAS in covers and linings",
+    "Fiberglass in the fire socks"
+   ],
+   "unconfirmed": [
+    "Material of the protective inner lining and fire sock",
+    "How the mattress meets flammability standards",
+    "Zipper"
+   ],
+   "facts": {
+    "main": "no",
+    "finish": "yes",
+    "flame": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "flame": [
+     "How the mattress meets flammability standards"
+    ],
+    "parts": [
+     "Zipper"
+    ]
+   },
+   "quote": "Dual-Foam Core: Made with 75% polyurethane foam and 25% memory foam for a balance of support and cushioning. Removable, Washable Cover: Textured top cover made with 89% polyester, 10% organic cotton, and 1% spandex.",
+   "note": "Twin, 8 in thick, for kids’ beds; filled and finished in Utah. The page says the foam is CertiPUR-US certified and the mattress GREENGUARD Gold certified.",
+   "products": [
+    {
+     "name": "8-Inch Memory Foam Mattress - Twin",
+     "url": "https://sprout-kids.com/products/8-inch-memory-foam-mattress",
+     "store": "Sprout Kids",
+     "price": "$375.00",
+     "ships_from": "US"
+    }
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-23",
+   "photos": [
+    {
+     "key": "sprout-kids-8-inch-memory-foam-mattress",
+     "src": "https://cdn.shopify.com/s/files/1/0067/2522/files/CertiPUR-US_1.png?v=1797030190"
+    },
+    {
+     "key": "sprout-kids-8-inch-memory-foam-mattress_2",
+     "src": "https://cdn.shopify.com/s/files/1/0067/2522/files/CertiPUR-US_2.png?v=1797030205"
+    }
+   ],
+   "img": "sprout-kids-8-inch-memory-foam-mattress",
+   "img_src": "https://cdn.shopify.com/s/files/1/0067/2522/files/CertiPUR-US_1.png?v=1797030190"
+  },
+  {
+   "id": "tikiri-havah-bunny-squeaker-toy",
+   "type": "rattles",
+   "brand": "Tikiri",
+   "line": "Havah the Bunny, all-rubber squeaker toy",
+   "uses": [
+    "Organic natural rubber (GOLS certified latex)"
+   ],
+   "free": [
+    "BPA, phthalates and PVC"
+   ],
+   "unconfirmed": [
+    "Colouring of the bunny",
+    "Squeaker"
+   ],
+   "facts": {
+    "main": "yes",
+    "rubber": "yes",
+    "organic": "yes",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Colouring of the bunny"
+    ],
+    "parts": [
+     "Squeaker"
+    ]
+   },
+   "standards": [
+    "gols",
+    "us-toy"
+   ],
+   "contains": [
+    "latex"
+   ],
+   "age": {
+    "min_months": 0,
+    "text": "Recommended Age: 0+"
+   },
+   "quote": "Toy is made from pure organic natural rubber. Certified non-toxic, BPA free, Phthalate free and PVC free.",
+   "note": "6.3 in squeaker bunny. Made in Sri Lanka; sold by The Natural Baby Co.",
+   "products": [
+    {
+     "name": "Tikiri Havah the Bunny-All Rubber Squeaker Toy",
+     "url": "https://www.thenaturalbabyco.com/products/tikiri-havah-the-bunny-all-rubber-squeaker-toy",
+     "store": "The Natural Baby Co",
+     "price": "$24.00",
+     "ships_from": "US"
+    }
+   ],
+   "outside": [],
+   "read": "2026-12-23",
+   "photos": [
+    {
+     "key": "tikiri-havah-bunny-squeaker-toy",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/products/ScreenShot2023-01-25at10.28.12PM.png?v=1685292062"
+    },
+    {
+     "key": "tikiri-havah-bunny-squeaker-toy_2",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/products/ScreenShot2023-01-25at10.28.38PM.png?v=1685292080"
+    }
+   ],
+   "img": "tikiri-havah-bunny-squeaker-toy",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/products/ScreenShot2023-01-25at10.28.12PM.png?v=1685292062"
   }
  ]
 }
