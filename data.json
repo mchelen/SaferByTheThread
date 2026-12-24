@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -79797,6 +79797,1170 @@
    ],
    "img": "tikiri-havah-bunny-squeaker-toy",
    "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/products/ScreenShot2023-01-25at10.28.12PM.png?v=1685292062"
+  },
+  {
+   "id": "1canoe2-freshwater-fish-muslin-swaddle",
+   "type": "sleep-sacks",
+   "brand": "1canoe2",
+   "line": "Freshwater Fish Muslin Baby Swaddle Blanket, 47 x 47 in",
+   "uses": [
+    "Bamboo rayon (70%)",
+    "Cotton muslin (30%)"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Dyes and print",
+    "Thread"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes and print"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Material | 70% bamboo rayon, 30% muslin cotton",
+   "note": "Muslin swaddle printed with hand-painted freshwater fish. Sold by Enlightened Baby.",
+   "products": [
+    {
+     "name": "Freshwater Fish Muslin Baby Swaddle Blanket | 1canoe2 | One Canoe Two Paper Co.",
+     "url": "https://enlightenedbaby.com/products/freshwater-fish-muslin-baby-swaddle-blanket",
+     "price": "$26.99",
+     "store": "Enlightened Baby",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-24",
+   "photos": [
+    {
+     "key": "1canoe2-freshwater-fish-muslin-swaddle",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/2bb5c0a4001c1f12d336095a316b7e148e12eaf07974444db67954aaa2bb523e.jpg?v=1790279789"
+    },
+    {
+     "key": "1canoe2-freshwater-fish-muslin-swaddle_2",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/4ba5f7f4a61b95b8da48e998b39a6eeb333f84c9211a1f9bff17c3b1cd4f44eb.jpg?v=1790279791"
+    }
+   ],
+   "img": "1canoe2-freshwater-fish-muslin-swaddle",
+   "img_src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/2bb5c0a4001c1f12d336095a316b7e148e12eaf07974444db67954aaa2bb523e.jpg?v=1790279789"
+  },
+  {
+   "id": "beaba-2-in-1-glass-training-bottle",
+   "type": "cups",
+   "brand": "Béaba",
+   "line": "2-in-1 Glass Training Bottle, 7 fl oz (nipple and spout)",
+   "uses": [
+    "Glass bottle (main body)",
+    "Silicone cover (removable)"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Material of the nipple and spout",
+    "Material of the two rings",
+    "Material of the removable handles",
+    "Material of the lid",
+    "Silicone testing (no LFGB or French test named)"
+   ],
+   "facts": {
+    "main": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the nipple and spout",
+     "Material of the two rings",
+     "Material of the removable handles",
+     "Material of the lid"
+    ],
+    "silicone": [
+     "Silicone testing (no LFGB or French test named)"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 4,
+    "text": "4mo+"
+   },
+   "quote": "Removable silicone cover: protects the glass bottle and ensures better grip",
+   "note": "Glass bottle that takes a bottle nipple or a drinking spout, with removable handles and a lid. Read in Pink.",
+   "products": [
+    {
+     "name": "2-in-1 Glass Training Bottle",
+     "url": "https://beaba.us/products/training-bottle-7fl-oz",
+     "price": "$25.99",
+     "store": "Béaba",
+     "ships_from": null,
+     "shipping": "Free shipping on orders $140*"
+    }
+   ],
+   "read": "2026-12-24",
+   "photos": [
+    {
+     "key": "beaba-2-in-1-glass-training-bottle",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913520_product_face_1_acc1fcd5-1e33-429e-b52f-39d428969365.jpg?v=1787082105"
+    },
+    {
+     "key": "beaba-2-in-1-glass-training-bottle_2",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913520_product_amb_2_9f613560-909c-4156-b309-dfa64c680304.jpg?v=1787082208"
+    },
+    {
+     "key": "beaba-2-in-1-glass-training-bottle_3",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913520_product_face_3.jpg?v=1787082655"
+    }
+   ],
+   "img": "beaba-2-in-1-glass-training-bottle",
+   "img_src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913520_product_face_1_acc1fcd5-1e33-429e-b52f-39d428969365.jpg?v=1787082105"
+  },
+  {
+   "id": "beaba-stainless-steel-straw-cup",
+   "type": "cups",
+   "brand": "Béaba",
+   "line": "Stainless Steel Straw Cup, 8.5 fl oz (double-walled)",
+   "uses": [
+    "Double-walled stainless steel 316"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Material of the sliding lid",
+    "Material of the straw and valve",
+    "Material of the removable handles",
+    "Colour coating"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the sliding lid",
+     "Material of the straw and valve",
+     "Material of the removable handles"
+    ],
+    "color": [
+     "Colour coating"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Double-walled stainless steel: helps maintain the temperature of its contents (cool: 10h / hot: 5h)",
+   "note": "Insulated toddler straw cup with a sliding lid that covers the straw and removable handles. Colours Rain, Rose, Sage Green, Charcoal, Oat.",
+   "products": [
+    {
+     "name": "Stainless Steel Straw Cup 8.5 fl. oz.",
+     "url": "https://beaba.us/products/stainless-steel-straw-cup-8-5-fl-oz",
+     "price": "$24.99",
+     "store": "Béaba",
+     "ships_from": null,
+     "shipping": "Free shipping on orders $140*"
+    }
+   ],
+   "read": "2026-12-24",
+   "photos": [
+    {
+     "key": "beaba-stainless-steel-straw-cup",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913481_product_face_1.jpg?v=1755759762"
+    },
+    {
+     "key": "beaba-stainless-steel-straw-cup_2",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913536_product_3-4_1.jpg?v=1755759763"
+    },
+    {
+     "key": "beaba-stainless-steel-straw-cup_3",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913536_product_zoom_1.jpg?v=1755759763"
+    },
+    {
+     "key": "beaba-stainless-steel-straw-cup_4",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913536_product_zoom_2.jpg?v=1755759763"
+    },
+    {
+     "key": "beaba-stainless-steel-straw-cup_5",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913482_product_zoom_1.jpg?v=1755759768"
+    },
+    {
+     "key": "beaba-stainless-steel-straw-cup_6",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913482_product_amb_3.jpg?v=1755759767"
+    },
+    {
+     "key": "beaba-stainless-steel-straw-cup_7",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913535_product_amb_5a.jpg?v=1793289604"
+    },
+    {
+     "key": "beaba-stainless-steel-straw-cup_8",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913535_product_amb_6a.jpg?v=1793289628"
+    },
+    {
+     "key": "beaba-stainless-steel-straw-cup_9",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913587_product_3-4_1.jpg?v=1755759767"
+    },
+    {
+     "key": "beaba-stainless-steel-straw-cup_10",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913587_product_zoom_1.jpg?v=1755759773"
+    }
+   ],
+   "img": "beaba-stainless-steel-straw-cup",
+   "img_src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913481_product_face_1.jpg?v=1755759762"
+  },
+  {
+   "id": "blueberry-hill-organic-knit-swaddle",
+   "type": "sleep-sacks",
+   "brand": "The Blueberry Hill",
+   "line": "Organic Knit Swaddle Blanket (double-layered)",
+   "uses": [
+    "GOTS organic cotton (100%)"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Dyes",
+    "Thread"
+   ],
+   "facts": {
+    "main": "yes",
+    "organic": "yes",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [
+    "gots"
+   ],
+   "contains": [],
+   "quote": "100% GOTS Organic Cotton • Double-layered for extra softness and comfort",
+   "note": "Double-layer knit swaddle blanket, designed in Salt Lake City. Colours Nautical Ocean (sold out when read), Pink Rose, Bee.",
+   "products": [
+    {
+     "name": "Organic Knit Swaddle Blanket",
+     "url": "https://woodlandmod.com/products/knit-swaddle-blanket",
+     "price": "$42.00",
+     "store": "Woodland Mod",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-24",
+   "photos": [
+    {
+     "key": "blueberry-hill-organic-knit-swaddle",
+     "src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/knitswaddleblanketnautical.png?v=1783110995"
+    },
+    {
+     "key": "blueberry-hill-organic-knit-swaddle_2",
+     "src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/869781e1-5d20-4d9c-bafe-371708643e42.png?v=1783105294"
+    },
+    {
+     "key": "blueberry-hill-organic-knit-swaddle_3",
+     "src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/7f7207d3-597a-4e87-ae8f-92161b144a93.png?v=1783105295"
+    },
+    {
+     "key": "blueberry-hill-organic-knit-swaddle_4",
+     "src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/124e1086-478a-4ab3-9e2e-cb20a843ff19.png?v=1788464195"
+    },
+    {
+     "key": "blueberry-hill-organic-knit-swaddle_5",
+     "src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/knitswaddleblanketrose.png?v=1783110948"
+    }
+   ],
+   "img": "blueberry-hill-organic-knit-swaddle",
+   "img_src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/knitswaddleblanketnautical.png?v=1783110995"
+  },
+  {
+   "id": "cloth-eez-double-weave-muslin-swaddle",
+   "type": "sleep-sacks",
+   "brand": "Cloth-eez",
+   "line": "Double Weave Muslin Swaddle Blanket / XLarge Diaper, about 36 x 36 in washed",
+   "uses": [
+    "Unbleached organic cotton double weave muslin (100% cotton)"
+   ],
+   "free": [
+    "Dye-free"
+   ],
+   "outside": [
+    "Polyester or nylon trim"
+   ],
+   "unconfirmed": [
+    "Thread"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "no",
+    "color": "yes",
+    "organic": "no"
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "contains": [],
+   "quote": "Content: made out of organic cotton, but the final product is not certified. It is certified to OKEO-TEX Standard 100 and the certificate number is 20.HPK.35238. 100% cotton, exclusive of trim. Trim is polyester or nylon for strength.",
+   "note": "Double-woven cotton gauze square sold as a swaddle, receiving blanket or toddler flat diaper; sold individually, only at Green Mountain Diapers. Made in Pakistan.",
+   "products": [
+    {
+     "name": "Cloth-eez Double Weave Muslin Swaddle Blanket - XLarge Diaper",
+     "url": "https://www.greenmountaindiapers.com/products/gauze-flat-diaper",
+     "price": "$12.95",
+     "store": "Green Mountain Diapers",
+     "ships_from": "US",
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2026-12-24",
+   "photos": [
+    {
+     "key": "cloth-eez-double-weave-muslin-swaddle",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/products/muslinswaddle1024.jpg?v=1651009471"
+    },
+    {
+     "key": "cloth-eez-double-weave-muslin-swaddle_2",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/products/muslin-swaddle-closeup1800.jpg?v=1651009471"
+    },
+    {
+     "key": "cloth-eez-double-weave-muslin-swaddle_3",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/products/swaddlecloseup1536.jpg?v=1651009471"
+    },
+    {
+     "key": "cloth-eez-double-weave-muslin-swaddle_4",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/swaddlealloutside-names-1330.jpg?v=1687010733"
+    }
+   ],
+   "img": "cloth-eez-double-weave-muslin-swaddle",
+   "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/products/muslinswaddle1024.jpg?v=1651009471"
+  },
+  {
+   "id": "crane-baby-violet-floral-ruffle-quilted-play-mat",
+   "type": "mats",
+   "brand": "Crane Baby",
+   "line": "Violet Floral Ruffle Quilted Baby Play Mat, 40 x 40 in",
+   "uses": [
+    "Cotton sateen (100%) exterior"
+   ],
+   "free": [],
+   "outside": [
+    "Polyester filler"
+   ],
+   "unconfirmed": [
+    "Dyes and print",
+    "Thread"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes and print"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "100% Cotton Sateen exterior. Polyester filler",
+   "note": "Padded quilted play mat with ruffle trim. Designed in the USA, made in India.",
+   "products": [
+    {
+     "name": "Violet Floral Ruffle Quilted Baby Play Mat by Crane Baby",
+     "url": "https://enlightenedbaby.com/products/violet-floral-ruffle-quilted-baby-play-mat",
+     "price": "$69.99",
+     "store": "Enlightened Baby",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-24",
+   "photos": [
+    {
+     "key": "crane-baby-violet-floral-ruffle-quilted-play-mat",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/4a47725270a06e1d2c2e195ee0a0e1ca1260e2c4d844c1c71e526351c2c401f3.jpg?v=1789498390"
+    },
+    {
+     "key": "crane-baby-violet-floral-ruffle-quilted-play-mat_2",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/7112176259bbc2f8302a05263b442dd74e05c6a09356ae1c66a887f3031d09b6.jpg?v=1789498392"
+    },
+    {
+     "key": "crane-baby-violet-floral-ruffle-quilted-play-mat_3",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/413bac2e11a05aa49dbd19034f689f19104e7c617f1c874955a80178ab2b8d43.jpg?v=1789498392"
+    },
+    {
+     "key": "crane-baby-violet-floral-ruffle-quilted-play-mat_4",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/df48cf050eecc40d109686b90f3df665ee581c8cda096cd2eb1c55de732f2045.jpg?v=1789498392"
+    },
+    {
+     "key": "crane-baby-violet-floral-ruffle-quilted-play-mat_5",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/ccef124c91614a16e6da056ce72a01820c67c081413961a7bad56d43cb5a7601.jpg?v=1789498392"
+    },
+    {
+     "key": "crane-baby-violet-floral-ruffle-quilted-play-mat_6",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/17dc3cf0a88ae66c66804f5a58d6e4a0e2e57fe14b4b8515e4d8c0e73f41ed62.jpg?v=1789498392"
+    },
+    {
+     "key": "crane-baby-violet-floral-ruffle-quilted-play-mat_7",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/587396a3b725172ccde0a0005d1b757e37e18fb60c7cf74a7cd85169ad7a2243.jpg?v=1789498392"
+    },
+    {
+     "key": "crane-baby-violet-floral-ruffle-quilted-play-mat_8",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/80f73042ea8fb1d3bb1eaea218ab98aac4faf4a629f57ce4e07ccd8e7bac17fb.jpg?v=1789498392"
+    }
+   ],
+   "img": "crane-baby-violet-floral-ruffle-quilted-play-mat",
+   "img_src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/4a47725270a06e1d2c2e195ee0a0e1ca1260e2c4d844c1c71e526351c2c401f3.jpg?v=1789498390"
+  },
+  {
+   "id": "disana-boiled-wool-vest",
+   "type": "clothes",
+   "brand": "Disana",
+   "line": "Boiled Wool Vest with zipper, 6 months to 4 years",
+   "uses": [
+    "GOTS certified organic merino wool (100%), boiled"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Zipper",
+    "Dyes",
+    "Thread"
+   ],
+   "facts": {
+    "main": "yes",
+    "organic": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "wool": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Zipper"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [
+    "gots"
+   ],
+   "contains": [],
+   "age": {
+    "min_months": 6,
+    "max_months": 48,
+    "text": "Size 6-12 months, 74/80 cm Size 12-24 months, 86/92 cm (1-2 years) Size 3-4 years, 98-104"
+   },
+   "quote": "Disana Boiled Wool Vest with a zipper. GOTS certified organic merino wool. Made in Germany.",
+   "note": "Sleeveless zip vest with a knitted collar; hand wash. Sold by Green Mountain Diapers, which says current stock is all there is for winter 2026-2027.",
+   "products": [
+    {
+     "name": "Disana Boiled Wool Vest",
+     "url": "https://www.greenmountaindiapers.com/products/disana-vest",
+     "price": "$68.95",
+     "store": "Green Mountain Diapers",
+     "ships_from": "US",
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2026-12-24",
+   "photos": [
+    {
+     "key": "disana-boiled-wool-vest",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/vesteucaylyptus.jpg?v=1757355555"
+    },
+    {
+     "key": "disana-boiled-wool-vest_2",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/vest-grey1900.jpg?v=1760799234"
+    },
+    {
+     "key": "disana-boiled-wool-vest_3",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/vest-grey-back1900.jpg?v=1760799234"
+    },
+    {
+     "key": "disana-boiled-wool-vest_4",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/vest-orange-baby1900.jpg?v=1755724106"
+    },
+    {
+     "key": "disana-boiled-wool-vest_5",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/disanaBoiled-Wool-Vestolvie.jpg?v=1755724106"
+    },
+    {
+     "key": "disana-boiled-wool-vest_6",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/vest-pacific-baby1900.jpg?v=1755724106"
+    },
+    {
+     "key": "disana-boiled-wool-vest_7",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/disanavestgirlzipping.jpg?v=1755724106"
+    },
+    {
+     "key": "disana-boiled-wool-vest_8",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/vestsizechart.jpg?v=1755724106"
+    },
+    {
+     "key": "disana-boiled-wool-vest_9",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/vests1600.jpg?v=1755724106"
+    },
+    {
+     "key": "disana-boiled-wool-vest_10",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/disana-vest-colors1900.jpg?v=1755724106"
+    }
+   ],
+   "img": "disana-boiled-wool-vest",
+   "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/files/vesteucaylyptus.jpg?v=1757355555"
+  },
+  {
+   "id": "keababies-isla-waterproof-changing-pad-covers",
+   "type": "changing-pads",
+   "brand": "KeaBabies",
+   "line": "Isla Protect+ Waterproof Changing Pad Covers (2-pack, 32 x 16 in)",
+   "uses": [
+    "Viscose derived from bamboo"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Material of the waterproof layer",
+    "SnugFit bands",
+    "Dyes in the prints"
+   ],
+   "facts": {
+    "main": "unknown",
+    "finish": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the waterproof layer"
+    ],
+    "finish": [
+     "Material of the waterproof layer"
+    ],
+    "color": [
+     "Dyes in the prints"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "the KeaBabies Isla Protect+ Waterproof Changing Pad Cover, made from viscose derived from bamboo, is perfect for your baby's diaper changes.",
+   "note": "Fitted covers with a waterproof layer and buckle holes for safety straps; fit 32 x 16 x 5 in contoured pads. Colours Elly, Soft White, Sage.",
+   "products": [
+    {
+     "name": "2-Pack Isla [Protect+] Waterproof Changing Pad Covers",
+     "url": "https://keababies.com/products/2-pack-isla-protect-waterproof-changing-pad-covers",
+     "price": "$19.96",
+     "store": "KeaBabies",
+     "ships_from": null,
+     "shipping": "Free USA shipping storewide"
+    }
+   ],
+   "read": "2026-12-24",
+   "photos": [
+    {
+     "key": "keababies-isla-waterproof-changing-pad-covers",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20260123_-_2_Pack_Isla_Protect_Waterproof_Changing_Pad_Covers_Elly_Main_1A.jpg?v=1772605984"
+    },
+    {
+     "key": "keababies-isla-waterproof-changing-pad-covers_2",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Isla_Protect_Waterproof_Changing_Pad_Covers_Elly_Listing_2.jpg?v=1772605984"
+    },
+    {
+     "key": "keababies-isla-waterproof-changing-pad-covers_3",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Isla_Protect_Waterproof_Changing_Pad_Covers_Elly_Listing_3.jpg?v=1772605984"
+    },
+    {
+     "key": "keababies-isla-waterproof-changing-pad-covers_4",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Isla_Protect_Waterproof_Changing_Pad_Covers_Elly_Listing_4.jpg?v=1772605984"
+    },
+    {
+     "key": "keababies-isla-waterproof-changing-pad-covers_5",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Isla_Protect_Waterproof_Changing_Pad_Covers_Elly_Listing_5.jpg?v=1772605984"
+    },
+    {
+     "key": "keababies-isla-waterproof-changing-pad-covers_6",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Isla_Protect_Waterproof_Changing_Pad_Covers_Elly_Listing_6.jpg?v=1772605983"
+    },
+    {
+     "key": "keababies-isla-waterproof-changing-pad-covers_7",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Isla_Protect_Waterproof_Changing_Pad_Covers_Elly_Listing_7.jpg?v=1772605984"
+    },
+    {
+     "key": "keababies-isla-waterproof-changing-pad-covers_8",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Isla_Protect_Waterproof_Changing_Pad_Covers_Elly_Listing_8.jpg?v=1772605984"
+    },
+    {
+     "key": "keababies-isla-waterproof-changing-pad-covers_9",
+     "src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/2-Pack_Isla_Protect_Waterproof_Changing_Pad_Covers_Elly_Listing_9.jpg?v=1772605984"
+    }
+   ],
+   "img": "keababies-isla-waterproof-changing-pad-covers",
+   "img_src": "https://cdn.shopify.com/s/files/1/0079/7704/1977/files/20260123_-_2_Pack_Isla_Protect_Waterproof_Changing_Pad_Covers_Elly_Main_1A.jpg?v=1772605984"
+  },
+  {
+   "id": "mother-ease-air-flow-cover",
+   "type": "diapers",
+   "brand": "Mother-ease",
+   "line": "Air-Flow Diaper Cover, sizes Medium (10-20 lb) to XX-Large",
+   "uses": [],
+   "free": [],
+   "outside": [
+    "Polyester/polyurethane laminate (100%)"
+   ],
+   "unconfirmed": [
+    "Snaps",
+    "Elastic"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Snaps",
+     "Elastic"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Fabric content: 100% polyester/polyurethane laminate. Made in Canada",
+   "note": "Snap-on waterproof cover for fitted or fastened cloth diapers, with gaps between the side snaps. XS and Small are on a separate page. Some colours marked down to $15.72.",
+   "products": [
+    {
+     "name": "Mother-ease Air-Flow Cover - Medium and Up",
+     "url": "https://www.greenmountaindiapers.com/products/mother-ease-air-flow-cover-medium",
+     "price": "$18.50",
+     "store": "Green Mountain Diapers",
+     "ships_from": "US",
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2026-12-24",
+   "photos": [
+    {
+     "key": "mother-ease-air-flow-cover",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/moth-afbeekind.jpg?v=1767725172"
+    },
+    {
+     "key": "mother-ease-air-flow-cover_2",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mothafc-cozyfox1000.jpg?v=1782869934"
+    },
+    {
+     "key": "mother-ease-air-flow-cover_3",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/moth-af-bears-medium1024.jpg?v=1767725172"
+    },
+    {
+     "key": "mother-ease-air-flow-cover_4",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/Mother-ease-Air-Flow-Cover-Med-Lg-XL-Blush-Triangles1000.jpg?v=1763671265"
+    },
+    {
+     "key": "mother-ease-air-flow-cover_5",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/AFC-M-L-XL-Art-Nylon.webp?v=1763671265"
+    },
+    {
+     "key": "mother-ease-air-flow-cover_6",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mothaf-dino_a58e65af-2fdc-46a1-b8a1-c19e2edb7fb9.jpg?v=1763671265"
+    },
+    {
+     "key": "mother-ease-air-flow-cover_7",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mothaf-navymedium.jpg?v=1763671265"
+    },
+    {
+     "key": "mother-ease-air-flow-cover_8",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mothaf-flight_b5153b3f-2a1f-4c4e-b69d-5a93bd817da3.jpg?v=1763671265"
+    },
+    {
+     "key": "mother-ease-air-flow-cover_9",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/Mother-ease-Air-Flow-Cover-Medium-White_9c626021-8dee-4796-92c2-649d946ea826.webp?v=1763671265"
+    },
+    {
+     "key": "mother-ease-air-flow-cover_10",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/AFC-M-L-XL-Math-Nylon_706d48d8-2312-4a80-ad24-1e41b4932113.webp?v=1763671265"
+    }
+   ],
+   "img": "mother-ease-air-flow-cover",
+   "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/files/moth-afbeekind.jpg?v=1767725172"
+  },
+  {
+   "id": "mushie-silicone-pacifier-clip-hera",
+   "type": "pacifiers",
+   "brand": "Mushie",
+   "line": "Silicone Pacifier Clip, Hera (single-colour bead stack)",
+   "uses": [
+    "Food-grade silicone (100%) beads"
+   ],
+   "free": [
+    "BPA",
+    "BPS",
+    "PVC",
+    "Phthalates"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Clasp material (the description says silicone; photo captions say metal or wooden)",
+    "Loop cord",
+    "Pigments",
+    "Silicone testing standard"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "silicone": "unknown",
+    "lead": "yes"
+   },
+   "unstated": {
+    "parts": [
+     "Clasp material (the description says silicone; photo captions say metal or wooden)",
+     "Loop cord"
+    ],
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "standards": [
+    "us-toy"
+   ],
+   "contains": [],
+   "quote": "Made from 100% food-grade silicone, our clip features a silicone clasp that brings a modern take to a traditional favorite.",
+   "note": "Pacifier clip with one stack of silicone beads, 8 in long. The page says it is third-party tested to CPSIA, ASTM and Prop 65.",
+   "products": [
+    {
+     "name": "Silicone Pacifier Clip | Hera",
+     "url": "https://mushie.com/products/silicone-pacifier-clip-hera",
+     "price": "$14.99",
+     "store": "Mushie",
+     "ships_from": null,
+     "shipping": "Free Shipping for US orders $75+"
+    }
+   ],
+   "read": "2026-12-24",
+   "photos": [
+    {
+     "key": "mushie-silicone-pacifier-clip-hera",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Hera_ShiftingSand.jpg?v=1759349505"
+    },
+    {
+     "key": "mushie-silicone-pacifier-clip-hera_2",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Pacifier-Clip-Hera-Info.jpg?v=1768510558"
+    },
+    {
+     "key": "mushie-silicone-pacifier-clip-hera_3",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/flatlays_may4--28_e9fec6a1-9642-43a9-ad1e-a2b5f7d7319b.jpg?v=1768510558"
+    },
+    {
+     "key": "mushie-silicone-pacifier-clip-hera_4",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/products/WRAPS_day2-104_534d717c-d1d9-48ac-a07d-814247bbea76.jpg?v=1770834544"
+    },
+    {
+     "key": "mushie-silicone-pacifier-clip-hera_5",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/products/shoot_baby-20_c34b4237-7f31-4a61-9f51-399c5122a792.jpg?v=1770834544"
+    },
+    {
+     "key": "mushie-silicone-pacifier-clip-hera_6",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/products/babies_shoot-41_6ec1d547-75f8-4614-8dc0-c67e24798212.jpg?v=1770834544"
+    },
+    {
+     "key": "mushie-silicone-pacifier-clip-hera_7",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/products/baby_shoot_13-12-4.jpg?v=1770834544"
+    },
+    {
+     "key": "mushie-silicone-pacifier-clip-hera_8",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/ashley_08.03-20_e250c4e4-142f-4866-99a7-b3063d6fcb05.jpg?v=1770834544"
+    },
+    {
+     "key": "mushie-silicone-pacifier-clip-hera_9",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/products/day2_1-230.jpg?v=1770834544"
+    },
+    {
+     "key": "mushie-silicone-pacifier-clip-hera_10",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/babay_bee-8_1.jpg?v=1770834544"
+    }
+   ],
+   "img": "mushie-silicone-pacifier-clip-hera",
+   "img_src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Hera_ShiftingSand.jpg?v=1759349505"
+  },
+  {
+   "id": "quut-clouds-eva-foam-playmat",
+   "type": "mats",
+   "brand": "Quut",
+   "line": "Clouds EVA Foam Playmat (interlocking cloud pieces)",
+   "uses": [],
+   "free": [],
+   "outside": [
+    "EVA foam"
+   ],
+   "unconfirmed": [
+    "Colourants in the foam"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Colourants in the foam"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Material: EVA foam.",
+   "note": "Cloud-shaped foam pieces that fit together; large is 10 pieces, 175 × 145 cm and 12 mm thick, small is 6 pieces. Colours Blush Rose and Pearl Gray.",
+   "products": [
+    {
+     "name": "Quut Clouds EVA Foam Playmat",
+     "url": "https://thebabypenguin.com/products/clouds-playmat-soft-eva-foam-baby-playmat",
+     "price": "$130.00 (large)",
+     "store": "The Baby Penguin",
+     "ships_from": "US",
+     "shipping": "Free standard shipping on orders of $50 or more within the contiguous United States"
+    }
+   ],
+   "read": "2026-12-24",
+   "photos": [
+    {
+     "key": "quut-clouds-eva-foam-playmat",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Clouds-Playmat-_-Soft-EVA-Foam-Baby-Playmat-Quut-Toys-USA-128028977.webp?v=1781468619"
+    },
+    {
+     "key": "quut-clouds-eva-foam-playmat_2",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Clouds-Playmat-_-Soft-EVA-Foam-Baby-Playmat-Quut-Toys-USA-128029074.webp?v=1781468620"
+    },
+    {
+     "key": "quut-clouds-eva-foam-playmat_3",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Clouds-Playmat-_-Soft-EVA-Foam-Baby-Playmat-Quut-Toys-USA-128029141.webp?v=1781468622"
+    },
+    {
+     "key": "quut-clouds-eva-foam-playmat_4",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Clouds-Playmat-_-Soft-EVA-Foam-Baby-Playmat-Quut-Toys-USA-128029287.webp?v=1781468623"
+    },
+    {
+     "key": "quut-clouds-eva-foam-playmat_5",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Clouds-Playmat-_-Soft-EVA-Foam-Baby-Playmat-Quut-Toys-USA-128029392.webp?v=1781468626"
+    },
+    {
+     "key": "quut-clouds-eva-foam-playmat_6",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Clouds-Playmat-_-Soft-EVA-Foam-Baby-Playmat-Quut-Toys-USA-128029493.webp?v=1781468628"
+    },
+    {
+     "key": "quut-clouds-eva-foam-playmat_7",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Clouds-Playmat-_-Soft-EVA-Foam-Baby-Playmat-Quut-Toys-USA-128029724.webp?v=1781468634"
+    },
+    {
+     "key": "quut-clouds-eva-foam-playmat_8",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Clouds-Playmat-_-Soft-EVA-Foam-Baby-Playmat-Quut-Toys-USA-128029884.webp?v=1781468636"
+    },
+    {
+     "key": "quut-clouds-eva-foam-playmat_9",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Clouds-Playmat-_-Soft-EVA-Foam-Baby-Playmat-Quut-Toys-USA-128029962.webp?v=1781468638"
+    }
+   ],
+   "img": "quut-clouds-eva-foam-playmat",
+   "img_src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Clouds-Playmat-_-Soft-EVA-Foam-Baby-Playmat-Quut-Toys-USA-128028977.webp?v=1781468619"
+  },
+  {
+   "id": "sarahs-silks-mini-white-playsilk-set",
+   "type": "silks",
+   "brand": "Sarah’s Silks",
+   "line": "Mini White Playsilk Set of 3, 21 x 21 in (for dyeing)",
+   "uses": [
+    "Mulberry silk (100%)"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Whether the white silk is dyed, bleached or untreated",
+    "Thread of the hems"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Whether the white silk is dyed, bleached or untreated"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Includes three white Mini Playsilks, each measuring 21 x 21 inches, made from gorgeous, lightweight (5 momme), 100% pure mulberry silk. Dye not included.",
+   "note": "Three white mini playsilks sold for dyeing at home; dye not included.",
+   "products": [
+    {
+     "name": "Mini White Playsilk Set of 3",
+     "url": "https://www.sarahssilks.com/products/mini-white-playsilk-set",
+     "price": "$16.20 (sale; was $36.00)",
+     "store": "Sarah’s Silks",
+     "ships_from": "US",
+     "shipping": "Free Standard Shipping on US Orders $99+"
+    }
+   ],
+   "read": "2026-12-24",
+   "photos": [
+    {
+     "key": "sarahs-silks-mini-white-playsilk-set",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/MiniPlaysilks10.jpg?v=1773687880"
+    }
+   ],
+   "img": "sarahs-silks-mini-white-playsilk-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/1196/3462/files/MiniPlaysilks10.jpg?v=1773687880"
+  },
+  {
+   "id": "sarahs-silks-nativity-storytelling-playsilk",
+   "type": "silks",
+   "brand": "Sarah’s Silks",
+   "line": "Nativity Storytelling Playsilk, 21 x 29 in (printed)",
+   "uses": [
+    "Mulberry silk (100%)"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Dyes and print"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes and print"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 36,
+    "text": "Safe for children 3+"
+   },
+   "quote": "Made from 100% pure mulberry silk, this Playsilk is perfect for open-ended play.",
+   "note": "Printed nativity scene, illustrations by Hansje Guurink; about 21.26 x 29.13 in. Sold out when read.",
+   "products": [
+    {
+     "name": "Nativity Storytelling Playsilk",
+     "url": "https://www.sarahssilks.com/products/nativity-storytelling-playsilk",
+     "price": "$19.20 (sale; was $24.00; sold out when read)",
+     "store": "Sarah’s Silks",
+     "ships_from": "US",
+     "shipping": "Free Standard Shipping on US Orders $99+"
+    }
+   ],
+   "read": "2026-12-24",
+   "photos": [
+    {
+     "key": "sarahs-silks-nativity-storytelling-playsilk",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Advent_Collection_42.jpg?v=1791391496"
+    },
+    {
+     "key": "sarahs-silks-nativity-storytelling-playsilk_2",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Advent_Collection_2.jpg?v=1791391496"
+    },
+    {
+     "key": "sarahs-silks-nativity-storytelling-playsilk_3",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Advent_Collection_28.jpg?v=1791391496"
+    },
+    {
+     "key": "sarahs-silks-nativity-storytelling-playsilk_4",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Advent_Collection_47.jpg?v=1791489918"
+    },
+    {
+     "key": "sarahs-silks-nativity-storytelling-playsilk_5",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Advent_Collection_46.jpg?v=1791489918"
+    },
+    {
+     "key": "sarahs-silks-nativity-storytelling-playsilk_6",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Advent_Lifestyles_2.jpg?v=1791579145"
+    },
+    {
+     "key": "sarahs-silks-nativity-storytelling-playsilk_7",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Advent_Lifestyles_3.jpg?v=1791579145"
+    },
+    {
+     "key": "sarahs-silks-nativity-storytelling-playsilk_8",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Advent_Lifestyles_1.jpg?v=1791579145"
+    },
+    {
+     "key": "sarahs-silks-nativity-storytelling-playsilk_9",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Advent_Lifestyles.jpg?v=1791579145"
+    }
+   ],
+   "img": "sarahs-silks-nativity-storytelling-playsilk",
+   "img_src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Advent_Collection_42.jpg?v=1791391496"
+  },
+  {
+   "id": "weesprout-baby-led-weaning-silicone-spoons",
+   "type": "utensils",
+   "brand": "WeeSprout",
+   "line": "Baby-Led Weaning Silicone Spoons, set of 3 with travel case",
+   "uses": [
+    "Food-grade silicone (100%) spoons"
+   ],
+   "free": [
+    "BPA, PVC and phthalates"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Material of the travel case",
+    "Pigments",
+    "Which standards the third-party testing covers"
+   ],
+   "facts": {
+    "main": "yes",
+    "accessory": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "accessory": [
+     "Material of the travel case"
+    ],
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Which standards the third-party testing covers"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 6,
+    "text": "Age: 6 months and up"
+   },
+   "quote": "Crafted from soft, 100% food-grade silicone, these spoons are gentle on sensitive gums and developing teeth.",
+   "note": "Short-handled self-feeding spoons, 4 in long, with a carrying case.",
+   "products": [
+    {
+     "name": "Baby-Led Weaning Silicone Spoons – Set of 3 with travel case",
+     "url": "https://www.weesprout.com/products/baby-led-weaning-spoons",
+     "price": "$9.98",
+     "store": "WeeSprout",
+     "ships_from": null,
+     "shipping": "Free shipping on orders $60+"
+    }
+   ],
+   "read": "2026-12-24",
+   "photos": [
+    {
+     "key": "weesprout-baby-led-weaning-silicone-spoons",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/BLWS-PPKPPMT.jpg?v=1776586056"
+    },
+    {
+     "key": "weesprout-baby-led-weaning-silicone-spoons_2",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/BLWS_a.jpg?v=1776586056"
+    },
+    {
+     "key": "weesprout-baby-led-weaning-silicone-spoons_3",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/BLWS_b.jpg?v=1776586056"
+    },
+    {
+     "key": "weesprout-baby-led-weaning-silicone-spoons_4",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/BLWS_c.jpg?v=1776586056"
+    },
+    {
+     "key": "weesprout-baby-led-weaning-silicone-spoons_5",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/BLWS_d.jpg?v=1776586056"
+    },
+    {
+     "key": "weesprout-baby-led-weaning-silicone-spoons_6",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/BLWS_e.jpg?v=1776586056"
+    }
+   ],
+   "img": "weesprout-baby-led-weaning-silicone-spoons",
+   "img_src": "https://cdn.shopify.com/s/files/1/0957/4574/files/BLWS-PPKPPMT.jpg?v=1776586056"
+  },
+  {
+   "id": "weesprout-first-stage-infant-feeding-spoons",
+   "type": "utensils",
+   "brand": "WeeSprout",
+   "line": "First Stage Infant Feeding Spoons, set of 3 with carrying case",
+   "uses": [
+    "Food-grade silicone spoons"
+   ],
+   "free": [
+    "BPA, PVC and phthalates"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Core of the bendable neck",
+    "Material of the carrying case",
+    "Pigments",
+    "Which standards the third-party testing covers"
+   ],
+   "facts": {
+    "main": "unknown",
+    "accessory": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Core of the bendable neck"
+    ],
+    "accessory": [
+     "Material of the carrying case"
+    ],
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Which standards the third-party testing covers"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 4,
+    "text": "Age: 4 months and up"
+   },
+   "quote": "Soft, food-grade silicone is safe for sensitive gums",
+   "note": "Long-handled spoons, 6.25 in, with a bendable neck, for parent-led puree feeding; divided carrying case.",
+   "products": [
+    {
+     "name": "First Stage Infant Feeding Spoons – Set of 3 with Carrying Case",
+     "url": "https://www.weesprout.com/products/silicone-baby-spoons",
+     "price": "$9.98",
+     "store": "WeeSprout",
+     "ships_from": null,
+     "shipping": "Free shipping on orders $60+"
+    }
+   ],
+   "read": "2026-12-24",
+   "photos": [
+    {
+     "key": "weesprout-first-stage-infant-feeding-spoons",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/BSFS-Matte-GPOW.jpg?v=1776586088"
+    },
+    {
+     "key": "weesprout-first-stage-infant-feeding-spoons_2",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/BSFS_a.jpg?v=1776586088"
+    },
+    {
+     "key": "weesprout-first-stage-infant-feeding-spoons_3",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/BSFS_b.jpg?v=1776586088"
+    },
+    {
+     "key": "weesprout-first-stage-infant-feeding-spoons_4",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/BSFS_c.jpg?v=1776586088"
+    },
+    {
+     "key": "weesprout-first-stage-infant-feeding-spoons_5",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/BSFS_d.jpg?v=1776586088"
+    },
+    {
+     "key": "weesprout-first-stage-infant-feeding-spoons_6",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/BSFS_e.jpg?v=1776586088"
+    },
+    {
+     "key": "weesprout-first-stage-infant-feeding-spoons_7",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/71_u_RxAjfL.jpg?v=1776586088"
+    }
+   ],
+   "img": "weesprout-first-stage-infant-feeding-spoons",
+   "img_src": "https://cdn.shopify.com/s/files/1/0957/4574/files/BSFS-Matte-GPOW.jpg?v=1776586088"
   }
  ]
 }

@@ -3135,7 +3135,8 @@
    "type": "cups",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "beaba-2-in-1-glass-training-bottle"
   },
   {
    "url": "https://beaba.us/products/4-piece-silicone-dinner-set",
@@ -3230,7 +3231,8 @@
    "type": "cups",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "beaba-stainless-steel-straw-cup"
   },
   {
    "url": "https://beaba.us/products/straw-cup-10-1-fl-oz",
@@ -3239,7 +3241,8 @@
    "type": "cups",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "the page names no material"
   },
   {
    "url": "https://beaba.us/products/set-of-2-glass-portion-jars-150ml",
@@ -22114,7 +22117,8 @@
    "type": "pacifiers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "mushie-silicone-pacifier-clip-hera"
   },
   {
    "url": "https://mushie.com/products/silicone-pacifier-clip-luna",
@@ -22844,7 +22848,8 @@
    "type": "utensils",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "weesprout-baby-led-weaning-silicone-spoons"
   },
   {
    "url": "https://www.weesprout.com/products/bamboo-divided-kids-plates",
@@ -22925,7 +22930,8 @@
    "type": "utensils",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "weesprout-first-stage-infant-feeding-spoons"
   },
   {
    "url": "https://www.weesprout.com/products/large-stainless-steel-bento-box-with-silicone-sleeve",
@@ -23796,7 +23802,8 @@
    "type": "sleep-sacks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "disana-boiled-wool-vest"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/disana-zip-overall",
@@ -23880,7 +23887,8 @@
    "type": "diapers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "mother-ease-air-flow-cover"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/small-kit-with-shark-fin",
@@ -24633,7 +24641,8 @@
    "type": "sleep-sacks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "cloth-eez-double-weave-muslin-swaddle"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/blueberry-wet-bag",
@@ -39954,7 +39963,8 @@
    "type": "changing-pads",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "the page names no material (foam core and knit cover only)"
   },
   {
    "url": "https://www.deltachildren.com/products/freshstart-dual-sided-5inch-baby-crib-mattress-and-toddler-mattress-in-a-box",
@@ -52489,7 +52499,8 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "the page names no fibre (felt only)"
   },
   {
    "url": "https://www.bellalunatoys.com/products/tara-treasures-felt-lifecycle-of-a-honey-bee",
@@ -52553,7 +52564,8 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "the page names no fibre (felt only)"
   },
   {
    "url": "https://www.bellalunatoys.com/products/tara-treasures-large-farm-play-mat-playscape",
@@ -53493,7 +53505,8 @@
    "type": "sleep-sacks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "1canoe2-freshwater-fish-muslin-swaddle"
   },
   {
    "url": "https://enlightenedbaby.com/products/freshwater-fish-baby-lovey-muslin-blanket",
@@ -54391,7 +54404,8 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "crane-baby-violet-floral-ruffle-quilted-play-mat"
   },
   {
    "url": "https://enlightenedbaby.com/products/pig-rattle-buddy-pink",
@@ -58249,7 +58263,8 @@
    "type": "changing-pads",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "the page names no material"
   },
   {
    "url": "https://enlightenedbaby.com/products/poncho-towel-natural",
@@ -58892,7 +58907,8 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "bike trailer floor mat, not a play mat"
   },
   {
    "url": "https://enlightenedbaby.com/products/thule-chariot-all-terrain-kit",
@@ -74458,7 +74474,8 @@
    "type": "silks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "sarahs-silks-mini-white-playsilk-set"
   },
   {
    "url": "https://www.sarahssilks.com/products/treasure-map-playsilk",
@@ -74513,7 +74530,8 @@
    "type": "silks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "sarahs-silks-nativity-storytelling-playsilk"
   },
   {
    "url": "https://www.sarahssilks.com/products/nutcracker-seek-find-with-memory-game",
@@ -89270,7 +89288,8 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "quut-clouds-eva-foam-playmat"
   },
   {
    "url": "https://thebabypenguin.com/products/beedi-hippo-soft-floating-lacing-beads",
@@ -93016,7 +93035,8 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "the page names no material"
   },
   {
    "url": "https://thebabypenguin.com/products/cafe-doorway-storefront-with-coffee-making-machine",
@@ -93034,7 +93054,8 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "the page names no material"
   },
   {
    "url": "https://thebabypenguin.com/products/under-the-sea-play-mat",
@@ -128893,7 +128914,8 @@
    "type": "sleep-sacks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "blueberry-hill-organic-knit-swaddle"
   },
   {
    "url": "https://woodlandmod.com/products/l-shaped-3-ball-set",
@@ -136422,7 +136444,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "the page names no fibre (recycled yarn and canvas only)"
   },
   {
    "url": "https://easytot.com/products/washable-rug-school-bus",
@@ -188905,7 +188928,8 @@
    "type": "nursing-pillows",
    "source": "watchlist",
    "first_seen": "2026-11-07",
-   "status": "new"
+   "status": "skipped",
+   "reason": "duplicate of little-mae-gingham-ruffle-nursing-pillow-cover (same maker and material line)"
   },
   {
    "url": "https://easytot.com/products/a-kids-book-about-body-hair",
@@ -189439,7 +189463,8 @@
    "type": "changing-pads",
    "source": "watchlist",
    "first_seen": "2026-11-07",
-   "status": "new"
+   "status": "skipped",
+   "reason": "duplicate of mushie-changing-pad-liners (same Mushie product at another store)"
   },
   {
    "url": "https://easytot.com/products/20-piece-jigsaw-space",
@@ -249607,7 +249632,8 @@
    "type": "changing-pads",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "listed",
+   "listing": "keababies-isla-waterproof-changing-pad-covers"
   },
   {
    "url": "https://keababies.com/products/10-pack-lyra-muslin-burp-cloths",
@@ -253211,7 +253237,8 @@
    "type": "strollers",
    "source": "watchlist",
    "first_seen": "2026-12-17",
-   "status": "new"
+   "status": "skipped",
+   "reason": "the page names no material"
   },
   {
    "url": "https://easytot.com/products/green-clover-bow-smocked-ruffle-dress",
