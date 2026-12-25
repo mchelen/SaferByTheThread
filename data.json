@@ -7918,7 +7918,45 @@
    },
    "contains": [],
    "img": "x_oxo_covered_silicone_ice_tray",
-   "standards": []
+   "standards": [],
+   "photos": [
+    {
+     "key": "x_oxo_covered_silicone_ice_tray",
+     "src": "https://www.oxo.com/media/catalog/product/c/o/covered_silicone_ice_cube_tray-large_cube_11154200_77.jpg"
+    },
+    {
+     "key": "x_oxo_covered_silicone_ice_tray_2",
+     "src": "https://www.oxo.com/media/catalog/product/cache/39eaae3728c7410708dd8d65291015a6/c/o/covered_silicone_ice_cube_tray-large_cube_11154200_5.jpg"
+    },
+    {
+     "key": "x_oxo_covered_silicone_ice_tray_3",
+     "src": "https://www.oxo.com/media/catalog/product/cache/39eaae3728c7410708dd8d65291015a6/c/o/covered_silicone_ice_cube_tray-large_cube_11154200_6.jpg"
+    },
+    {
+     "key": "x_oxo_covered_silicone_ice_tray_4",
+     "src": "https://www.oxo.com/media/catalog/product/cache/39eaae3728c7410708dd8d65291015a6/c/o/covered_silicone_ice_cube_tray-large_cube_11154200_4.jpg"
+    },
+    {
+     "key": "x_oxo_covered_silicone_ice_tray_5",
+     "src": "https://www.oxo.com/media/catalog/product/cache/39eaae3728c7410708dd8d65291015a6/c/o/covered_silicone_ice_cube_tray-large_cube_11154200_3.jpg"
+    },
+    {
+     "key": "x_oxo_covered_silicone_ice_tray_6",
+     "src": "https://www.oxo.com/media/catalog/product/cache/39eaae3728c7410708dd8d65291015a6/c/o/covered_silicone_ice_cube_tray-large_cube_11154200_2.jpg"
+    },
+    {
+     "key": "x_oxo_covered_silicone_ice_tray_7",
+     "src": "https://www.oxo.com/media/catalog/product/cache/39eaae3728c7410708dd8d65291015a6/c/o/covered_silicone_ice_cube_tray-large_cube_11154200_1.jpg"
+    },
+    {
+     "key": "x_oxo_covered_silicone_ice_tray_8",
+     "src": "https://www.oxo.com/media/catalog/product/cache/e48898c0e356c22fd02565dbe0c269c8/c/o/covered_silicone_ice_cube_tray-large_cube_11154200_1.jpg"
+    },
+    {
+     "key": "x_oxo_covered_silicone_ice_tray_9",
+     "src": "https://www.oxo.com/media/catalog/product/cache/39eaae3728c7410708dd8d65291015a6/c/o/covered_silicone_ice_cube_tray-large_cube_11154200_8.jpg"
+    }
+   ]
   },
   {
    "id": "tovolo-king-cube-with-lid",
