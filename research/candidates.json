@@ -23498,7 +23498,8 @@
    "type": "diapers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "ruskovilla-baby-balaclava-hood-silk"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/manymonths-wool-joggers",
@@ -23526,7 +23527,8 @@
    "type": "diapers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "unavailable"
+   "status": "listed",
+   "listing": "manymonths-baby-hood-balaclava"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/disana-baby-shoes",
@@ -23747,7 +23749,8 @@
    "type": "diapers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "manymonths-reversible-longies"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/many-months-long-tube-baby-booties",
@@ -23756,7 +23759,8 @@
    "type": "shoes",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "unavailable"
+   "status": "listed",
+   "listing": "manymonths-long-tube-baby-booties"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/many-months-winter-booties",
@@ -238843,7 +238847,8 @@
    "type": "diapers",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "listed",
+   "listing": "manymonths-wool-baby-body-shirt-long-sleeve"
   },
   {
    "url": "https://robeez.com/products/josephine-soft-soles-camel-rbg20122",

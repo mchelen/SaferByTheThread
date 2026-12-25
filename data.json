@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -80961,6 +80961,1222 @@
    ],
    "img": "weesprout-first-stage-infant-feeding-spoons",
    "img_src": "https://cdn.shopify.com/s/files/1/0957/4574/files/BSFS-Matte-GPOW.jpg?v=1776586088"
+  },
+  {
+   "id": "bugaboo-dragonfly-plus-stroller",
+   "type": "strollers",
+   "brand": "Bugaboo",
+   "line": "Dragonfly Plus Stroller (seat only)",
+   "unconfirmed": [
+    "Frame",
+    "Which “bio-based material” (not named)",
+    "Wheels",
+    "Harness and buckle",
+    "Seat padding",
+    "Flame retardants"
+   ],
+   "facts": {
+    "main": "no",
+    "finish": "no",
+    "parts": "unknown",
+    "flame": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Wheels",
+     "Harness and buckle"
+    ],
+    "flame": [
+     "Flame retardants"
+    ]
+   },
+   "age": {
+    "min_months": 0,
+    "max_months": 48,
+    "text": "Birth to 48 months"
+   },
+   "quote": "Fabrics 100% polyester Handlebar grips 100% vegan leather",
+   "note": "Compact city stroller with a one-hand fold that keeps the seat on; underseat basket holds 22 lb.",
+   "products": [
+    {
+     "name": "Dragonfly Plus Stroller (Seat Only) by Bugaboo",
+     "url": "https://pacifierkids.com/products/dragonfly-plus-stroller-seat-only-by-bugaboo",
+     "store": "Pacifier",
+     "price": "$1,099.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "uses": [],
+   "free": [
+    "PFAS in the water-repellent fabrics"
+   ],
+   "outside": [
+    "100% polyester fabrics",
+    "Vegan leather handlebar grips",
+    "Durable water-repellent fabric finish"
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-25",
+   "photos": [
+    {
+     "key": "bugaboo-dragonfly-plus-stroller",
+     "src": "https://pacifierkids.com/cdn/shop/files/Bugaboo-Dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-heritage-black-sun-canopy-x-PV008083-01.avif?v=1783304491&width=1920"
+    },
+    {
+     "key": "bugaboo-dragonfly-plus-stroller_2",
+     "src": "https://pacifierkids.com/cdn/shop/files/Bugaboo-Dragonfly-plus-seat-stroller-black-base-desert-taupe-fabrics-desert-taupe-sun-canopy-x-PV008003-01.avif?v=1783304538&width=1920"
+    },
+    {
+     "key": "bugaboo-dragonfly-plus-stroller_3",
+     "src": "https://pacifierkids.com/cdn/shop/files/product_photo_-_white_background_7_ac133da0-c7ea-48a0-ac46-b0c1c95cac4f.jpg?v=1783304344&width=1920"
+    }
+   ],
+   "img": "bugaboo-dragonfly-plus-stroller",
+   "img_src": "https://pacifierkids.com/cdn/shop/files/Bugaboo-Dragonfly-plus-seat-stroller-black-base-heritage-black-fabrics-heritage-black-sun-canopy-x-PV008083-01.avif?v=1783304491&width=1920"
+  },
+  {
+   "id": "bugaboo-fox-5-renew-complete-stroller",
+   "type": "strollers",
+   "brand": "Bugaboo",
+   "line": "Fox 5 Renew Complete Stroller (seat and bassinet)",
+   "unconfirmed": [
+    "Which “bio-based material” (not named)",
+    "Wheels",
+    "Harness and buckle",
+    "What the mattress’s antibacterial protection is",
+    "Flame retardants"
+   ],
+   "facts": {
+    "main": "no",
+    "finish": "no",
+    "parts": "unknown",
+    "flame": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Wheels",
+     "Harness and buckle"
+    ],
+    "flame": [
+     "Flame retardants"
+    ]
+   },
+   "age": {
+    "min_months": 0,
+    "max_months": 48,
+    "text": "Birth to about 4 years (up to 50 lb)"
+   },
+   "quote": "Crafted with recycled fabrics, recycled aluminum, and bio-based material",
+   "note": "All-terrain two-in-one stroller with a bassinet and a reversible seat; UPF 50+ canopy.",
+   "products": [
+    {
+     "name": "Fox 5 Renew Complete Stroller by Bugaboo",
+     "url": "https://pacifierkids.com/products/fox5-renew-complete-stroller-by-bugaboo",
+     "store": "Pacifier",
+     "price": "$1,499.00",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "uses": [
+    "Recycled aluminum"
+   ],
+   "free": [
+    "PFAS in the water-repellent fabric"
+   ],
+   "outside": [
+    "100% recycled polyester fabrics (sun canopy, seat, bassinet, apron)",
+    "100% polyester lining",
+    "100% polyester filling",
+    "100% polyurethane foam filling",
+    "Vegan leather handlebar grips",
+    "Durable water-repellent fabric finish",
+    "Mattress of 100% polyester with polyurethane foam filling"
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-25",
+   "photos": [
+    {
+     "key": "bugaboo-fox-5-renew-complete-stroller",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Bugaboo-Fox-5-renew-bassinet-and-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-x-PV007636-07.jpg?v=1744645408"
+    },
+    {
+     "key": "bugaboo-fox-5-renew-complete-stroller_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-04-15T135714.146.jpg?v=1776232646"
+    },
+    {
+     "key": "bugaboo-fox-5-renew-complete-stroller_3",
+     "src": "https://pacifierkids.com/cdn/shop/files/Bugaboo-Fox-5-renew-bassinet-and-seat-stroller-black-base-heritage-black-fabrics-heritage-black-sun-canopy-x-PV007638-02.jpg?v=1744645069&width=5000"
+    },
+    {
+     "key": "bugaboo-fox-5-renew-complete-stroller_4",
+     "src": "https://pacifierkids.com/cdn/shop/files/Bugaboo-Fox-5-renew-bassinet-and-seat-stroller-black-base-heritage-black-fabrics-heritage-black-sun-canopy-x-PV007638-08.jpg?v=1744645069&width=5000"
+    },
+    {
+     "key": "bugaboo-fox-5-renew-complete-stroller_5",
+     "src": "https://pacifierkids.com/cdn/shop/files/Bugaboo-Fox-5-renew-bassinet-and-seat-stroller-black-base-heritage-black-fabrics-heritage-black-sun-canopy-x-PV007638-03.jpg?v=1744645069&width=5000"
+    },
+    {
+     "key": "bugaboo-fox-5-renew-complete-stroller_6",
+     "src": "https://pacifierkids.com/cdn/shop/files/Bugaboo-Fox-5-renew-bassinet-and-seat-stroller-black-base-heritage-black-fabrics-heritage-black-sun-canopy-x-PV007638-10.jpg?v=1744645069&width=5000"
+    },
+    {
+     "key": "bugaboo-fox-5-renew-complete-stroller_7",
+     "src": "https://pacifierkids.com/cdn/shop/files/Bugaboo-Fox-5-renew-bassinet-and-seat-stroller-black-base-heritage-black-fabrics-heritage-black-sun-canopy-x-PV007638-05.jpg?v=1744645069&width=5000"
+    },
+    {
+     "key": "bugaboo-fox-5-renew-complete-stroller_8",
+     "src": "https://pacifierkids.com/cdn/shop/files/Bugaboo-Fox-5-renew-bassinet-and-seat-stroller-black-base-heritage-black-fabrics-heritage-black-sun-canopy-x-PV007638-06.jpg?v=1744645069&width=5000"
+    },
+    {
+     "key": "bugaboo-fox-5-renew-complete-stroller_9",
+     "src": "https://pacifierkids.com/cdn/shop/files/Bugaboo-Fox-5-renew-bassinet-and-seat-stroller-black-base-heritage-black-fabrics-heritage-black-sun-canopy-x-PV007638-09.jpg?v=1744645069&width=5000"
+    },
+    {
+     "key": "bugaboo-fox-5-renew-complete-stroller_10",
+     "src": "https://pacifierkids.com/cdn/shop/files/Bugaboo-Fox-5-renew-bassinet-and-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-x-PV007636-02.jpg?v=1744645349&width=5000"
+    }
+   ],
+   "img": "bugaboo-fox-5-renew-complete-stroller",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/Bugaboo-Fox-5-renew-bassinet-and-seat-stroller-black-base-heritage-black-fabrics-misty-white-sun-canopy-x-PV007636-07.jpg?v=1744645408"
+  },
+  {
+   "id": "cybex-gazelle-s-stroller",
+   "type": "strollers",
+   "brand": "Cybex",
+   "line": "Gazelle S Stroller (single-to-double)",
+   "unconfirmed": [
+    "Kind of rubber (5% of the composition)",
+    "Harness and buckle",
+    "Flame retardants"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "flame": "unknown",
+    "rubber": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Harness and buckle"
+    ],
+    "flame": [
+     "Flame retardants"
+    ],
+    "rubber": [
+     "Kind of rubber (5% of the composition)"
+    ]
+   },
+   "quote": "Composition: 65% Aluminum; 15% Polyester; 15% Plastic; 5% Rubber Fabric: Padding 100% Polyester",
+   "note": "Converts from single to double stroller without adapters; removable shopping basket (25 lb) and underseat basket (30 lb).",
+   "products": [
+    {
+     "name": "Gazelle S Stroller by Cybex",
+     "url": "https://pacifierkids.com/products/gazelle-s-stroller-by-cybex",
+     "store": "Pacifier",
+     "price": "$899.95",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "uses": [
+    "All-aluminum frame"
+   ],
+   "free": [],
+   "outside": [
+    "Polyester (15% of the composition)",
+    "Plastic (15% of the composition)",
+    "100% polyester padding",
+    "Leatherette handlebar and bumper bar"
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-25",
+   "photos": [
+    {
+     "key": "cybex-gazelle-s-stroller",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/522004813_1.jpg?v=1763518276"
+    },
+    {
+     "key": "cybex-gazelle-s-stroller_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/522004_1.jpg?v=1763518445"
+    },
+    {
+     "key": "cybex-gazelle-s-stroller_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/522004815_4.jpg?v=1763518445"
+    },
+    {
+     "key": "cybex-gazelle-s-stroller_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/522004813_3.jpg?v=1763518445"
+    },
+    {
+     "key": "cybex-gazelle-s-stroller_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/522004813_5.jpg?v=1676486106"
+    },
+    {
+     "key": "cybex-gazelle-s-stroller_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/522004813_6.jpg?v=1676486112"
+    },
+    {
+     "key": "cybex-gazelle-s-stroller_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/522004813_8.jpg?v=1676486123"
+    },
+    {
+     "key": "cybex-gazelle-s-stroller_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/522004813_9.jpg?v=1676486126"
+    },
+    {
+     "key": "cybex-gazelle-s-stroller_9",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/522004813_11.jpg?v=1676486131"
+    },
+    {
+     "key": "cybex-gazelle-s-stroller_10",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/products/522004813_12.jpg?v=1676486136"
+    }
+   ],
+   "img": "cybex-gazelle-s-stroller",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/products/522004813_1.jpg?v=1763518276"
+  },
+  {
+   "id": "hatley-baby-terry-lined-rain-suit",
+   "type": "rainwear",
+   "brand": "Hatley",
+   "line": "Baby Terry Lined Rain Suit (yellow, pink, navy or lilac)",
+   "unconfirmed": [
+    "Zipper",
+    "Boot straps and buttons",
+    "Elastic cuffs"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Zipper",
+     "Boot straps and buttons"
+    ]
+   },
+   "age": {
+    "min_months": 9,
+    "max_months": 60,
+    "text": "Sizes 9-12M to 4Y-5Y"
+   },
+   "quote": "Materials 100% Polyester, 100% Pu Coating",
+   "note": "One-piece rain suit with a terry-lined body, hood and sleeves, reinforced knees and boot straps. Ships from Montreal.",
+   "products": [
+    {
+     "name": "Baby Yellow Terry Lined Rain Suit",
+     "url": "https://us.hatley.com/products/yellow-terry-lined-baby-bundler",
+     "store": "Hatley (US store)",
+     "price": "$48.75 (sale; regular $65.00)",
+     "ships_from": "Canada",
+     "shipping": "UPS Express Saver $9.99 under $100, $4.99 from $100, free from $120"
+    }
+   ],
+   "uses": [],
+   "free": [],
+   "outside": [
+    "100% polyester shell with 100% PU coating",
+    "Polyester lining"
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-25",
+   "photos": [
+    {
+     "key": "hatley-baby-terry-lined-rain-suit",
+     "src": "https://cdn.shopify.com/s/files/1/0742/2489/4274/files/F21YNI1492.jpg?v=1785154034"
+    },
+    {
+     "key": "hatley-baby-terry-lined-rain-suit_2",
+     "src": "https://cdn.shopify.com/s/files/1/0742/2489/4274/files/F21YNI1492_A.jpg?v=1785154034"
+    },
+    {
+     "key": "hatley-baby-terry-lined-rain-suit_3",
+     "src": "https://cdn.shopify.com/s/files/1/0742/2489/4274/files/F21YNI1492_C.jpg?v=1785154033"
+    }
+   ],
+   "img": "hatley-baby-terry-lined-rain-suit",
+   "img_src": "https://cdn.shopify.com/s/files/1/0742/2489/4274/files/F21YNI1492.jpg?v=1785154034"
+  },
+  {
+   "id": "hatley-classic-kids-rain-pants",
+   "type": "rainwear",
+   "brand": "Hatley",
+   "line": "Classic Kids Rain Pants (navy splash pants)",
+   "unconfirmed": [
+    "Hook-and-loop closure on the cargo pocket",
+    "Drawcord",
+    "Waistband elastic"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Hook-and-loop closure on the cargo pocket",
+     "Drawcord",
+     "Waistband elastic"
+    ]
+   },
+   "age": {
+    "min_months": 24,
+    "max_months": 144,
+    "text": "Sizes 2Y to 12Y"
+   },
+   "quote": "Made from PVC-Free material, they will keep your little one dry in wet conditions",
+   "note": "Machine-washable waterproof pants with a front cargo pocket. Ships from Montreal.",
+   "products": [
+    {
+     "name": "Classic Navy Kids Rain Pants",
+     "url": "https://us.hatley.com/products/classic-navy-splash-pants",
+     "store": "Hatley (US store)",
+     "price": "$40.00",
+     "ships_from": "Canada",
+     "shipping": "UPS Express Saver $9.99 under $100, $4.99 from $100, free from $120"
+    }
+   ],
+   "uses": [],
+   "free": [
+    "PVC"
+   ],
+   "outside": [
+    "100% polyurethane"
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-25",
+   "photos": [
+    {
+     "key": "hatley-classic-kids-rain-pants",
+     "src": "https://cdn.shopify.com/s/files/1/0742/2489/4274/files/pdp_zoom_c43b80ab-6238-41c2-bf57-cf18fc4c5861.jpg?v=1720729746"
+    },
+    {
+     "key": "hatley-classic-kids-rain-pants_2",
+     "src": "https://cdn.shopify.com/s/files/1/0742/2489/4274/files/pdp_zoom_5d73b7f5-b180-4d5f-b77b-41f3ab68bd79.jpg?v=1720729757"
+    },
+    {
+     "key": "hatley-classic-kids-rain-pants_3",
+     "src": "https://cdn.shopify.com/s/files/1/0742/2489/4274/files/pdp_zoom_9236b7b7-47b5-4b15-8fb1-7cfa185ac7e3.jpg?v=1720729772"
+    },
+    {
+     "key": "hatley-classic-kids-rain-pants_4",
+     "src": "https://cdn.shopify.com/s/files/1/0742/2489/4274/files/pdp_zoom_136015cf-586a-4060-94c0-735df555cbfb.jpg?v=1720729775"
+    },
+    {
+     "key": "hatley-classic-kids-rain-pants_5",
+     "src": "https://cdn.shopify.com/s/files/1/0742/2489/4274/files/pdp_zoom_003899cb-280e-4613-bfee-a6556959c86f.jpg?v=1720729801"
+    },
+    {
+     "key": "hatley-classic-kids-rain-pants_6",
+     "src": "https://cdn.shopify.com/s/files/1/0742/2489/4274/files/pdp_zoom_126cf6e4-0cf1-4da3-a47f-38d24547ee8a.jpg?v=1720729819"
+    }
+   ],
+   "img": "hatley-classic-kids-rain-pants",
+   "img_src": "https://cdn.shopify.com/s/files/1/0742/2489/4274/files/pdp_zoom_c43b80ab-6238-41c2-bf57-cf18fc4c5861.jpg?v=1720729746"
+  },
+  {
+   "id": "hatley-little-pups-rain-jacket",
+   "type": "rainwear",
+   "brand": "Hatley",
+   "line": "Baby & Toddler Little Pups Rain Jacket",
+   "unconfirmed": [
+    "Fibre of the terry towelling lining",
+    "Snap buttons"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Fibre of the terry towelling lining",
+     "Snap buttons"
+    ]
+   },
+   "age": {
+    "min_months": 12,
+    "max_months": 72,
+    "text": "Sizes 12-18M to 6T"
+   },
+   "quote": "Fully waterproof PU-coated shell for fearless puddle jumping Materials 100% Polyester, 100% Pu Coating",
+   "note": "Hooded rain jacket with a pup print on a cream shell, snap front and flap pockets. Ships from Montreal.",
+   "products": [
+    {
+     "name": "Baby & Toddler Girls Little Pups Rain Jacket",
+     "url": "https://us.hatley.com/products/baby-toddler-girls-little-pups-rain-jacket",
+     "store": "Hatley (US store)",
+     "price": "$35.40 (sale; regular $59.00)",
+     "ships_from": "Canada",
+     "shipping": "UPS Express Saver $9.99 under $100, $4.99 from $100, free from $120"
+    }
+   ],
+   "uses": [],
+   "free": [],
+   "outside": [
+    "100% polyester shell with 100% PU coating"
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-25",
+   "photos": [
+    {
+     "key": "hatley-little-pups-rain-jacket",
+     "src": "https://cdn.shopify.com/s/files/1/0742/2489/4274/files/F26GPT1317.jpg?v=1776717885"
+    },
+    {
+     "key": "hatley-little-pups-rain-jacket_2",
+     "src": "https://cdn.shopify.com/s/files/1/0742/2489/4274/files/F26GPT1317_C.jpg?v=1776717887"
+    }
+   ],
+   "img": "hatley-little-pups-rain-jacket",
+   "img_src": "https://cdn.shopify.com/s/files/1/0742/2489/4274/files/F26GPT1317.jpg?v=1776717885"
+  },
+  {
+   "id": "lorena-canals-woolable-rug-woolly-sheep",
+   "type": "rugs",
+   "brand": "Lorena Canals",
+   "line": "Woolable Rug Woolly, Sheep (beige, grey or white)",
+   "unconfirmed": [
+    "Material of the anti-slip underlay",
+    "Whether the wool is treated for machine washing",
+    "Adhesive on the base, if any",
+    "Dyes of the recycled cotton base"
+   ],
+   "facts": {
+    "main": "yes",
+    "accessory": "unknown",
+    "wool": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "accessory": [
+     "Material of the anti-slip underlay"
+    ],
+    "wool": [
+     "Whether the wool is treated for machine washing"
+    ],
+    "color": [
+     "Dyes of the recycled cotton base"
+    ]
+   },
+   "quote": "Made of undyed wool tufted on recycled cotton canvas",
+   "note": "Sheep-shaped rug, 1.96 in thick, from the Sheep of the World collection; also a seating pad. Washable; comes with a cotton tote bag and an anti-slip underlay.",
+   "products": [
+    {
+     "name": "Woolable Rug Woolly - Sheep Beige",
+     "url": "https://easytot.com/products/woolable-rug-woolly-sheep-beige",
+     "store": "EasyTot",
+     "price": "$189.05",
+     "ships_from": null,
+     "shipping": "$10 shipping credit on orders of $100+"
+    }
+   ],
+   "uses": [
+    "100% wool pile (undyed)",
+    "Recycled cotton canvas base"
+   ],
+   "free": [],
+   "outside": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-25",
+   "photos": [
+    {
+     "key": "lorena-canals-woolable-rug-woolly-sheep",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/products/WoolableRugWoolly-SheepBeige_1.png?v=1699127250"
+    },
+    {
+     "key": "lorena-canals-woolable-rug-woolly-sheep_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/products/woolable-rug-woolly-sheepbeige_6.jpg?v=1699127250"
+    },
+    {
+     "key": "lorena-canals-woolable-rug-woolly-sheep_3",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/products/woolable-rug-woolly-sheepbeige_5.jpg?v=1699127250"
+    },
+    {
+     "key": "lorena-canals-woolable-rug-woolly-sheep_4",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/products/woolable-rug-woolly-sheepbeige_4.jpg?v=1699127250"
+    },
+    {
+     "key": "lorena-canals-woolable-rug-woolly-sheep_5",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/products/woolable-rug-woolly-sheepbeige_1.jpg?v=1699127250"
+    },
+    {
+     "key": "lorena-canals-woolable-rug-woolly-sheep_6",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/products/woolable-rug-woolly-sheepbeige_2.jpg?v=1699127250"
+    },
+    {
+     "key": "lorena-canals-woolable-rug-woolly-sheep_7",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/products/woolable-rug-woolly-sheepbeige_3.jpg?v=1699127250"
+    },
+    {
+     "key": "lorena-canals-woolable-rug-woolly-sheep_8",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/products/woolable_rug_woolly_sheep_beige.jpg?v=1699127250"
+    }
+   ],
+   "img": "lorena-canals-woolable-rug-woolly-sheep",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/products/WoolableRugWoolly-SheepBeige_1.png?v=1699127250"
+  },
+  {
+   "id": "manymonths-baby-hood-balaclava",
+   "type": "accessories",
+   "brand": "ManyMonths",
+   "line": "Baby Hood Balaclava (fox or teddy bear ears)",
+   "unconfirmed": [
+    "Integrated back elastic (encased in wool)",
+    "Thread",
+    "What the dyes are"
+   ],
+   "facts": {
+    "main": "yes",
+    "wool": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Integrated back elastic (encased in wool)",
+     "Thread"
+    ],
+    "color": [
+     "What the dyes are"
+    ]
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "age": {
+    "min_months": 3,
+    "max_months": 18,
+    "text": "3 months to 12-18 months"
+   },
+   "quote": "Material: rib-knit 100% merino wool",
+   "note": "Ribbed balaclava that covers head and neck, Toasted Coconut, no straps or fasteners. Made in China (store page).",
+   "products": [
+    {
+     "name": "ManyMonths Baby Hood Balaclava",
+     "url": "https://www.greenmountaindiapers.com/products/manymonths-baby-hood",
+     "store": "Green Mountain Diapers",
+     "price": "$56.00",
+     "ships_from": "US",
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "uses": [
+    "100% merino wool rib knit"
+   ],
+   "free": [
+    "Superwash treatment",
+    "Moth treatment",
+    "Mulesing"
+   ],
+   "outside": [],
+   "contains": [],
+   "read": "2026-12-25",
+   "photos": [
+    {
+     "key": "manymonths-baby-hood-balaclava",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/ManyMonths_NatWoollies_2627_Ehood_FoxEars_CallistoMoon_1500px_web-X3.jpg?v=1796940444"
+    },
+    {
+     "key": "manymonths-baby-hood-balaclava_2",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mamhoodfoxears2014.jpg?v=1796940708"
+    },
+    {
+     "key": "manymonths-baby-hood-balaclava_3",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mamhoodteddy2048.jpg?v=1796941611"
+    },
+    {
+     "key": "manymonths-baby-hood-balaclava_4",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/manymonths-kitty-ears-black1024.jpg?v=1764030689"
+    }
+   ],
+   "img": "manymonths-baby-hood-balaclava",
+   "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/files/ManyMonths_NatWoollies_2627_Ehood_FoxEars_CallistoMoon_1500px_web-X3.jpg?v=1796940444"
+  },
+  {
+   "id": "manymonths-long-tube-baby-booties",
+   "type": "accessories",
+   "brand": "ManyMonths",
+   "line": "Long Tube Baby Booties (thigh-high wool knee socks)",
+   "unconfirmed": [
+    "Thread",
+    "What the dyes are"
+   ],
+   "facts": {
+    "main": "yes",
+    "wool": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Thread"
+    ],
+    "color": [
+     "What the dyes are"
+    ]
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "age": {
+    "min_months": 0,
+    "max_months": 12,
+    "text": "Birth to 12 months"
+   },
+   "quote": "100% Merino wool booties - knee socks. Soft bottoms for natural foot growth without restrictions.",
+   "note": "Rib-knit booties that reach the thigh on a young baby; Aurora Red, Moondust Blue or Toasted Coconut. Made in China (store page).",
+   "products": [
+    {
+     "name": "ManyMonths Long Tube Baby Booties",
+     "url": "https://www.greenmountaindiapers.com/products/many-months-long-tube-baby-booties",
+     "store": "Green Mountain Diapers",
+     "price": "$38.00",
+     "ships_from": "US",
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "uses": [
+    "100% merino wool rib knit"
+   ],
+   "free": [
+    "Superwash treatment",
+    "Moth treatment",
+    "Mulesing"
+   ],
+   "outside": [],
+   "contains": [],
+   "read": "2026-12-25",
+   "photos": [
+    {
+     "key": "manymonths-long-tube-baby-booties",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mamlongtubered2048.jpg?v=1796942865"
+    },
+    {
+     "key": "manymonths-long-tube-baby-booties_2",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mamlongtubeblue1800.jpg?v=1796944299"
+    },
+    {
+     "key": "manymonths-long-tube-baby-booties_3",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mambootiesontoddler.jpg?v=1796962124"
+    },
+    {
+     "key": "manymonths-long-tube-baby-booties_4",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mamtubebabyred1500.jpg?v=1796943715"
+    },
+    {
+     "key": "manymonths-long-tube-baby-booties_5",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/booties-mom-baby-booties.jpg?v=1767715294"
+    },
+    {
+     "key": "manymonths-long-tube-baby-booties_6",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mamathread.jpg?v=1796945199"
+    }
+   ],
+   "img": "manymonths-long-tube-baby-booties",
+   "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mamlongtubered2048.jpg?v=1796942865"
+  },
+  {
+   "id": "manymonths-reversible-longies",
+   "type": "diapers",
+   "brand": "ManyMonths",
+   "line": "Reversible Wool Longies (wool diaper cover with long legs)",
+   "unconfirmed": [
+    "Fibre content beyond “wool” (no percentage given)",
+    "Thread",
+    "What the dyes are"
+   ],
+   "facts": {
+    "main": "yes",
+    "wool": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Thread"
+    ],
+    "color": [
+     "What the dyes are"
+    ]
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "age": {
+    "min_months": 0,
+    "max_months": 48,
+    "text": "Birth to 4 years (Newcomer to Adventurer plus sizes)"
+   },
+   "quote": "Reversible wool long legs diaper cover by ManyMonths.",
+   "note": "Double-layered, high-waisted cover that also works as pajama bottoms; elastic for the back waist opening is not included. Made in China (store page).",
+   "products": [
+    {
+     "name": "ManyMonths Reversible Longies",
+     "url": "https://www.greenmountaindiapers.com/products/many-months-reversible-longies",
+     "store": "Green Mountain Diapers",
+     "price": "$69.95 (larger sizes up to $79.95)",
+     "ships_from": "US",
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "uses": [
+    "Wool, double layered"
+   ],
+   "free": [
+    "Superwash treatment",
+    "Moth treatment",
+    "Mulesing"
+   ],
+   "outside": [],
+   "contains": [],
+   "read": "2026-12-25",
+   "photos": [
+    {
+     "key": "manymonths-reversible-longies",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mamlongiescallisto2048.jpg?v=1796950919"
+    },
+    {
+     "key": "manymonths-reversible-longies_2",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mamlongcallistoreversed2048.jpg?v=1796958443"
+    },
+    {
+     "key": "manymonths-reversible-longies_3",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mamreversiblegoden2048.jpg?v=1796950461"
+    },
+    {
+     "key": "manymonths-reversible-longies_4",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mamreversed1900_20eb6e1b-fcbf-45c5-bc6a-ddf2d6a5b3a2.jpg?v=1758037377"
+    },
+    {
+     "key": "manymonths-reversible-longies_5",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/longiesgrowtih.jpg?v=1757820454"
+    },
+    {
+     "key": "manymonths-reversible-longies_6",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/manymonths-natural-woollies-longies-green-held2048.jpg?v=1757820454"
+    },
+    {
+     "key": "manymonths-reversible-longies_7",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/manymonths-natural-woollies-longies-crawling2048.jpg?v=1757820454"
+    },
+    {
+     "key": "manymonths-reversible-longies_8",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mam-charmer-waist.jpg?v=1758546706"
+    },
+    {
+     "key": "manymonths-reversible-longies_9",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mamdarning.jpg?v=1796950201"
+    }
+   ],
+   "img": "manymonths-reversible-longies",
+   "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mamlongiescallisto2048.jpg?v=1796950919"
+  },
+  {
+   "id": "manymonths-wool-baby-body-shirt-long-sleeve",
+   "type": "bodysuits",
+   "brand": "ManyMonths",
+   "line": "Wool Baby Body Shirt, Long Sleeve (removable snap bottom)",
+   "unconfirmed": [
+    "Snaps",
+    "Thread",
+    "What the dyes are"
+   ],
+   "facts": {
+    "main": "yes",
+    "wool": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Snaps",
+     "Thread"
+    ],
+    "color": [
+     "What the dyes are"
+    ]
+   },
+   "age": {
+    "min_months": 0,
+    "max_months": 18,
+    "text": "Birth to 12/18 months (Newcomer and Charmer/Explorer sizes)"
+   },
+   "quote": "Material: rib-knit 100% merino wool The bottom part can be fully unsnapped and removed",
+   "note": "Toasted Coconut. The bottom part unsnaps and comes off, so it wears as a shirt as the baby grows.",
+   "products": [
+    {
+     "name": "ManyMonths Wool Baby Body Shirt Long Sleeve",
+     "url": "https://www.greenmountaindiapers.com/products/manymonths-wool-baby-body-shirt-long-sleeve-copy",
+     "store": "Green Mountain Diapers",
+     "price": "$72.90",
+     "ships_from": "US",
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "uses": [
+    "100% merino wool rib knit"
+   ],
+   "free": [
+    "Superwash treatment",
+    "Moth treatment",
+    "Mulesing"
+   ],
+   "outside": [],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-25",
+   "photos": [
+    {
+     "key": "manymonths-wool-baby-body-shirt-long-sleeve",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mambody2048.jpg?v=1796953936"
+    },
+    {
+     "key": "manymonths-wool-baby-body-shirt-long-sleeve_2",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mambodybabytoasted1600.jpg?v=1796953405"
+    },
+    {
+     "key": "manymonths-wool-baby-body-shirt-long-sleeve_3",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mambodyboth2048_b80ddef6-beaf-4e01-a137-4e2ec36647cb.jpg?v=1796954108"
+    },
+    {
+     "key": "manymonths-wool-baby-body-shirt-long-sleeve_4",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mambabystanding.jpg?v=1796961984"
+    }
+   ],
+   "img": "manymonths-wool-baby-body-shirt-long-sleeve",
+   "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mambody2048.jpg?v=1796953936"
+  },
+  {
+   "id": "max-lily-mid-century-modern-twin-floor-bed",
+   "type": "floor-beds",
+   "brand": "Max & Lily",
+   "line": "Mid-Century Modern Twin Floor Bed (Blonde and White or Pecan and White)",
+   "unconfirmed": [
+    "Material under the white melamine surface",
+    "Ingredients of the low-VOC finish",
+    "Glue"
+   ],
+   "facts": {
+    "main": "yes",
+    "melamine": "no",
+    "wood": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Material under the white melamine surface"
+    ],
+    "color": [
+     "Ingredients of the low-VOC finish"
+    ]
+   },
+   "quote": "Sleek silhouette with no visible hardware and a solid pine wood and white melamine finish creates a sleek, mid-century style.",
+   "note": "Twin floor bed that sits directly on the floor, two-tone pine and white; mattress sold separately.",
+   "products": [
+    {
+     "name": "Mid-Century Modern Twin Floor Bed",
+     "url": "https://maxandlily.com/products/mid-century-modern-twin-floor-bed",
+     "store": "Max & Lily",
+     "price": "$229.49 (sale; regular $269.00)",
+     "ships_from": "US",
+     "shipping": "Free shipping on US orders over $400"
+    }
+   ],
+   "uses": [
+    "Solid pine wood bed frame"
+   ],
+   "free": [],
+   "outside": [
+    "White melamine finish"
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-25",
+   "photos": [
+    {
+     "key": "max-lily-mid-century-modern-twin-floor-bed",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/200300-520__1.jpg?v=1785089331"
+    },
+    {
+     "key": "max-lily-mid-century-modern-twin-floor-bed_2",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/200300-527__1_327a8f77-0066-4d5c-845b-7b8d43ed38d6.jpg?v=1785089630"
+    },
+    {
+     "key": "max-lily-mid-century-modern-twin-floor-bed_3",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/200300-520__2.jpg?v=1785090648"
+    },
+    {
+     "key": "max-lily-mid-century-modern-twin-floor-bed_4",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/200300-527__2_61fdea03-857d-43c4-a80e-07837e6ce217.jpg?v=1785089092"
+    },
+    {
+     "key": "max-lily-mid-century-modern-twin-floor-bed_5",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/200300-520__3.jpg?v=1785090564"
+    },
+    {
+     "key": "max-lily-mid-century-modern-twin-floor-bed_6",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/200300-520__4.jpg?v=1785087224"
+    },
+    {
+     "key": "max-lily-mid-century-modern-twin-floor-bed_7",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/200300-520__5.jpg?v=1785089629"
+    },
+    {
+     "key": "max-lily-mid-century-modern-twin-floor-bed_8",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/200300-527__5_533a3856-a563-4f21-b03c-8f6d3a4593e9.jpg?v=1785088652"
+    },
+    {
+     "key": "max-lily-mid-century-modern-twin-floor-bed_9",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/200300-520__6.jpg?v=1785089413"
+    },
+    {
+     "key": "max-lily-mid-century-modern-twin-floor-bed_10",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/200300-527__6_1eca1226-c2a0-4a11-976b-5b4ff6371c7e.jpg?v=1785088881"
+    }
+   ],
+   "img": "max-lily-mid-century-modern-twin-floor-bed",
+   "img_src": "https://cdn.shopify.com/s/files/1/2400/1223/files/200300-520__1.jpg?v=1785089331"
+  },
+  {
+   "id": "max-lily-skylar-convertible-floor-bed",
+   "type": "floor-beds",
+   "brand": "Max & Lily",
+   "line": "Skylar Convertible Floor Bed (twin, with rails and removable legs)",
+   "unconfirmed": [
+    "Ingredients of the low-VOC finish (Pecan, Misty Blue, White, Lilac, Blonde)",
+    "Glue"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Ingredients of the low-VOC finish (Pecan, Misty Blue, White, Lilac, Blonde)"
+    ]
+   },
+   "quote": "Crafted with knot-free solid pine wood and engineered wood slats.",
+   "note": "Twin bed with rails all round; the front rail comes off and legs attach to raise it. 400 lb weight capacity; no box spring needed.",
+   "products": [
+    {
+     "name": "Skylar Convertible Floor Bed",
+     "url": "https://maxandlily.com/products/skylar-convertible-floor-bed",
+     "store": "Max & Lily",
+     "price": "$399.00 (sale; regular $439.00)",
+     "ships_from": "US",
+     "shipping": "Free shipping on US orders over $400"
+    }
+   ],
+   "uses": [
+    "Knot-free solid pine wood"
+   ],
+   "free": [],
+   "outside": [
+    "Engineered wood slats"
+   ],
+   "standards": [],
+   "contains": [],
+   "read": "2026-12-25",
+   "photos": [
+    {
+     "key": "max-lily-skylar-convertible-floor-bed",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/1850168200-007__1.jpg?v=1796833076"
+    },
+    {
+     "key": "max-lily-skylar-convertible-floor-bed_2",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/1850168200-002__1.jpg?v=1796833076"
+    },
+    {
+     "key": "max-lily-skylar-convertible-floor-bed_3",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/1850168200-114__2.jpg?v=1796833076"
+    },
+    {
+     "key": "max-lily-skylar-convertible-floor-bed_4",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/1850168200-002__2.jpg?v=1796833076"
+    },
+    {
+     "key": "max-lily-skylar-convertible-floor-bed_5",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/1850168200-010__2.jpg?v=1796833076"
+    },
+    {
+     "key": "max-lily-skylar-convertible-floor-bed_6",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/1850168200-114__4.jpg?v=1796833076"
+    },
+    {
+     "key": "max-lily-skylar-convertible-floor-bed_7",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/1850168200-002__4.jpg?v=1796833076"
+    },
+    {
+     "key": "max-lily-skylar-convertible-floor-bed_8",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/1850168200-010__4.jpg?v=1796833076"
+    },
+    {
+     "key": "max-lily-skylar-convertible-floor-bed_9",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/1850168200-114__5.jpg?v=1796833076"
+    },
+    {
+     "key": "max-lily-skylar-convertible-floor-bed_10",
+     "src": "https://cdn.shopify.com/s/files/1/2400/1223/files/1850168200-114__8.jpg?v=1796833076"
+    }
+   ],
+   "img": "max-lily-skylar-convertible-floor-bed",
+   "img_src": "https://cdn.shopify.com/s/files/1/2400/1223/files/1850168200-007__1.jpg?v=1796833076"
+  },
+  {
+   "id": "nattiot-mallen-round-rug",
+   "type": "rugs",
+   "brand": "Nattiot",
+   "line": "Mallen Round Children’s Rug with Polka Dots",
+   "unconfirmed": [
+    "Material of the anti-slip underlay",
+    "Backing, if any",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "yes",
+    "accessory": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "accessory": [
+     "Material of the anti-slip underlay"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "quote": "Registered design; OEKO-TEX STANDARD 100 certification",
+   "note": "Round machine-washable rug with a polka-dot pattern; the included anti-slip underlay can be trimmed to the rug’s shape.",
+   "products": [
+    {
+     "name": "Mallen Round Children's Rug With Polka Dots",
+     "url": "https://easytot.com/products/mallen-round-childrens-rug-with-polka-dots",
+     "store": "EasyTot",
+     "price": "$125.00",
+     "ships_from": null,
+     "shipping": "$10 shipping credit on orders of $100+"
+    }
+   ],
+   "uses": [
+    "Cotton"
+   ],
+   "free": [],
+   "outside": [],
+   "contains": [],
+   "read": "2026-12-25",
+   "photos": [
+    {
+     "key": "nattiot-mallen-round-rug",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/1047453459_Mallen_800x800_9f565bb2-d565-4efd-aeee-50bb3f333870.jpg?v=1763434864"
+    },
+    {
+     "key": "nattiot-mallen-round-rug_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/1047453459_Mallen_ambiance.jpg?v=1763434863"
+    },
+    {
+     "key": "nattiot-mallen-round-rug_3",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/1047453459_Mallen_zoom_800x800_1d9652a3-7d30-47eb-8e0d-8fd9295eb1f4.jpg?v=1763434863"
+    },
+    {
+     "key": "nattiot-mallen-round-rug_4",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/1047453459_Mallen_zoom2.jpg?v=1763434863"
+    },
+    {
+     "key": "nattiot-mallen-round-rug_5",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/1047453459_Mallen_back_800x800_f7facc14-5bd0-4ec4-b041-eef64a190882.jpg?v=1763434864"
+    },
+    {
+     "key": "nattiot-mallen-round-rug_6",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/1047453459_Mallen_pile_800x800_b11f5c31-b676-421f-a811-ac44b6b3e5a6.jpg?v=1763434863"
+    }
+   ],
+   "img": "nattiot-mallen-round-rug",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/1047453459_Mallen_800x800_9f565bb2-d565-4efd-aeee-50bb3f333870.jpg?v=1763434864"
+  },
+  {
+   "id": "ruskovilla-baby-balaclava-hood-silk",
+   "type": "accessories",
+   "brand": "Ruskovilla",
+   "line": "Baby Balaclava Hood, Silk",
+   "unconfirmed": [
+    "Fibre of the reinforced face binding",
+    "Thread",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "yes",
+    "organic": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Fibre of the reinforced face binding",
+     "Thread"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [
+    "organic-unnamed"
+   ],
+   "age": {
+    "min_months": 0,
+    "max_months": 12,
+    "text": "Birth to 12 months"
+   },
+   "quote": "Made from 100% organic silk, this light and gentle balaclava is suitable for those with sensitive skin.",
+   "note": "Knit weight 140 g/m2, flat seams; worn alone or under hats. Hand wash. Handmade in Artjärvi, Finland (store page).",
+   "products": [
+    {
+     "name": "Ruskovilla Baby Balaclava Hood - Silk",
+     "url": "https://www.greenmountaindiapers.com/products/ruskovilla-baby-balaclava-silk",
+     "store": "Green Mountain Diapers",
+     "price": "$49.95",
+     "ships_from": "US",
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "uses": [
+    "100% organic silk knit"
+   ],
+   "free": [],
+   "outside": [],
+   "contains": [],
+   "read": "2026-12-25",
+   "photos": [
+    {
+     "key": "ruskovilla-baby-balaclava-hood-silk",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/ruskhoodbaby.jpg?v=1769223513"
+    },
+    {
+     "key": "ruskovilla-baby-balaclava-hood-silk_2",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/silkhoodpackage.jpg?v=1769372287"
+    },
+    {
+     "key": "ruskovilla-baby-balaclava-hood-silk_3",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/ruskhoodbaby2.jpg?v=1769372287"
+    },
+    {
+     "key": "ruskovilla-baby-balaclava-hood-silk_4",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/ruskoviall-hood-ondesk.jpg?v=1769372287"
+    }
+   ],
+   "img": "ruskovilla-baby-balaclava-hood-silk",
+   "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/files/ruskhoodbaby.jpg?v=1769223513"
   }
  ]
 }
