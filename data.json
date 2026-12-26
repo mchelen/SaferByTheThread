@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -82215,6 +82215,1091 @@
    ],
    "img": "ruskovilla-baby-balaclava-hood-silk",
    "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/files/ruskhoodbaby.jpg?v=1769223513"
+  },
+  {
+   "uses": [
+    "Maple wood body with 3 brass alloy tone bars and 2 mallets, one with a rubber end",
+    "Shellac primer and beeswax polish on the body"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Material of the mallets",
+    "Maple construction (solid vs plywood)",
+    "Rubber type on the mallet"
+   ],
+   "outside": [],
+   "standards": [],
+   "contains": [
+    "latex"
+   ],
+   "id": "auris-3-tone-glockenspiel",
+   "type": "instruments",
+   "brand": "Auris",
+   "line": "3-tone Glockenspiel A-B-D, pentatonic, with 2 mallets",
+   "unstated": {
+    "parts": [
+     "Material of the mallets"
+    ],
+    "wood": [
+     "Maple construction (solid vs plywood)"
+    ],
+    "rubber": [
+     "Rubber type on the mallet"
+    ]
+   },
+   "facts": {
+    "main": "yes",
+    "color": "yes",
+    "parts": "unknown",
+    "wood": "unknown",
+    "rubber": "unknown"
+   },
+   "quote": "A simple, octagonal maple form features 3 brass alloy tone bars and 2 mallets, one with a rubber end. Pitch is 440Hz.",
+   "note": "Three tuned notes (a, b, d) at 440 Hz; the brass bars are finished with beeswax and darken with use. Sold by Camden Rose.",
+   "products": [
+    {
+     "name": "Auris 3 tone Glockenspiel A-B-D - Pentatonic",
+     "url": "https://camdenrose.com/products/auris-3-tone-glockenspiel-a-b-d-pentatonic",
+     "store": "Camden Rose",
+     "price": "$42.50",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-26",
+   "photos": [
+    {
+     "key": "auris-3-tone-glockenspiel",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/5041-ahd19_83f0c8e4-3447-4c3f-aafd-b44369c34b60.jpg?v=1733335114"
+    },
+    {
+     "key": "auris-3-tone-glockenspiel_2",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/5041-ahd18_189b4593-7371-41d8-acee-ab8d4a1f650e.jpg?v=1733335115"
+    },
+    {
+     "key": "auris-3-tone-glockenspiel_3",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/5041-ahd22_8d10aa28-c7eb-4d12-adce-5e568b5b3bde.jpg?v=1733335115"
+    },
+    {
+     "key": "auris-3-tone-glockenspiel_4",
+     "src": "https://camdenrose.com/cdn/shop/files/preview_images/afb5b5ccb0194067a7aeb9e8a0bfdeb4.thumbnail.0000000000.jpg?v=1733335138"
+    }
+   ],
+   "img": "auris-3-tone-glockenspiel",
+   "img_src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/5041-ahd19_83f0c8e4-3447-4c3f-aafd-b44369c34b60.jpg?v=1733335114"
+  },
+  {
+   "uses": [
+    "FSC certified New Zealand pine wood"
+   ],
+   "free": [
+    "Lead in the paint and stain",
+    "Phthalates in the paint and stain"
+   ],
+   "unconfirmed": [
+    "Paint and stain ingredients (“non-toxic”, not named)",
+    "Hardware",
+    "Cover and fill of the 1” bassinet pad"
+   ],
+   "outside": [
+    "Engineered wood in structural elements"
+   ],
+   "standards": [
+    "fsc"
+   ],
+   "contains": [],
+   "id": "babyletto-palma-8-in-1-crib",
+   "type": "cribs",
+   "brand": "Babyletto",
+   "line": "Palma 8-in-1 Convertible All-Stages Crib with bassinet and toddler bed kits",
+   "unstated": {
+    "color": [
+     "Paint and stain ingredients (“non-toxic”, not named)"
+    ],
+    "parts": [
+     "Hardware"
+    ],
+    "main": [
+     "Cover and fill of the 1” bassinet pad"
+    ]
+   },
+   "facts": {
+    "main": "unknown",
+    "wood": "no",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "quote": "Made with sustainably sourced, FSC Certified, New Zealand pine wood, one of the most renewable woods available. Structural elements feature TSCA compliant engineered wood",
+   "note": "Mid-century crib with flared legs that converts from bassinet to crib and toddler bed with the kits in the box. The page says it is GREENGUARD Gold certified. Made in Taiwan. Sold by Enlightened Baby.",
+   "products": [
+    {
+     "name": "Babyletto Palma 8-in-1 Convertible All-Stages Crib with Bassinet & Toddler Bed Kit",
+     "url": "https://enlightenedbaby.com/products/babyletto-palma-8-in-1-convertible-all-stages-r-crib-with-bassinet-toddler-bed-kits",
+     "price": "$749.00",
+     "store": "Enlightened Baby",
+     "ships_from": null
+    }
+   ],
+   "read": "2026-12-26",
+   "photos": [
+    {
+     "key": "babyletto-palma-8-in-1-crib",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/df0sbrss0y5du078cipj.jpg?v=1782236915"
+    },
+    {
+     "key": "babyletto-palma-8-in-1-crib_2",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/wr5djv5chog5smkdpegj.jpg?v=1782236915"
+    },
+    {
+     "key": "babyletto-palma-8-in-1-crib_3",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/dqgh3x6pnnbrqrpqa1yl.jpg?v=1782236915"
+    },
+    {
+     "key": "babyletto-palma-8-in-1-crib_4",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/qnzf7hsmibhfvxx5algk.jpg?v=1782236915"
+    },
+    {
+     "key": "babyletto-palma-8-in-1-crib_5",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/enexyz9d9bx250ufh5ke.jpg?v=1782236915"
+    },
+    {
+     "key": "babyletto-palma-8-in-1-crib_6",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/teeiy2zjxy8zrzijomaw.jpg?v=1782236915"
+    },
+    {
+     "key": "babyletto-palma-8-in-1-crib_7",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/gmyrtco4rulitsawsr7f.jpg?v=1782236915"
+    },
+    {
+     "key": "babyletto-palma-8-in-1-crib_8",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/j3esujusxmuvzcq45prc.jpg?v=1782236946"
+    },
+    {
+     "key": "babyletto-palma-8-in-1-crib_9",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/enxzg4k8cq3csqojxo1k.jpg?v=1782236947"
+    },
+    {
+     "key": "babyletto-palma-8-in-1-crib_10",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/darevbqif778otzfvnrs.jpg?v=1782236947"
+    }
+   ],
+   "img": "babyletto-palma-8-in-1-crib",
+   "img_src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/df0sbrss0y5du078cipj.jpg?v=1782236915"
+  },
+  {
+   "uses": [
+    "100% silicone bowl with suction pad"
+   ],
+   "free": [
+    "BPA",
+    "PVC",
+    "Phthalates"
+   ],
+   "unconfirmed": [
+    "Pigments in the colours",
+    "LFGB or French Arrêté test"
+   ],
+   "outside": [],
+   "standards": [],
+   "contains": [],
+   "id": "beaba-ergonomic-silicone-suction-bowl",
+   "type": "plates",
+   "brand": "Béaba",
+   "line": "Ergonomic Silicone Suction Bowl",
+   "unstated": {
+    "color": [
+     "Pigments in the colours"
+    ],
+    "silicone": [
+     "LFGB or French Arrêté test"
+    ]
+   },
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "quote": "100% silicone: a soft, flexible and quiet material",
+   "note": "Bowl shaped to help with scooping, with a suction pad for a table or high chair tray; goes in the microwave and dishwasher.",
+   "products": [
+    {
+     "name": "Ergonomic Silicone Suction Bowl",
+     "url": "https://beaba.us/products/ergonomic-silicone-suction-bowl",
+     "store": "Béaba",
+     "price": "$13.95",
+     "ships_from": null
+    }
+   ],
+   "read": "2026-12-26",
+   "photos": [
+    {
+     "key": "beaba-ergonomic-silicone-suction-bowl",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913612_product_face_1.jpg?v=1765316487"
+    },
+    {
+     "key": "beaba-ergonomic-silicone-suction-bowl_2",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913611_product_face_2.jpg?v=1765314390"
+    },
+    {
+     "key": "beaba-ergonomic-silicone-suction-bowl_3",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913611_product_amb_1.jpg?v=1765316817"
+    },
+    {
+     "key": "beaba-ergonomic-silicone-suction-bowl_4",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913611_product_amb_2.jpg?v=1765316833"
+    },
+    {
+     "key": "beaba-ergonomic-silicone-suction-bowl_5",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913611_product_amb_3.jpg?v=1765316853"
+    },
+    {
+     "key": "beaba-ergonomic-silicone-suction-bowl_6",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913611_product_amb_4.jpg?v=1765316867"
+    },
+    {
+     "key": "beaba-ergonomic-silicone-suction-bowl_7",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913611_product_amb_5.jpg?v=1765316882"
+    },
+    {
+     "key": "beaba-ergonomic-silicone-suction-bowl_8",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913611_product_amb_6.jpg?v=1765316902"
+    },
+    {
+     "key": "beaba-ergonomic-silicone-suction-bowl_9",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913612_product_amb_1.jpg?v=1765316941"
+    },
+    {
+     "key": "beaba-ergonomic-silicone-suction-bowl_10",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913612_product_amb_2.jpg?v=1765316957"
+    }
+   ],
+   "img": "beaba-ergonomic-silicone-suction-bowl",
+   "img_src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913612_product_face_1.jpg?v=1765316487"
+  },
+  {
+   "uses": [
+    "Glass plate, bowl and cup with silicone sleeves"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Material of the suction pads",
+    "Pigments in the silicone colours",
+    "LFGB or French Arrêté test"
+   ],
+   "outside": [],
+   "standards": [],
+   "contains": [],
+   "id": "beaba-glass-meal-set",
+   "type": "plates",
+   "brand": "Béaba",
+   "line": "Glass Meal Set (plate, bowl and cup with silicone sleeves)",
+   "unstated": {
+    "main": [
+     "Material of the suction pads"
+    ],
+    "color": [
+     "Pigments in the silicone colours"
+    ],
+    "silicone": [
+     "LFGB or French Arrêté test"
+    ]
+   },
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "quote": "Contains a glass plate, a glass bowl, and a glass cup with a flexible base",
+   "note": "Made in France with Duralex, the page says; the plate and bowl have suction pads underneath.",
+   "products": [
+    {
+     "name": "Glass Meal Set",
+     "url": "https://beaba.us/products/glass-meal-set",
+     "store": "Béaba",
+     "price": "$44.99",
+     "ships_from": null
+    }
+   ],
+   "read": "2026-12-26",
+   "photos": [
+    {
+     "key": "beaba-glass-meal-set",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913645_1.png?v=1784902611"
+    },
+    {
+     "key": "beaba-glass-meal-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913487_product_face_1.jpg?v=1761165471"
+    },
+    {
+     "key": "beaba-glass-meal-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/95007498_01.png?v=1789489155"
+    },
+    {
+     "key": "beaba-glass-meal-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913487_product_amb_10.jpg?v=1757626142"
+    },
+    {
+     "key": "beaba-glass-meal-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913487_product_amb_9.jpg?v=1757626142"
+    },
+    {
+     "key": "beaba-glass-meal-set_6",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913487_product_amb_8.jpg?v=1757626142"
+    },
+    {
+     "key": "beaba-glass-meal-set_7",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913645_3_ae858759-7399-4d0a-85f0-f37d75636395.png?v=1785184469"
+    },
+    {
+     "key": "beaba-glass-meal-set_8",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913645_4_3561be03-ce94-4c72-b791-648292406fe7.png?v=1785184470"
+    },
+    {
+     "key": "beaba-glass-meal-set_9",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/ChatGPTImageJul30_2026_06_24_22PM.png?v=1785450365"
+    },
+    {
+     "key": "beaba-glass-meal-set_10",
+     "src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/ChatGPTImageJul30_2026_06_25_21PM.png?v=1785450365"
+    }
+   ],
+   "img": "beaba-glass-meal-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0673/7756/1739/files/913645_1.png?v=1784902611"
+  },
+  {
+   "uses": [
+    "100% cotton zero-twist terry"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Thread",
+    "Dye of the sky blue colour"
+   ],
+   "outside": [],
+   "standards": [
+    "oeko-tex"
+   ],
+   "contains": [],
+   "id": "cloth-eez-mini-wipes",
+   "type": "towels",
+   "brand": "Cloth-eez",
+   "line": "Mini Wipes, zero-twist cotton terry, 6 x 6 in (pack of 12)",
+   "unstated": {
+    "parts": [
+     "Thread"
+    ],
+    "color": [
+     "Dye of the sky blue colour"
+    ]
+   },
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "quote": "They may look like the big box store washies (which are usually polyester) but these are so much nicer and made of squishy pure cotton.",
+   "note": "Small terry washcloths with looped ends, sold in packs of 12. Made in Pakistan, the store says. Sold by Green Mountain Diapers.",
+   "products": [
+    {
+     "name": "Cloth-eez Mini Wipes - Sky Blue - Pack of 12",
+     "url": "https://www.greenmountaindiapers.com/products/cloth-eez-mini-wipes",
+     "store": "Green Mountain Diapers",
+     "price": "$12.95",
+     "ships_from": null,
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2026-12-26",
+   "photos": [
+    {
+     "key": "cloth-eez-mini-wipes",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/miniwipessstack17002025.jpg?v=1751488760"
+    },
+    {
+     "key": "cloth-eez-mini-wipes_2",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mini-wipesbluepackage1900.jpg?v=1751488760"
+    }
+   ],
+   "img": "cloth-eez-mini-wipes",
+   "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/files/miniwipessstack17002025.jpg?v=1751488760"
+  },
+  {
+   "uses": [
+    "Upcycled natural rubber"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Printing of the animal and number designs",
+    "Additives in the rubber"
+   ],
+   "outside": [],
+   "standards": [],
+   "contains": [
+    "latex"
+   ],
+   "id": "hevea-placemat",
+   "type": "plates",
+   "brand": "HEVEA",
+   "line": "Natural Rubber Placemat with suction cups",
+   "unstated": {
+    "color": [
+     "Printing of the animal and number designs"
+    ],
+    "rubber": [
+     "Additives in the rubber"
+    ]
+   },
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "rubber": "unknown"
+   },
+   "quote": "The flexible natural rubber surface is suitable for direct food contact and can be wiped clean after use.",
+   "note": "Placemat with four suction cups and a raised edge, printed with animals and numbers.",
+   "products": [
+    {
+     "name": "Placemat",
+     "url": "https://us.heveaplanet.com/products/placemat",
+     "store": "HEVEA (US store)",
+     "price": "$24.95",
+     "ships_from": null
+    }
+   ],
+   "read": "2026-12-26",
+   "photos": [
+    {
+     "key": "hevea-placemat",
+     "src": "https://cdn.shopify.com/s/files/1/1027/0038/4590/files/PlacematpeachB086DXLTX7.jpg?v=1777032658"
+    },
+    {
+     "key": "hevea-placemat_2",
+     "src": "https://cdn.shopify.com/s/files/1/1027/0038/4590/files/B007NCSMRQNatural6.jpg?v=1777032659"
+    },
+    {
+     "key": "hevea-placemat_3",
+     "src": "https://cdn.shopify.com/s/files/1/1027/0038/4590/files/B007NCSMRQNatural5.jpg?v=1777032659"
+    },
+    {
+     "key": "hevea-placemat_4",
+     "src": "https://cdn.shopify.com/s/files/1/1027/0038/4590/files/B007NCSMRQNatural2.jpg?v=1777032659"
+    },
+    {
+     "key": "hevea-placemat_5",
+     "src": "https://cdn.shopify.com/s/files/1/1027/0038/4590/files/B007NCSMRQNatural4.jpg?v=1777032659"
+    },
+    {
+     "key": "hevea-placemat_6",
+     "src": "https://cdn.shopify.com/s/files/1/1027/0038/4590/files/B007NCSMRQNatural3.jpg?v=1777032659"
+    }
+   ],
+   "img": "hevea-placemat",
+   "img_src": "https://cdn.shopify.com/s/files/1/1027/0038/4590/files/PlacematpeachB086DXLTX7.jpg?v=1777032658"
+  },
+  {
+   "uses": [
+    "Cotton and cardboard",
+    "Cotton dance costumes"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Mirrored wall",
+    "Magnet in the barre",
+    "Dyes"
+   ],
+   "outside": [
+    "Recycled polyester filling",
+    "PE pellets"
+   ],
+   "standards": [],
+   "contains": [],
+   "id": "maileg-ballet-mice-dance-studio",
+   "type": "animals",
+   "brand": "Maileg",
+   "line": "Ballet Mice in Dance Studio, Little Sister and Brother",
+   "unstated": {
+    "color": [
+     "Dyes"
+    ],
+    "parts": [
+     "Magnet in the barre"
+    ]
+   },
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "quote": "Crafted from cotton and cardboard with fillings of recycled polyester and PE pellets",
+   "note": "A paper box opens into a ballet studio and mouse house with a mirrored wall and magnetic barre, with two dressed mice. Made in China. The store does not ship it to OH or PA.",
+   "products": [
+    {
+     "name": "Maileg Ballet Mice in Dance Studio, Little Sister and Brother",
+     "url": "https://www.bellalunatoys.com/products/ballet-dance-studio-playset-little-sister-and-little-brother-mice",
+     "price": "$92.00",
+     "store": "Bella Luna Toys",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $99 within the contiguous 48 US states"
+    }
+   ],
+   "read": "2026-12-26",
+   "photos": [
+    {
+     "key": "maileg-ballet-mice-dance-studio",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/maileg-moue-sized-ballet-dance-studio-3.jpg?v=1755560409"
+    },
+    {
+     "key": "maileg-ballet-mice-dance-studio_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/maileg-moue-sized-ballet-dance-studio-2.jpg?v=1755560409"
+    },
+    {
+     "key": "maileg-ballet-mice-dance-studio_3",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/maileg-mouse-dance-studio-play-set.jpg?v=1796828401"
+    },
+    {
+     "key": "maileg-ballet-mice-dance-studio_4",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/maileg-mouse-dance-studio-play-set-2.jpg?v=1796828401"
+    },
+    {
+     "key": "maileg-ballet-mice-dance-studio_5",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/maileg-mouse-dance-studio-play-set-4.jpg?v=1796828401"
+    },
+    {
+     "key": "maileg-ballet-mice-dance-studio_6",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/maileg-mouse-dance-studio-play-set-3.jpg?v=1796828401"
+    }
+   ],
+   "img": "maileg-ballet-mice-dance-studio",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/files/maileg-moue-sized-ballet-dance-studio-3.jpg?v=1755560409"
+  },
+  {
+   "uses": [
+    "100% muslin cotton, six layers"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Thread",
+    "Hanging loop",
+    "Dyes"
+   ],
+   "outside": [],
+   "standards": [],
+   "contains": [],
+   "id": "parker-baby-muslin-washcloths",
+   "type": "towels",
+   "brand": "Parker Baby Co.",
+   "line": "Muslin Cotton Baby Washcloths (6-pack)",
+   "unstated": {
+    "parts": [
+     "Thread",
+     "Hanging loop"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "quote": "Each washcloth has 6 layers of Muslin Cotton, ensuring durability and softness with each wash.",
+   "note": "Six muslin washcloths, each with a hanging loop. Sold by Enlightened Baby.",
+   "products": [
+    {
+     "name": "Muslin Cotton Baby Washcloths - 6 Pack",
+     "url": "https://enlightenedbaby.com/products/muslin-cotton-baby-washcloths-6-pack",
+     "price": "$19.99",
+     "store": "Enlightened Baby",
+     "ships_from": null
+    }
+   ],
+   "read": "2026-12-26",
+   "photos": [
+    {
+     "key": "parker-baby-muslin-washcloths",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/1b76bf723c3fb34c59094feb8c17dd1762b17873cf7c12c2ea654678551d8357.jpg?v=1787929352"
+    },
+    {
+     "key": "parker-baby-muslin-washcloths_2",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/c555864c742ac53aa01462cfcf7c557c03df9c0236e9e3cf1fc09c7e2e1b8db6.jpg?v=1787929355"
+    },
+    {
+     "key": "parker-baby-muslin-washcloths_3",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/d59a85975730fe68b11c72e5736e911d2794d52d0aff9c04a22319b6b793de5e.jpg?v=1787929355"
+    },
+    {
+     "key": "parker-baby-muslin-washcloths_4",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/268a2a2e9ac2994bf2f5769a4f01efc24c709caa95a31da84a10d4659c79e5e9.jpg?v=1787929355"
+    },
+    {
+     "key": "parker-baby-muslin-washcloths_5",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/4e52def8ecc2974c1726d7c722770b624cc2ee122a7ba90d14dff4f10801954d.jpg?v=1787929355"
+    },
+    {
+     "key": "parker-baby-muslin-washcloths_6",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/58cdb20ac28ab33694b4a4a495a3fa46841536490b35d055da1bcdcdc9718e6a.jpg?v=1787929355"
+    },
+    {
+     "key": "parker-baby-muslin-washcloths_7",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/10ed494ed2172c13f711661e7632950757044c848c756e463db6da12cb697ae4.jpg?v=1787929355"
+    },
+    {
+     "key": "parker-baby-muslin-washcloths_8",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/3a9ef04a8003a0ce405952b7042794a2c870b17e22885562352ee9bde7152f78.jpg?v=1787929355"
+    },
+    {
+     "key": "parker-baby-muslin-washcloths_9",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/1c89e4b17c6292059fed157bafe9abf1726eb3870e9f1f544cd32d464f7431b7.jpg?v=1787929355"
+    }
+   ],
+   "img": "parker-baby-muslin-washcloths",
+   "img_src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/1b76bf723c3fb34c59094feb8c17dd1762b17873cf7c12c2ea654678551d8357.jpg?v=1787929352"
+  },
+  {
+   "uses": [
+    "Silicone",
+    "Silicone lid"
+   ],
+   "free": [
+    "BPA in the nylon"
+   ],
+   "unconfirmed": [
+    "Which part is nylon",
+    "Pigments",
+    "Silicone testing standard"
+   ],
+   "outside": [
+    "BPA-free nylon (part not named)"
+   ],
+   "standards": [],
+   "contains": [],
+   "id": "tovolo-basketball-ice-molds",
+   "type": "ice-trays",
+   "brand": "Tovolo",
+   "line": "Basketball Ice Molds (set of 2)",
+   "unstated": {
+    "main": [
+     "Which part is nylon"
+    ],
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "quote": "Material Silicone, BPA-free nylon.",
+   "note": "Two molds that each freeze a 2.5 in basketball-shaped sphere of ice, with a wide base and a lid; they go in the dishwasher.",
+   "products": [
+    {
+     "name": "Basketball Ice Molds - Set of 2",
+     "url": "https://www.tovolo.com/products/basketball-sports-ice-molds-copy",
+     "price": "$9.99",
+     "store": "Tovolo",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $40"
+    }
+   ],
+   "read": "2026-12-26",
+   "photos": [
+    {
+     "key": "tovolo-basketball-ice-molds",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22020-200_01_Basketball-Ice-Molds-S2-SILO-1_20_1_f58d7cc2-fa41-4037-9239-00ce6999c2df.jpg?v=1793626287"
+    },
+    {
+     "key": "tovolo-basketball-ice-molds_2",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/TovoloKitchenReshoots_Nov_207.png?v=1794713421"
+    },
+    {
+     "key": "tovolo-basketball-ice-molds_3",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22020-200_04_Basketball-Ice-Molds-S2-SILO-3.png?v=1792258861"
+    },
+    {
+     "key": "tovolo-basketball-ice-molds_4",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22020-200_S2_05_Basketball-Ice-Molds_SILO-5.png?v=1792258861"
+    }
+   ],
+   "img": "tovolo-basketball-ice-molds",
+   "img_src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/22020-200_01_Basketball-Ice-Molds-S2-SILO-1_20_1_f58d7cc2-fa41-4037-9239-00ce6999c2df.jpg?v=1793626287"
+  },
+  {
+   "uses": [
+    "Silicone"
+   ],
+   "free": [
+    "BPA in the plastic"
+   ],
+   "unconfirmed": [
+    "Which parts are plastic and which silicone",
+    "Silicone testing standard",
+    "Pigments"
+   ],
+   "outside": [
+    "BPA-free plastic"
+   ],
+   "standards": [],
+   "contains": [],
+   "id": "tovolo-knit-hat-snowman-ice-molds",
+   "type": "ice-trays",
+   "brand": "Tovolo",
+   "line": "Knit Hat Snowman Ice Molds (set of 2)",
+   "unstated": {
+    "main": [
+     "Which parts are plastic and which silicone"
+    ],
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "quote": "Materials: Silicone, BPA-free plastic.",
+   "note": "Two stackable molds that each freeze a snowman in a knit hat, with a water fill line; the page suggests them for kids’ holiday drinks.",
+   "products": [
+    {
+     "name": "Knit Hat Snowman Ice Molds - Set of 2",
+     "url": "https://www.tovolo.com/products/knit-hat-snowman-ice-molds-set-of-2",
+     "price": "$9.99",
+     "store": "Tovolo",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $40"
+    }
+   ],
+   "read": "2026-12-26",
+   "photos": [
+    {
+     "key": "tovolo-knit-hat-snowman-ice-molds",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1001244-KnitHatsSnowmanIceMolds_80ef9231-6aa9-414e-bec6-81d5f3b44814.jpg?v=1795716712"
+    },
+    {
+     "key": "tovolo-knit-hat-snowman-ice-molds_2",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1001244_Holiday-Snowman-Knit-Hat-Ice-Molds-S2_LIFESTYLE-02-CMYK.jpg?v=1792631367"
+    },
+    {
+     "key": "tovolo-knit-hat-snowman-ice-molds_3",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1001244_01_Holiday-Snowman-Knit-Hat-Ice-Molds-S2_SILO-03_fa72beee-7152-4d5b-ba62-b68237f24751.png?v=1792258847"
+    },
+    {
+     "key": "tovolo-knit-hat-snowman-ice-molds_4",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1001244_04_Holiday-Snowman-Knit-Hat-Ice-Molds-S2_ICE-01_dd153beb-62ea-4554-9a2e-3a8f120ddfb8_af6ebbd9-7faf-4575-a504-3e9e35841470.jpg?v=1795716732"
+    }
+   ],
+   "img": "tovolo-knit-hat-snowman-ice-molds",
+   "img_src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1001244-KnitHatsSnowmanIceMolds_80ef9231-6aa9-414e-bec6-81d5f3b44814.jpg?v=1795716712"
+  },
+  {
+   "uses": [
+    "Silicone"
+   ],
+   "free": [
+    "BPA in the nylon"
+   ],
+   "unconfirmed": [
+    "Which part is nylon",
+    "Pigments",
+    "Silicone testing standard"
+   ],
+   "outside": [
+    "BPA-free nylon (part not named)"
+   ],
+   "standards": [],
+   "contains": [],
+   "id": "tovolo-mermaid-pop-molds",
+   "type": "pop-molds",
+   "brand": "Tovolo",
+   "line": "Mermaid Pop Molds",
+   "unstated": {
+    "main": [
+     "Which part is nylon"
+    ],
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "quote": "Materials: Silicone, BPA-free nylon.",
+   "note": "Mermaid-shaped pop molds, 2.64 fl oz each, with drip-guard handles and a tray that holds them upright in the freezer.",
+   "products": [
+    {
+     "name": "Mermaid Pop Molds",
+     "url": "https://www.tovolo.com/products/pop-molds-copy-5",
+     "price": "$15.99",
+     "store": "Tovolo",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $40"
+    }
+   ],
+   "read": "2026-12-26",
+   "photos": [
+    {
+     "key": "tovolo-mermaid-pop-molds",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1000473_05_Mermaid-Pop-Mold_DETAIL.png?v=1792258758"
+    },
+    {
+     "key": "tovolo-mermaid-pop-molds_2",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1000473_02_Mermaid-Pop-Mold_LIFESTYLE-01_ce1277d8-fa6b-4e83-838c-7b6dc8b37dcd.jpg?v=1792258757"
+    },
+    {
+     "key": "tovolo-mermaid-pop-molds_3",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1000473_04_Mermaid-Pop-Mold_SILO-01.png?v=1792258758"
+    },
+    {
+     "key": "tovolo-mermaid-pop-molds_4",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1000473_01_Mermaid-Pop-Mold_SILO-02.png?v=1792258758"
+    }
+   ],
+   "img": "tovolo-mermaid-pop-molds",
+   "img_src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/1000473_05_Mermaid-Pop-Mold_DETAIL.png?v=1792258758"
+  },
+  {
+   "uses": [
+    "Silicone"
+   ],
+   "free": [
+    "BPA in the nylon"
+   ],
+   "unconfirmed": [
+    "Which part is nylon",
+    "Pigments",
+    "Silicone testing standard"
+   ],
+   "outside": [
+    "BPA-free nylon (part not named)"
+   ],
+   "standards": [],
+   "contains": [],
+   "id": "tovolo-zombie-pop-molds",
+   "type": "pop-molds",
+   "brand": "Tovolo",
+   "line": "Zombie Pop Molds",
+   "unstated": {
+    "main": [
+     "Which part is nylon"
+    ],
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ]
+   },
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "quote": "Materials: Silicone, BPA-free nylon.",
+   "note": "Zombie-shaped pop molds with a hidden skeleton detail, 2.64 fl oz each, with drip-guard handles and a slim tray that holds them upright.",
+   "products": [
+    {
+     "name": "Zombie Pop Molds",
+     "url": "https://www.tovolo.com/products/pop-molds-copy",
+     "price": "$15.99",
+     "store": "Tovolo",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $40"
+    }
+   ],
+   "read": "2026-12-26",
+   "photos": [
+    {
+     "key": "tovolo-zombie-pop-molds",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-18174_05_3D-Zombie-Pop-Molds_DETAIL-skeleton.png?v=1792464805"
+    },
+    {
+     "key": "tovolo-zombie-pop-molds_2",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-18174_02_3D-Zombie-Pop-Molds_LIFESTYLE-01.png?v=1792464808"
+    },
+    {
+     "key": "tovolo-zombie-pop-molds_3",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-18174_03_Zombie_Pop_Molds_FEATURES-01.png?v=1792464805"
+    },
+    {
+     "key": "tovolo-zombie-pop-molds_4",
+     "src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-18174_05_3D-Zombie-Pop-Molds_SILO-02.png?v=1792464805"
+    }
+   ],
+   "img": "tovolo-zombie-pop-molds",
+   "img_src": "https://cdn.shopify.com/s/files/1/0808/9862/1474/files/81-18174_05_3D-Zombie-Pop-Molds_DETAIL-skeleton.png?v=1792464805"
+  },
+  {
+   "uses": [],
+   "free": [
+    "PVC",
+    "BPA",
+    "Phthalates"
+   ],
+   "unconfirmed": [
+    "Fibre of the quilted top",
+    "Waterproof layer",
+    "Absorbent layer"
+   ],
+   "outside": [],
+   "standards": [],
+   "contains": [],
+   "id": "ubbi-quilted-changing-pad-liners",
+   "type": "changing-pads",
+   "brand": "Ubbi",
+   "line": "Quilted Reusable Changing Pad Liners, 26 x 12 in (4-pack)",
+   "unstated": {
+    "main": [
+     "Fibre of the quilted top",
+     "Waterproof layer",
+     "Absorbent layer"
+    ]
+   },
+   "facts": {
+    "main": "unknown"
+   },
+   "quote": "This multi-pack includes four reusable liners made with highly absorbent material to create a barrier between your changing pad and any leaky messes or accidents.",
+   "note": "Four washable quilted liners that sit on top of a changing pad; the page names no fibre or waterproof material.",
+   "products": [
+    {
+     "name": "Ubbi Quilted Reusable Changing Pad Liners, White",
+     "url": "https://enlightenedbaby.com/products/quilted-reusable-changing-pad-liners-easy-to-clean-white",
+     "price": "$24.99",
+     "store": "Enlightened Baby",
+     "ships_from": null
+    }
+   ],
+   "read": "2026-12-26",
+   "photos": [
+    {
+     "key": "ubbi-quilted-changing-pad-liners",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/6a4fc7944d2d0dfd4f8dec8e01d3668593bd929f3b62a5427979d8744a36eaf5.jpg?v=1784829608"
+    },
+    {
+     "key": "ubbi-quilted-changing-pad-liners_2",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/72878bf950fc684cf0d5628ab907882331820aaa4d0f2fe461375e4f1ce1597e.png?v=1784829612"
+    },
+    {
+     "key": "ubbi-quilted-changing-pad-liners_3",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/2205eec710a6db326315c4581d0c1bb3bf4f2b919ab8d224b4024c3beda29bb6.jpg?v=1784829611"
+    },
+    {
+     "key": "ubbi-quilted-changing-pad-liners_4",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/4bda588494652df86f6f79728a7845b53e78aae4e1027e0b442144b7399f21f5.jpg?v=1784829610"
+    },
+    {
+     "key": "ubbi-quilted-changing-pad-liners_5",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/b4d0e992e7c4f3456b03d39ca547c582ba4714ca4a931c0627df23ed27656542.jpg?v=1784829610"
+    },
+    {
+     "key": "ubbi-quilted-changing-pad-liners_6",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/6bc4f00a3dc2f15490b00e8eb1da585193c65d10db3001f9c76926cdfb0789aa.jpg?v=1784829610"
+    },
+    {
+     "key": "ubbi-quilted-changing-pad-liners_7",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/d19485bd9694571f0a403e8d36aaa2fd6e11560c471ff0b841ef462843639a63.jpg?v=1784829610"
+    },
+    {
+     "key": "ubbi-quilted-changing-pad-liners_8",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/d799ead4b4c6ba6e44f87ad7f285e532d69a2c85dd1400b840579b8ee496f525.jpg?v=1784829610"
+    },
+    {
+     "key": "ubbi-quilted-changing-pad-liners_9",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/1edd0c4db7a44dd822ac794e2e84a932c64ca0fa7fc07f850bbeb60d9420a974.jpg?v=1784829611"
+    },
+    {
+     "key": "ubbi-quilted-changing-pad-liners_10",
+     "src": "https://enlightenedbaby.com/cdn/shop/files/6a4fc7944d2d0dfd4f8dec8e01d3668593bd929f3b62a5427979d8744a36eaf5_300x300_crop_center.jpg"
+    }
+   ],
+   "img": "ubbi-quilted-changing-pad-liners",
+   "img_src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/6a4fc7944d2d0dfd4f8dec8e01d3668593bd929f3b62a5427979d8744a36eaf5.jpg?v=1784829608"
+  },
+  {
+   "uses": [
+    "18/8 stainless steel body"
+   ],
+   "free": [
+    "BPA in the lid"
+   ],
+   "unconfirmed": [
+    "Lid seal",
+    "Colour coating on the outside"
+   ],
+   "outside": [
+    "Plastic twist lid"
+   ],
+   "standards": [],
+   "contains": [],
+   "id": "weesprout-stainless-steel-kids-thermos",
+   "type": "food-storage",
+   "brand": "WeeSprout",
+   "line": "Stainless Steel Kids Thermos, 12 oz",
+   "unstated": {
+    "color": [
+     "Colour coating on the outside"
+    ]
+   },
+   "facts": {
+    "main": "yes",
+    "accessory": "no",
+    "color": "unknown"
+   },
+   "age": {
+    "min_months": 36,
+    "text": "Recommended Age: 3 years +"
+   },
+   "quote": "Made from ultra-durable 18/8 stainless steel, this vacuum-insulated thermos",
+   "note": "Double-walled, vacuum-insulated food jar with a top handle; the page also lists a “Copper-Coated Inner Wall”. Some colours showed as sold out when read.",
+   "products": [
+    {
+     "name": "Stainless Steel Kids Thermos – 12 oz",
+     "url": "https://www.weesprout.com/products/stainless-steel-kids-thermos",
+     "store": "WeeSprout",
+     "price": "$16.98",
+     "ships_from": null,
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2026-12-26",
+   "photos": [
+    {
+     "key": "weesprout-stainless-steel-kids-thermos",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/SSIT-Blue-Navy.jpg?v=1770054473"
+    },
+    {
+     "key": "weesprout-stainless-steel-kids-thermos_2",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/SSIT_a.jpg?v=1770054473"
+    },
+    {
+     "key": "weesprout-stainless-steel-kids-thermos_3",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/SSIT_b.jpg?v=1770054473"
+    },
+    {
+     "key": "weesprout-stainless-steel-kids-thermos_4",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/SSIT_c.jpg?v=1770054473"
+    },
+    {
+     "key": "weesprout-stainless-steel-kids-thermos_5",
+     "src": "https://cdn.shopify.com/s/files/1/0957/4574/files/SSIT_d.jpg?v=1770054473"
+    },
+    {
+     "key": "weesprout-stainless-steel-kids-thermos_6",
+     "src": "https://www.weesprout.com/cdn/shop/files/SSIT-Blue.jpg?v=1770054473&width=1920"
+    }
+   ],
+   "img": "weesprout-stainless-steel-kids-thermos",
+   "img_src": "https://cdn.shopify.com/s/files/1/0957/4574/files/SSIT-Blue-Navy.jpg?v=1770054473"
   }
  ]
 }
