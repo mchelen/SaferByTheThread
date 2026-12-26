@@ -1864,7 +1864,8 @@
    "type": "plates",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "hevea-placemat"
   },
   {
    "url": "https://us.heveaplanet.com/products/natural-rubber-pacifier-single-pack-round-teat-newborn-0-months",
@@ -2074,7 +2075,8 @@
    "type": "shoes",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Not for children up to 5: smallest size 35 EU (Kids 2.5)"
   },
   {
    "url": "https://www.glerups.com/products/slip-on-with-natural-rubber-sole-honey-moss",
@@ -2965,7 +2967,8 @@
    "type": "plates",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "beaba-ergonomic-silicone-suction-bowl"
   },
   {
    "url": "https://beaba.us/products/glass-containers-250-ml-sca_clone_freegift",
@@ -3164,7 +3167,8 @@
    "type": "plates",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "beaba-glass-meal-set"
   },
   {
    "url": "https://beaba.us/products/silicone-baby-bib-1",
@@ -3590,7 +3594,8 @@
    "type": "protectors",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: mini size of the Newton crib pad; same spacer + TPU materials as the listed Essential Waterproof Crib Pad"
   },
   {
    "url": "https://www.newtonbaby.com/products/essential-bassinet",
@@ -22903,7 +22908,8 @@
    "type": "freezer-trays",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "weesprout-stainless-steel-kids-thermos"
   },
   {
    "url": "https://www.weesprout.com/products/baby-suction-bowls",
@@ -24400,7 +24406,8 @@
    "type": "towels",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "cloth-eez-mini-wipes"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/cloth-eez-prefold-diapers-organic-white",
@@ -33553,7 +33560,8 @@
    "type": "ice-trays",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "tovolo-basketball-ice-molds"
   },
   {
    "url": "https://www.tovolo.com/products/football-sports-ice-molds-set-of-2",
@@ -33626,7 +33634,8 @@
    "type": "ice-trays",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "tovolo-knit-hat-snowman-ice-molds"
   },
   {
    "url": "https://www.tovolo.com/products/top-hat-snowman-ice-molds-set-of-2",
@@ -33803,7 +33812,8 @@
    "type": "pop-molds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "tovolo-mermaid-pop-molds"
   },
   {
    "url": "https://www.tovolo.com/products/pop-molds-copy-4",
@@ -33859,7 +33869,8 @@
    "type": "pop-molds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "tovolo-zombie-pop-molds"
   },
   {
    "url": "https://www.tovolo.com/products/better-batter-tool",
@@ -45973,7 +45984,8 @@
    "type": "animals",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "maileg-ballet-mice-dance-studio"
   },
   {
    "url": "https://www.bellalunatoys.com/products/mouse-sized-vintage-fireplace",
@@ -54713,7 +54725,8 @@
    "type": "towels",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "parker-baby-muslin-washcloths"
   },
   {
    "url": "https://enlightenedbaby.com/products/silicone-rinse-cup",
@@ -56439,7 +56452,8 @@
    "type": "changing-pads",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "ubbi-quilted-changing-pad-liners"
   },
   {
    "url": "https://enlightenedbaby.com/products/raw-cognac-baltic-amber-necklace",
@@ -58641,7 +58655,8 @@
    "type": "toddler-beds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "babyletto-palma-8-in-1-crib"
   },
   {
    "url": "https://enlightenedbaby.com/products/helicopter-teether-rattle-bath-toy",
@@ -66224,7 +66239,8 @@
    "type": "instruments",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Not for children up to 5: page says Choroi flutes are used in first grade"
   },
   {
    "url": "https://camdenrose.com/products/chinese-fairy-tales-and-legends",
@@ -66414,7 +66430,8 @@
    "type": "instruments",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "auris-3-tone-glockenspiel"
   },
   {
    "url": "https://camdenrose.com/products/around-the-year-mini-edition-by-elsa-beskow",
@@ -223240,7 +223257,8 @@
    "type": "toddler-beds",
    "source": "watchlist",
    "first_seen": "2026-11-26",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same materials text as the listed Romina Quadro Toddler Rail (rail for a different crib)"
   },
   {
    "url": "https://enlightenedbaby.com/products/romina-karisma-bookcase",
