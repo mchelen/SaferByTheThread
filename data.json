@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -83300,6 +83300,1096 @@
    ],
    "img": "weesprout-stainless-steel-kids-thermos",
    "img_src": "https://cdn.shopify.com/s/files/1/0957/4574/files/SSIT-Blue-Navy.jpg?v=1770054473"
+  },
+  {
+   "id": "baghera-speedster-fireman-ride-on-truck",
+   "type": "cars",
+   "brand": "Baghera",
+   "line": "Speedster Fireman Ride-On Truck",
+   "uses": [
+    "Metal and wood"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Kind of rubber (natural or synthetic)",
+    "Which parts are wood and whether the wood is solid",
+    "Red paint"
+   ],
+   "facts": {
+    "main": "unknown",
+    "wood": "unknown",
+    "color": "unknown",
+    "rubber": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Kind of rubber (natural or synthetic)"
+    ],
+    "rubber": [
+     "Kind of rubber (natural or synthetic)"
+    ],
+    "wood": [
+     "Which parts are wood and whether the wood is solid"
+    ],
+    "color": [
+     "Red paint"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 24,
+    "text": "2+"
+   },
+   "quote": "Materials: Metal, Wood, Rubber Color: Red Age: 2+ Designed in France, Made in China",
+   "note": "Retro fire-engine push car with a steering wheel, 31 3/4 in long and 9 lb. The store adds a $20 shipping fee for this item.",
+   "products": [
+    {
+     "name": "Baghera Speedster Fireman Ride On Truck",
+     "url": "https://www.thenaturalbabyco.com/products/baghera-speedster-fireman-ride-on-truck",
+     "price": "$210.00",
+     "store": "The Natural Baby Co",
+     "ships_from": "US",
+     "shipping": "$20 shipping fee added for this item"
+    }
+   ],
+   "read": "2026-12-27",
+   "photos": [
+    {
+     "key": "baghera-speedster-fireman-ride-on-truck",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Screenshot2025-12-30at11.07.11AM.png?v=1767898193"
+    },
+    {
+     "key": "baghera-speedster-fireman-ride-on-truck_2",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Screenshot_2025-12-30_at_11.07.33_AM.png?v=1767204566"
+    }
+   ],
+   "img": "baghera-speedster-fireman-ride-on-truck",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/files/Screenshot2025-12-30at11.07.11AM.png?v=1767898193"
+  },
+  {
+   "id": "bajo-wobbling-chicken",
+   "type": "push",
+   "brand": "Bajo",
+   "line": "Wobbling Chicken Push/Pull Toy",
+   "uses": [
+    "Stained wood"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Kind of wood",
+    "Stain (ingredients not named)"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Kind of wood"
+    ],
+    "color": [
+     "Stain (ingredients not named)"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 12,
+    "text": "1+"
+   },
+   "quote": "Adorable, wobbling wooden chicken. It's made of a beautifully crafted and soft stained wood.",
+   "note": "Weighted wooden chicken, 4 x 5.5 x 4 in, that wobbles back and forth and turns around on itself. Made in Poland; blue, red, yellow or natural.",
+   "products": [
+    {
+     "name": "Bajo Wobbling Chicken Push/Pull Toy",
+     "url": "https://www.thenaturalbabyco.com/products/bajo-wobbling-chicken-push-pull-toy",
+     "price": "$43.00",
+     "store": "The Natural Baby Co",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-27",
+   "photos": [
+    {
+     "key": "bajo-wobbling-chicken",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/products/bluechicken.jpg?v=1743797586"
+    },
+    {
+     "key": "bajo-wobbling-chicken_2",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/products/Bajo-Red-Wooden-Wobbling-Chicken.jpg?v=1743797586"
+    },
+    {
+     "key": "bajo-wobbling-chicken_3",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/products/Wobbling_Chicken.jpg?v=1743797586"
+    },
+    {
+     "key": "bajo-wobbling-chicken_4",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/products/bajo-wobbling-chicken-natural_grande_c6a26402-0089-45de-99dc-e8550b29247c.jpg?v=1743095909"
+    }
+   ],
+   "img": "bajo-wobbling-chicken",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/products/bluechicken.jpg?v=1743797586"
+  },
+  {
+   "id": "bar3foot-elf-denver-sneakers",
+   "type": "shoes",
+   "brand": "Bar3foot",
+   "line": "Elf Denver Sneakers",
+   "uses": [
+    "Cotton canvas upper",
+    "Leather heel and toecap",
+    "Leather insole"
+   ],
+   "free": [],
+   "outside": [
+    "Synthetic mesh lining",
+    "PU rubber sole"
+   ],
+   "unconfirmed": [
+    "Tanning of the leather",
+    "Antibacterial treatment of the insole",
+    "Dyes",
+    "Hook-and-loop straps"
+   ],
+   "facts": {
+    "main": "no",
+    "rubber": "no",
+    "tanning": "unknown",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "tanning": [
+     "Tanning of the leather"
+    ],
+    "color": [
+     "Dyes"
+    ],
+    "parts": [
+     "Hook-and-loop straps"
+    ]
+   },
+   "standards": [],
+   "contains": [
+    "leather"
+   ],
+   "quote": "UPPER MATERIALS Cotton Canvas with leather heel and toecap INSOLE MATERIALS Removable Antibacterial Insoles LINING MATERIALS Synthetic Mesh SOLE MATERIALS Elf PU Rubber",
+   "note": "Canvas barefoot sneakers with adjustable straps, zero drop and a wide toe box; toddler and kids sizes from EU 24. The page says they are made with recycled materials without naming which. Designed and made in Poland.",
+   "products": [
+    {
+     "name": "Bar3foot Elf Denver Sneakers",
+     "url": "https://pedterra.com/products/bar3foot-sneakers",
+     "price": "$56.00",
+     "store": "PedTerra",
+     "ships_from": "US",
+     "shipping": "Free shipping to all United States addresses"
+    }
+   ],
+   "read": "2026-12-27",
+   "photos": [
+    {
+     "key": "bar3foot-elf-denver-sneakers",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/Elf_Denver_Mustard_1.png?v=1791653650"
+    },
+    {
+     "key": "bar3foot-elf-denver-sneakers_2",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/Elf_Denver_Grey_1.png?v=1791653650"
+    },
+    {
+     "key": "bar3foot-elf-denver-sneakers_3",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/Elf_Denver_Blue_1.png?v=1791653650"
+    },
+    {
+     "key": "bar3foot-elf-denver-sneakers_4",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/18_d239cc57-1c23-4b0e-b428-38a7ef182927.png?v=1697143602"
+    },
+    {
+     "key": "bar3foot-elf-denver-sneakers_5",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/8_bf409333-e990-4493-aa36-1680df75651e.png?v=1697143602"
+    },
+    {
+     "key": "bar3foot-elf-denver-sneakers_6",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/10_2e499d72-c851-46ca-8068-e985bd07f16c.png?v=1697143602"
+    },
+    {
+     "key": "bar3foot-elf-denver-sneakers_7",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/2_c99a45d9-d3cd-402a-a976-3db0124668dd.png?v=1697143602"
+    },
+    {
+     "key": "bar3foot-elf-denver-sneakers_8",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/5_9124ab0a-089c-4ea6-adae-af24a23d287d.png?v=1697143602"
+    },
+    {
+     "key": "bar3foot-elf-denver-sneakers_9",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/products/Bar3footYellow4_17931a4a-1bff-4454-a7ba-11952bd66b6a.png?v=1697143602"
+    },
+    {
+     "key": "bar3foot-elf-denver-sneakers_10",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/Elf_Denver_Mustard_2.png?v=1791653650"
+    }
+   ],
+   "img": "bar3foot-elf-denver-sneakers",
+   "img_src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/Elf_Denver_Mustard_1.png?v=1791653650"
+  },
+  {
+   "id": "bar3foot-elf-marathon-sneakers",
+   "type": "shoes",
+   "brand": "Bar3foot",
+   "line": "Elf Marathon Sneakers",
+   "uses": [
+    "Chrome-free leather upper",
+    "Chrome-free leather lining",
+    "Leather insole"
+   ],
+   "free": [
+    "Glues"
+   ],
+   "outside": [
+    "PU rubber sole"
+   ],
+   "unconfirmed": [
+    "Antibacterial treatment of the insole",
+    "Dyes",
+    "Hook-and-loop strap"
+   ],
+   "facts": {
+    "main": "no",
+    "rubber": "no",
+    "tanning": "yes",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes"
+    ],
+    "parts": [
+     "Hook-and-loop strap"
+    ]
+   },
+   "standards": [],
+   "contains": [
+    "leather"
+   ],
+   "quote": "UPPER MATERIALS Chrome-Free Leather INSOLE MATERIALS Removable Antibacterial Insoles LINING MATERIALS Chrome-Free Leather SOLE MATERIALS Elf PU Rubber",
+   "note": "Low-cut barefoot sneakers with a velcro strap, zero drop and a wide toe box; toddler and kids sizes from EU 24. Designed and made in Poland.",
+   "products": [
+    {
+     "name": "Bar3foot Elf Marathon Sneakers",
+     "url": "https://pedterra.com/products/bar3foot-elf-marathon-sneakers",
+     "price": "$62.00",
+     "store": "PedTerra",
+     "ships_from": "US",
+     "shipping": "Free shipping to all United States addresses"
+    }
+   ],
+   "read": "2026-12-27",
+   "photos": [
+    {
+     "key": "bar3foot-elf-marathon-sneakers",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/Elf_Marathon_Black_1.png?v=1791654827"
+    },
+    {
+     "key": "bar3foot-elf-marathon-sneakers_2",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/Elf_Marathon_Black_2.png?v=1791654827"
+    },
+    {
+     "key": "bar3foot-elf-marathon-sneakers_3",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/10_e7c4a5aa-31e0-49c3-b9db-e7ea641f2a43.png?v=1743190989"
+    },
+    {
+     "key": "bar3foot-elf-marathon-sneakers_4",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/9_980eb572-675f-408d-a9a9-f901c9513879.png?v=1743190992"
+    },
+    {
+     "key": "bar3foot-elf-marathon-sneakers_5",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/13_e5e7461a-97a6-43e0-82c2-74cdac3e2adc.png?v=1744404318"
+    },
+    {
+     "key": "bar3foot-elf-marathon-sneakers_6",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/12_d05aecca-e517-4aba-a9b9-58d268a682d9.png?v=1744404318"
+    },
+    {
+     "key": "bar3foot-elf-marathon-sneakers_7",
+     "src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/bar3foot_size_chart_elf.png?v=1760715865"
+    }
+   ],
+   "img": "bar3foot-elf-marathon-sneakers",
+   "img_src": "https://cdn.shopify.com/s/files/1/0087/6245/8197/files/Elf_Marathon_Black_1.png?v=1791654827"
+  },
+  {
+   "id": "biggest-little-l-shaped-3-ball-set",
+   "type": "balls",
+   "brand": "Biggest Little",
+   "line": "L Shaped 3 Ball Set (b is for ball)",
+   "uses": [
+    "Food-grade silicone balls"
+   ],
+   "free": [
+    "Plastic in the balls",
+    "BPA",
+    "Phthalates"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Material of the L-shaped box",
+    "Silicone testing standard",
+    "Pigments"
+   ],
+   "facts": {
+    "main": "unknown",
+    "silicone": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the L-shaped box"
+    ],
+    "silicone": [
+     "Silicone testing standard"
+    ],
+    "color": [
+     "Pigments"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 6,
+    "text": "6 months and up"
+   },
+   "quote": "100% food-grade silicone, free of plastic, BPA, and phthalates.",
+   "note": "Three squeezable balls that open fully for cleaning, with an L-shaped box that folds into a ball-drop game and object-permanence box. Sold out when read.",
+   "products": [
+    {
+     "name": "L Shaped 3 Ball Set",
+     "url": "https://woodlandmod.com/products/l-shaped-3-ball-set",
+     "price": "$36.00 (sold out)",
+     "store": "Woodland Mod",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-27",
+   "photos": [
+    {
+     "key": "biggest-little-l-shaped-3-ball-set",
+     "src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/37cc752d-d6d5-4581-8e88-e02cc06e4792.png?v=1788814227"
+    },
+    {
+     "key": "biggest-little-l-shaped-3-ball-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/e5e0ec45-4867-4d37-82a4-cd203e791088.png?v=1788462164"
+    },
+    {
+     "key": "biggest-little-l-shaped-3-ball-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/4c9154af-f996-4ccf-8e07-342c5ff9b2c2.png?v=1788462165"
+    },
+    {
+     "key": "biggest-little-l-shaped-3-ball-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/e14e3dc4-b291-4def-8e96-7a6be00a2fe0.png?v=1788462166"
+    },
+    {
+     "key": "biggest-little-l-shaped-3-ball-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/7b82cd3e-a386-40ef-8caf-6cca536ce8dc.png?v=1788462167"
+    }
+   ],
+   "img": "biggest-little-l-shaped-3-ball-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/37cc752d-d6d5-4581-8e88-e02cc06e4792.png?v=1788814227"
+  },
+  {
+   "id": "eeboo-yumis-mushrooms-watercolor-pad",
+   "type": "art",
+   "brand": "eeBoo",
+   "line": "Yumi’s Mushrooms Watercolor Pad",
+   "uses": [
+    "Recycled board and FSC-certified paper printed with vegetable-based inks"
+   ],
+   "free": [
+    "Chlorine in the paper"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Pigments in the vegetable-based inks",
+    "Glue binding the pad"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments in the vegetable-based inks"
+    ],
+    "parts": [
+     "Glue binding the pad"
+    ]
+   },
+   "standards": [
+    "fsc"
+   ],
+   "contains": [],
+   "quote": "MATERIALS : Made with recycled board and printed on FSC®-certified paper using vegetable-based inks. INCLUDES : 16 sheets of 90 LB, natural pH and chlorine-free paper",
+   "note": "Watercolor pad of 16 sheets, 9.5 x 6.5 in, illustrated by Yumi Kitagishi. Designed in New York City, made in Vietnam.",
+   "products": [
+    {
+     "name": "eeBoo Yumi’s Mushrooms Watercolor Pad",
+     "url": "https://www.bellalunatoys.com/products/eeboo-yumis-mushrooms-watercolor-pad",
+     "price": "$14.99",
+     "store": "Bella Luna Toys",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $99 within the contiguous 48 USA"
+    }
+   ],
+   "read": "2026-12-27",
+   "photos": [
+    {
+     "key": "eeboo-yumis-mushrooms-watercolor-pad",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/eeboo-yums-mushrooms-watercolor-paper.jpg?v=1769612451"
+    },
+    {
+     "key": "eeboo-yumis-mushrooms-watercolor-pad_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/eeboo-yumis-mushrooms-watercolor-pencils-3.jpg?v=1769612451"
+    }
+   ],
+   "img": "eeboo-yumis-mushrooms-watercolor-pad",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/files/eeboo-yums-mushrooms-watercolor-paper.jpg?v=1769612451"
+  },
+  {
+   "id": "grapat-lola-building-set",
+   "type": "blocks",
+   "brand": "Grapat",
+   "line": "Lola Building Set",
+   "uses": [
+    "Beech and birch wood",
+    "Water-based dyes",
+    "Vegetable waxes and oils finish"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Other woods besides beech and birch",
+    "Pigments in the water-based dyes",
+    "Whether the wood is solid"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "wood": [
+     "Whether the wood is solid"
+    ],
+    "color": [
+     "Pigments in the water-based dyes"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 36,
+    "text": "3 years +"
+   },
+   "quote": "The wood used for Grapat toys (primarily beech and birch) comes from sustainable forests.",
+   "note": "72 hand-painted pieces: 36 Lola figures in 12 colours and 3 sizes, 12 beakers, 12 solid tubes and 12 hollow tubes. Backordered when read.",
+   "products": [
+    {
+     "name": "Grapat Lola Building Set",
+     "url": "https://www.mysweetmuffin.com/products/grapat-lola-building-set",
+     "price": "$136.00 (sold out, backordered)",
+     "store": "My Sweet Muffin",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-27",
+   "photos": [
+    {
+     "key": "grapat-lola-building-set",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Grapat_19-212_Lola_1.jpg?v=1644118474"
+    },
+    {
+     "key": "grapat-lola-building-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Grapat_19-212_Lola_3.jpg?v=1644118474"
+    },
+    {
+     "key": "grapat-lola-building-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Grapat_19-212_Lola_4.jpg?v=1644118474"
+    },
+    {
+     "key": "grapat-lola-building-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Grapat_19-212_Lola_2.jpg?v=1644118474"
+    },
+    {
+     "key": "grapat-lola-building-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Grapat_19-212_Lola_6.jpg?v=1644118474"
+    },
+    {
+     "key": "grapat-lola-building-set_6",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Grapat_19-212_Lola_10.jpg?v=1644118474"
+    },
+    {
+     "key": "grapat-lola-building-set_7",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Grapat_19-212_Lola_7.jpg?v=1644118474"
+    },
+    {
+     "key": "grapat-lola-building-set_8",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Grapat_19-212_Lola_8.jpg?v=1644118474"
+    },
+    {
+     "key": "grapat-lola-building-set_9",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Grapat_19-212_Lola_5.jpg?v=1644118474"
+    },
+    {
+     "key": "grapat-lola-building-set_10",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Untitled-41_78dd8804-5090-4861-902e-a6d448e46f3e.jpg?v=1644722527"
+    }
+   ],
+   "img": "grapat-lola-building-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Grapat_19-212_Lola_1.jpg?v=1644118474"
+  },
+  {
+   "id": "komuello-first-walker-sock-shoes",
+   "type": "shoes",
+   "brand": "Komuello",
+   "line": "First Walker Baby Sock Shoes, Brandy Cable Knit",
+   "uses": [
+    "Cotton top"
+   ],
+   "free": [
+    "BPA"
+   ],
+   "outside": [
+    "TPE (thermoplastic elastomer) sole"
+   ],
+   "unconfirmed": [
+    "Other fibres in the cable-knit top",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "no",
+    "rubber": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 6,
+    "max_months": 18,
+    "text": "Sizes 6-12M and 12-18M"
+   },
+   "quote": "100% TPE (thermoplastic elastomer) rubber material (often used in baby teething toys) keeps it both soft and supportive",
+   "note": "Sock-style first walker shoes: a cable-knit top that wraps the foot like a sock, on a soft sole with tiny air holes. Made in South Korea.",
+   "products": [
+    {
+     "name": "First Walker Baby Sock Shoes - Brandy Cable Knit by Komuello",
+     "url": "https://pacifierkids.com/products/first-walker-baby-sock-shoes-brandy-cable-knit-by-komuello",
+     "price": "$33.00",
+     "store": "Pacifier",
+     "ships_from": "US",
+     "shipping": "Free shipping for orders over $100"
+    }
+   ],
+   "read": "2026-12-27",
+   "photos": [
+    {
+     "key": "komuello-first-walker-sock-shoes",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-30T131603.449.jpg?v=1791323392"
+    },
+    {
+     "key": "komuello-first-walker-sock-shoes_2",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/e362ce829b1d0c4078d576aa063987b6b310f892568e8c7bb94e84d6ecca09b8.jpg?v=1790745427"
+    },
+    {
+     "key": "komuello-first-walker-sock-shoes_3",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/bf9a1bd7ea18449cd445af8e2fbbd441b5913662daaab5e7f4542cb3db5f7702.jpg?v=1790745437"
+    },
+    {
+     "key": "komuello-first-walker-sock-shoes_4",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/b973f745eea554ac1dbf625b2f746bbb90b2c74155c5c022e4413e6ba2decc92.jpg?v=1790745431"
+    },
+    {
+     "key": "komuello-first-walker-sock-shoes_5",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/4acf7dd2bd760abfca516cc7348f342d089dc2f78c4218d85e0bf3def603b9d0.jpg?v=1790745417"
+    },
+    {
+     "key": "komuello-first-walker-sock-shoes_6",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/636053681cd91f59e6a48c7d7132e4c4847cbc59afcc614e25b30976abc2a187.jpg?v=1790745422"
+    },
+    {
+     "key": "komuello-first-walker-sock-shoes_7",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/17a942ceaea2eb1edf4c2d49e7dc51b5f295abe49281d62e819eea3d21580b49.jpg?v=1790745392"
+    },
+    {
+     "key": "komuello-first-walker-sock-shoes_8",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/4c6a79fee44bf555ffc956343fe8481dd4565ee601bac24722185e0718358d72.jpg?v=1790745396"
+    },
+    {
+     "key": "komuello-first-walker-sock-shoes_9",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/db4fe8b48972b9f59e9c5ae9e75c761f54d74bc2c2e5eaacb15cb96a975f3d7c.jpg?v=1790745408"
+    },
+    {
+     "key": "komuello-first-walker-sock-shoes_10",
+     "src": "https://cdn.shopify.com/s/files/1/0281/8056/files/c7ad3b881473d42774454d32d13600442a2658d5e5e73e3551447b8275b866d8.jpg?v=1790745412"
+    }
+   ],
+   "img": "komuello-first-walker-sock-shoes",
+   "img_src": "https://cdn.shopify.com/s/files/1/0281/8056/files/product_photo_-_white_background_-_2026-09-30T131603.449.jpg?v=1791323392"
+  },
+  {
+   "id": "playforever-loretino-car",
+   "type": "cars",
+   "brand": "Playforever",
+   "line": "Loretino Car",
+   "uses": [],
+   "free": [],
+   "outside": [
+    "ABS plastic body"
+   ],
+   "unconfirmed": [
+    "Kind of rubber in the white spoke tires",
+    "High gloss UV coating (ingredients not named)",
+    "Chromed driver figure"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "rubber": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "High gloss UV coating (ingredients not named)"
+    ],
+    "rubber": [
+     "Kind of rubber in the white spoke tires"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 12,
+    "text": "1 plus"
+   },
+   "quote": "Materials: ABS Plastic with high gloss UV coating. Hand-polished with care.",
+   "note": "Toy racing car, 138 mm long, with white rubber spoke tires and a helmeted driver; Monaco Blue colour.",
+   "products": [
+    {
+     "name": "Playforever Loretino Car Monaco Blue",
+     "url": "https://www.thenaturalbabyco.com/products/playforever-loretino-car-blue",
+     "price": "$38.50",
+     "store": "The Natural Baby Co",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-27",
+   "photos": [
+    {
+     "key": "playforever-loretino-car",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/products/ScreenShot2022-11-18at10.49.45AM.png?v=1685291705"
+    }
+   ],
+   "img": "playforever-loretino-car",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/products/ScreenShot2022-11-18at10.49.45AM.png?v=1685291705"
+  },
+  {
+   "id": "speedy-monkey-wooden-and-felt-car-track-set",
+   "type": "cars",
+   "brand": "Speedy Monkey",
+   "line": "Wooden and Felt Car Track Set",
+   "uses": [
+    "FSC-certified wood"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Fibre of the felt roads",
+    "Stain or paint (ingredients not named)",
+    "Whether the wood is solid"
+   ],
+   "facts": {
+    "main": "unknown",
+    "wood": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Fibre of the felt roads"
+    ],
+    "wood": [
+     "Whether the wood is solid"
+    ],
+    "color": [
+     "Stain or paint (ingredients not named)"
+    ]
+   },
+   "standards": [
+    "fsc"
+   ],
+   "contains": [],
+   "quote": "MATERIALS : FSC Certified Wood from our supplier and felt tracks",
+   "note": "Puzzle-piece track set with grey felt roads that children fit together into their own layouts.",
+   "products": [
+    {
+     "name": "Speedy Monkey Wooden and Felt Car Track Set",
+     "url": "https://www.bellalunatoys.com/products/wooden-and-felt-car-track-set",
+     "price": "$24.99",
+     "store": "Bella Luna Toys",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $99"
+    }
+   ],
+   "read": "2026-12-27",
+   "photos": [
+    {
+     "key": "speedy-monkey-wooden-and-felt-car-track-set",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/speedy-monkey-felt-road-set.jpg?v=1783958708"
+    },
+    {
+     "key": "speedy-monkey-wooden-and-felt-car-track-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/speedy-monkey-felt-road-set-2.jpg?v=1783958708"
+    }
+   ],
+   "img": "speedy-monkey-wooden-and-felt-car-track-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/files/speedy-monkey-felt-road-set.jpg?v=1783958708"
+  },
+  {
+   "id": "tiny-land-double-sided-arched-magnet-chalkboard",
+   "type": "art",
+   "brand": "Tiny Land",
+   "line": "Double-Sided Arched Magnet Chalkboard",
+   "uses": [
+    "Beech wood frame"
+   ],
+   "free": [],
+   "outside": [
+    "MDF core of the board"
+   ],
+   "unconfirmed": [
+    "Chalkboard and whiteboard surfaces",
+    "Magnetic panels",
+    "Material of the alphabet, number and picture magnets",
+    "Finish on the frame"
+   ],
+   "facts": {
+    "main": "unknown",
+    "wood": "no",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Chalkboard and whiteboard surfaces"
+    ],
+    "color": [
+     "Finish on the frame"
+    ],
+    "parts": [
+     "Material of the alphabet, number and picture magnets"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 36,
+    "text": "3 years and up"
+   },
+   "quote": "Made from smooth, splinter-free beechwood, this 22\" × 40.5\" board gives kids plenty of room to doodle, write, and explore big ideas without running out of space.",
+   "note": "Standing easel, 22 x 40.5 in, with a chalkboard on one side and a whiteboard on the other, both magnetic; the board lifts off the base for tabletop use. Comes with letter, number, weather, emotion and animal magnets.",
+   "products": [
+    {
+     "name": "Tiny Land® Double-Sided Arched Magnet Chalkboard",
+     "url": "https://thebabypenguin.com/products/tiny-land-r-double-sided-arched-magnet-chalkboard",
+     "price": "$139.99 (sale; regular $169.99)",
+     "store": "The Baby Penguin",
+     "ships_from": "US",
+     "shipping": "Free standard shipping on orders of $50 or more within the contiguous United States"
+    }
+   ],
+   "read": "2026-12-27",
+   "photos": [
+    {
+     "key": "tiny-land-double-sided-arched-magnet-chalkboard",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Tiny-Landr-Double-Sided-Arched-Magnet-Chalkboard-Tiny-Land-INC-128967451.webp?v=1781468759"
+    },
+    {
+     "key": "tiny-land-double-sided-arched-magnet-chalkboard_2",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Tiny-Landr-Double-Sided-Arched-Magnet-Chalkboard-Tiny-Land-INC-128967563.webp?v=1781468761"
+    },
+    {
+     "key": "tiny-land-double-sided-arched-magnet-chalkboard_3",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Tiny-Landr-Double-Sided-Arched-Magnet-Chalkboard-Tiny-Land-INC-128967670.webp?v=1781468763"
+    },
+    {
+     "key": "tiny-land-double-sided-arched-magnet-chalkboard_4",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Tiny-Landr-Double-Sided-Arched-Magnet-Chalkboard-Tiny-Land-INC-128967742.webp?v=1781468764"
+    },
+    {
+     "key": "tiny-land-double-sided-arched-magnet-chalkboard_5",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Tiny-Landr-Double-Sided-Arched-Magnet-Chalkboard-Tiny-Land-INC-128968168.webp?v=1781468766"
+    },
+    {
+     "key": "tiny-land-double-sided-arched-magnet-chalkboard_6",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Tiny-Landr-Double-Sided-Arched-Magnet-Chalkboard-Tiny-Land-INC-128968236.webp?v=1781468767"
+    },
+    {
+     "key": "tiny-land-double-sided-arched-magnet-chalkboard_7",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Tiny-Landr-Double-Sided-Arched-Magnet-Chalkboard-Tiny-Land-INC-128968361.webp?v=1781468769"
+    },
+    {
+     "key": "tiny-land-double-sided-arched-magnet-chalkboard_8",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Tiny-Landr-Double-Sided-Arched-Magnet-Chalkboard-Tiny-Land-INC-128968439.webp?v=1781468771"
+    },
+    {
+     "key": "tiny-land-double-sided-arched-magnet-chalkboard_9",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Tiny-Landr-Double-Sided-Arched-Magnet-Chalkboard-Tiny-Land-INC-128968563.webp?v=1781468772"
+    },
+    {
+     "key": "tiny-land-double-sided-arched-magnet-chalkboard_10",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Tiny-Landr-Double-Sided-Arched-Magnet-Chalkboard-Tiny-Land-INC-128968633.webp?v=1781468774"
+    }
+   ],
+   "img": "tiny-land-double-sided-arched-magnet-chalkboard",
+   "img_src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Tiny-Landr-Double-Sided-Arched-Magnet-Chalkboard-Tiny-Land-INC-128967451.webp?v=1781468759"
+  },
+  {
+   "id": "uppababy-remi-v2-organic-cotton-mattress-covers",
+   "type": "sheets",
+   "brand": "UPPAbaby",
+   "line": "Remi V2 Organic Cotton Mattress Covers (set of 2)",
+   "uses": [
+    "Organic cotton fabric"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Elastic edges",
+    "Dyes",
+    "Organic certification"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "organic": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Elastic edges"
+    ],
+    "color": [
+     "Dyes"
+    ],
+    "organic": [
+     "Organic certification"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Materials: 100% organic cotton",
+   "note": "Fitted covers with elastic edges for the Remi V2 playard mattress in playard and bassinet mode; 36.2 x 24 in, set of 2.",
+   "products": [
+    {
+     "name": "UPPAbaby Remi V2 Organic Cotton Mattress Covers (Set of 2)",
+     "url": "https://enlightenedbaby.com/products/uppababy-organic-cotton-mattress-covers-for-remi-v2-set-of-2",
+     "price": "$69.99",
+     "store": "Enlightened Baby",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-27",
+   "photos": [
+    {
+     "key": "uppababy-remi-v2-organic-cotton-mattress-covers",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/0901-ROC_1.jpg?v=1792680500"
+    },
+    {
+     "key": "uppababy-remi-v2-organic-cotton-mattress-covers_2",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/0901-ROC_2-Lifestyle.jpg?v=1792680501"
+    },
+    {
+     "key": "uppababy-remi-v2-organic-cotton-mattress-covers_3",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/0901-ROC_3.jpg?v=1792680508"
+    },
+    {
+     "key": "uppababy-remi-v2-organic-cotton-mattress-covers_4",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/0901-ROC_4.jpg?v=1792680508"
+    },
+    {
+     "key": "uppababy-remi-v2-organic-cotton-mattress-covers_5",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/0901-ROC_6.jpg?v=1792680523"
+    },
+    {
+     "key": "uppababy-remi-v2-organic-cotton-mattress-covers_6",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/0901-ROC_7.jpg?v=1792680528"
+    }
+   ],
+   "img": "uppababy-remi-v2-organic-cotton-mattress-covers",
+   "img_src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/0901-ROC_1.jpg?v=1792680500"
+  },
+  {
+   "id": "uppababy-remi-v2-waterproof-mattress-covers",
+   "type": "protectors",
+   "brand": "UPPAbaby",
+   "line": "Remi V2 Waterproof Mattress Covers (set of 2)",
+   "uses": [],
+   "free": [],
+   "outside": [
+    "Polyester sheet fabric",
+    "TPU waterproof backing"
+   ],
+   "unconfirmed": [
+    "Stain and odour resistance (treatment not named)",
+    "Dyes in the grey pattern",
+    "Elastic edges"
+   ],
+   "facts": {
+    "main": "no",
+    "finish": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "finish": [
+     "Stain and odour resistance (treatment not named)"
+    ],
+    "color": [
+     "Dyes in the grey pattern"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Materials: Sheet fabric: 100% Polyester Waterproof backing: 100% TPU",
+   "note": "Fitted waterproof covers with elastic edges for the Remi V2 playard mattress; 36.2 x 24 in, set of 2. The page says they are \"crafted to resist stains and odors\".",
+   "products": [
+    {
+     "name": "UPPAbaby Remi V2 Waterproof Mattress Covers (Set of 2)",
+     "url": "https://enlightenedbaby.com/products/uppababy-waterproof-mattress-covers-for-remi-v2-set-of-2",
+     "price": "$59.99",
+     "store": "Enlightened Baby",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-27",
+   "photos": [
+    {
+     "key": "uppababy-remi-v2-waterproof-mattress-covers",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/0901-RWC_1.jpg?v=1792680475"
+    },
+    {
+     "key": "uppababy-remi-v2-waterproof-mattress-covers_2",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/0901-RWC_2.jpg?v=1792680475"
+    },
+    {
+     "key": "uppababy-remi-v2-waterproof-mattress-covers_3",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/0901-RWC_3.jpg?v=1792680475"
+    },
+    {
+     "key": "uppababy-remi-v2-waterproof-mattress-covers_4",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/0901-RWC_5.jpg?v=1792680482"
+    },
+    {
+     "key": "uppababy-remi-v2-waterproof-mattress-covers_5",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/0901-RWC_6.jpg?v=1792680481"
+    }
+   ],
+   "img": "uppababy-remi-v2-waterproof-mattress-covers",
+   "img_src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/0901-RWC_1.jpg?v=1792680475"
+  },
+  {
+   "id": "wee-gallery-baby-sensory-soft-block",
+   "type": "blocks",
+   "brand": "Wee Gallery",
+   "line": "Baby Sensory Soft Block, Woodland",
+   "uses": [
+    "Organic cotton twill"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Fibre of the textured velour",
+    "Fibre of the corduroy",
+    "Material of the foam center",
+    "Fibre of the taggies",
+    "Printing inks or dyes",
+    "Crinkle material"
+   ],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "organic": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the foam center",
+     "Fibre of the textured velour",
+     "Fibre of the corduroy",
+     "Crinkle material"
+    ],
+    "color": [
+     "Printing inks or dyes"
+    ],
+    "organic": [
+     "Fibre of the textured velour"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 0,
+    "text": "Newborn +"
+   },
+   "quote": "Made from high-quality organic cotton twill, textured velour, and corduroy",
+   "note": "5 in soft activity block with high-contrast woodland prints, taggies and crinkle details. The store says it is made in a GOTS-certified and OEKO-TEX Standard 100 facility.",
+   "products": [
+    {
+     "name": "Wee Gallery Baby Sensory Soft Block, Woodland",
+     "url": "https://www.mysweetmuffin.com/products/wee-gallery-baby-sensory-soft-block-woodland",
+     "price": "$46.00",
+     "store": "My Sweet Muffin",
+     "ships_from": "US",
+     "shipping": "Free standard shipping on orders over $75; $7 flat rate below"
+    }
+   ],
+   "read": "2026-12-27",
+   "photos": [
+    {
+     "key": "wee-gallery-baby-sensory-soft-block",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/soft-block-woodland-texture-taggy-baby-crinkle-toy-2.jpg?v=1593133541"
+    },
+    {
+     "key": "wee-gallery-baby-sensory-soft-block_2",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/soft-block-woodland-texture-taggy-baby-crinkle-toy.jpg?v=1593133565"
+    },
+    {
+     "key": "wee-gallery-baby-sensory-soft-block_3",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/files/1583657a0435de24ef3911e919088878d0d2f418617c349c3d9f054b1af05d04.jpg?v=1786878813"
+    },
+    {
+     "key": "wee-gallery-baby-sensory-soft-block_4",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/files/263bcaf5fc2adcfdbaa05dfd7a7b333913c3d0b29d984efe4c1e9511c877ee64.jpg?v=1786878819"
+    },
+    {
+     "key": "wee-gallery-baby-sensory-soft-block_5",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/files/97656010ce7de73e3fce08765e9f22f0e126ed615d6b55738cda1f9727d221c7.jpg?v=1786878815"
+    },
+    {
+     "key": "wee-gallery-baby-sensory-soft-block_6",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/files/e838be98a03313c549465cdf6e660637d0d1602832494733fa82ca049f117208.jpg?v=1786878815"
+    },
+    {
+     "key": "wee-gallery-baby-sensory-soft-block_7",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/soft-blocks-natural-texture-taggy-baby-crinkle-toy-2_549adb87-e2e4-49de-9ddf-5f529005b51f.jpg?v=1593133436"
+    }
+   ],
+   "img": "wee-gallery-baby-sensory-soft-block",
+   "img_src": "https://cdn.shopify.com/s/files/1/0897/1230/products/soft-block-woodland-texture-taggy-baby-crinkle-toy-2.jpg?v=1593133541"
   }
  ]
 }
