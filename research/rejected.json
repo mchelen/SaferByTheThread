@@ -629,6 +629,21 @@
    "url": "https://camdenrose.com/products/choroi-pentatonic-flute-quinta",
    "reason": "Not for children up to 5: page says Choroi flutes are used in first grade",
    "date": "2026-12-26"
+  },
+  {
+   "url": "https://www.bellalunatoys.com/products/senger-cuddly-animal-whale-warming-pillow",
+   "reason": "Duplicate: Senger Naturwelt cuddly whale warming pillow is already listed (senger-naturwelt-small-cuddly-whale-warming-pillow); this page sells the same whale in several sizes",
+   "date": "2026-12-29"
+  },
+  {
+   "url": "https://pacifierkids.com/products/my-first-baby-peach-by-cuddle-kind",
+   "reason": "Duplicate: Cuddle + Kind My First Baby is already listed (cuddle-kind-my-first-baby); Peach is another colour",
+   "date": "2026-12-29"
+  },
+  {
+   "url": "https://www.bellalunatoys.com/products/miniland-big-eco-sensory-ball",
+   "reason": "Duplicate: Miniland Big ECO Sensory Ball is already listed (miniland-big-eco-sensory-ball)",
+   "date": "2026-12-29"
   }
  ]
 }

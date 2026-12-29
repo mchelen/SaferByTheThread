@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -85636,6 +85636,1066 @@
    ],
    "img": "tender-leaf-stir-and-serve-soup-maker",
    "img_src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Stir-and-Serve-Soup-Maker-Tender-Leaf-128741577.jpg?v=1781453886"
+  },
+  {
+   "id": "bumpsuit-armadillo-infant-insert",
+   "type": "carriers",
+   "brand": "Bumpsuit",
+   "line": "Armadillo Infant Insert (for the Armadillo carrier)",
+   "uses": [
+    "Outer shell: 100% cotton"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Velcro straps",
+    "Dyes",
+    "Thread"
+   ],
+   "outside": [
+    "Body and strap filling: 100% polyurethane foam",
+    "Waist filling: 100% ethylene vinyl acetate"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Velcro straps",
+     "Thread"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Outer shell: 100% Cotton - Body & Strap filling: 100% Polyurethane Foam - Waist filling: 100% Ethylene Vinyl Acetate",
+   "note": "Padded insert that fastens into the Bumpsuit Armadillo carrier with velcro straps on both sides, for babies too small for the carrier alone. Black or Ivory. Sold out when read.",
+   "products": [
+    {
+     "name": "Bumpsuit Armadillo Infant Insert",
+     "url": "https://enlightenedbaby.com/products/bumpsuit-armadillo-infant-insert",
+     "store": "Enlightened Baby",
+     "price": "$30.00",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-29",
+   "photos": [
+    {
+     "key": "bumpsuit-armadillo-infant-insert",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/fff88d662a1c595b38ec6e830c0df90db2a20419eb7f37058991c5a958984de7.jpg?v=1787930243"
+    },
+    {
+     "key": "bumpsuit-armadillo-infant-insert_2",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/ad211f5a1177ca972ab5f6c9f0a2a0d3b39ce5f5fb1f00bfab84c6498e8337a6.jpg?v=1787930245"
+    },
+    {
+     "key": "bumpsuit-armadillo-infant-insert_3",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/f4228c3d90841778bc775d92192ac03b251e97f83622aa12457205a46892117a.jpg?v=1787930246"
+    },
+    {
+     "key": "bumpsuit-armadillo-infant-insert_4",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/843c3dc7a5c58f0aeb607189fdb799d20ff486b2ceae3422858b68ead337f521.jpg?v=1787930245"
+    },
+    {
+     "key": "bumpsuit-armadillo-infant-insert_5",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/b9f4ae81f6a73462e284332c91a095b06db3d2f56f43624baf50dbecd303ea95.jpg?v=1787930245"
+    },
+    {
+     "key": "bumpsuit-armadillo-infant-insert_6",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/34c10f81cf51810bc3e1609a76be75ed6712b8f80181873d421df9f64dde2660.jpg?v=1787930245"
+    },
+    {
+     "key": "bumpsuit-armadillo-infant-insert_7",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/bbfa34f50e1da49606ebd9365467531f72a721abd2a0a82800205f28d8d18b08.jpg?v=1787930245"
+    },
+    {
+     "key": "bumpsuit-armadillo-infant-insert_8",
+     "src": "https://enlightenedbaby.com/cdn/shop/files/6582a7eb322c5bd16e2183fcf90ca1949050e6b6c51cfcaf30c7645d36babd04_1598x2400.jpg?v=1787930246"
+    },
+    {
+     "key": "bumpsuit-armadillo-infant-insert_9",
+     "src": "https://enlightenedbaby.com/cdn/shop/files/fff88d662a1c595b38ec6e830c0df90db2a20419eb7f37058991c5a958984de7_1200x1200_crop_center.jpg"
+    }
+   ],
+   "img": "bumpsuit-armadillo-infant-insert",
+   "img_src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/fff88d662a1c595b38ec6e830c0df90db2a20419eb7f37058991c5a958984de7.jpg?v=1787930243"
+  },
+  {
+   "id": "coral-and-tusk-graveyard-pocket-pillow",
+   "type": "pillows",
+   "brand": "Coral & Tusk",
+   "line": "Graveyard Pocket Pillow & Insert (12 x 16 in)",
+   "uses": [
+    "Embroidered front: 100% linen",
+    "Back fabric: 100% linen"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Fibre of the pillow insert",
+    "Embroidery thread"
+   ],
+   "outside": [
+    "Poly-fil stuffing in the two removable pals"
+   ],
+   "facts": {
+    "main": "unknown",
+    "parts": "no",
+    "color": "yes"
+   },
+   "unstated": {
+    "main": [
+     "Fibre of the pillow insert"
+    ]
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "contains": [],
+   "quote": "Embroidered on 100% linen fabric. • Back fabric is 100% linen. • Unbleached, undyed, and Oeko-Tex Standard 100 certified. • Includes two removable poly-fil stuffed pals.",
+   "note": "Decorative embroidered pillow with two pockets for removable Bunny Ghost and Fox Mummy pals; the page says it is intended for decorative use only. Out of stock when read.",
+   "products": [
+    {
+     "name": "Coral & Tusk Graveyard Pocket Pillow & Insert",
+     "url": "https://odinparker.com/products/graveyard-pocket-pillow-cover-only",
+     "store": "Odin Parker",
+     "price": "$160.00",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-29",
+   "photos": [
+    {
+     "key": "coral-and-tusk-graveyard-pocket-pillow",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/6a0aeeec853275e343b0617072b3f9deb6cbe72169aea212a17257b665c9a900_e7aae963-d22d-49d0-9b53-de15c83aeb85.jpg?v=1790781322"
+    },
+    {
+     "key": "coral-and-tusk-graveyard-pocket-pillow_2",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/3081adfa1019154034712dc9bc4c8aa1820e87ed061eb0ebbec26c0992bd8320_dd57c96e-384e-4472-a169-88189548ece9.jpg?v=1790781323"
+    },
+    {
+     "key": "coral-and-tusk-graveyard-pocket-pillow_3",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/050fe812a9abae63ab86aa9cdb6cfc66c73aedd9cae8a1b0cfadb613c649401e_edb12ca1-8d19-4a8f-9d9a-b8bdfc536dbb.jpg?v=1790781323"
+    },
+    {
+     "key": "coral-and-tusk-graveyard-pocket-pillow_4",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/89a967598d2bc7fcd8dc022eed93ba1022fc7224d5e048dd5dbe00cbc6693c98.jpg?v=1790781323"
+    },
+    {
+     "key": "coral-and-tusk-graveyard-pocket-pillow_5",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/6ceebad261471d4886eb1dd1a5e4f33e9eaee1bec5b1e8ef14e111f37f3054f3_9fa3eecd-69b0-4f9d-a075-85b78202073e.jpg?v=1790781323"
+    },
+    {
+     "key": "coral-and-tusk-graveyard-pocket-pillow_6",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/9e5f3c5d426848981919ac93822d29c192a679a81d3f176ba9b9d0ac8f104d15_5d5b8aa1-dd48-4c80-bd94-85f4569d7016.jpg?v=1790781323"
+    },
+    {
+     "key": "coral-and-tusk-graveyard-pocket-pillow_7",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/31bd73c907f134d8b59d2a6c5f39906fc6ae029c6080dd2d5adffd188326462a_5cc46dd1-acfe-45af-85a8-ec9f86be1440.jpg?v=1790781323"
+    },
+    {
+     "key": "coral-and-tusk-graveyard-pocket-pillow_8",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/26575a03752b46d7fd59a75954dd1363c3a5f50ae0253e394199658fdf9d353d_8e80db4d-a960-4457-ac34-8a38beea0587.jpg?v=1790781323"
+    },
+    {
+     "key": "coral-and-tusk-graveyard-pocket-pillow_9",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/95c75ce7109a3983c6403ff84116fef697978eddecca2e0991d11a4619b02bd7_b1756069-d9c7-4c5a-b9cc-337b419f7647.jpg?v=1790781323"
+    },
+    {
+     "key": "coral-and-tusk-graveyard-pocket-pillow_10",
+     "src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/ef9eb7d74586605dae4534aae3e58beaba2393b80ecf48050c027f30a6559d5c_5e30807c-bf29-4b8d-95b0-2dc9c599c61a.jpg?v=1790781323"
+    }
+   ],
+   "img": "coral-and-tusk-graveyard-pocket-pillow",
+   "img_src": "https://cdn.shopify.com/s/files/1/0020/4180/6905/files/6a0aeeec853275e343b0617072b3f9deb6cbe72169aea212a17257b665c9a900_e7aae963-d22d-49d0-9b53-de15c83aeb85.jpg?v=1790781322"
+  },
+  {
+   "id": "coral-and-tusk-haunted-house-pocket-pillow",
+   "type": "pillows",
+   "brand": "Coral & Tusk",
+   "line": "Pocket Pillow, Haunted House (12 x 16 in, with insert)",
+   "uses": [
+    "Embroidered cover: 100% unbleached and undyed flax linen"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Fibre of the Polysilk™ insert (named only as a down-alternative filling)",
+    "Material of the small removable pal",
+    "Embroidery thread"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "unknown",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Fibre of the Polysilk™ insert (named only as a down-alternative filling)"
+    ],
+    "parts": [
+     "Material of the small removable pal"
+    ],
+    "color": [
+     "Embroidery thread"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "The elegantly embroidered cover is made from 100% natural, unbleached, and undyed flax linen, while the insert features Polysilk™, a refined down-alternative filling",
+   "note": "Decorative embroidered pillow with a pocket holding a small removable pal; the page says it is intended for decorative use only. Made in India. Sold out when read.",
+   "products": [
+    {
+     "name": "Coral and Tusk Pocket Pillow · Haunted House",
+     "url": "https://www.acorntoyshop.com/products/coral-and-tusk-pocket-pillow-haunted-house",
+     "store": "Acorn Toy Shop",
+     "price": "$166.00",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-29",
+   "photos": [
+    {
+     "key": "coral-and-tusk-haunted-house-pocket-pillow",
+     "src": "https://cdn.shopify.com/s/files/1/0050/2048/3699/files/CoralandTuskPocketPillow_HauntedHouse_9647dbcf-c535-48d4-acf0-f45cd7e092ad.png?v=1758485870"
+    }
+   ],
+   "img": "coral-and-tusk-haunted-house-pocket-pillow",
+   "img_src": "https://cdn.shopify.com/s/files/1/0050/2048/3699/files/CoralandTuskPocketPillow_HauntedHouse_9647dbcf-c535-48d4-acf0-f45cd7e092ad.png?v=1758485870"
+  },
+  {
+   "id": "donna-wilson-wee-ones-bonnie-bunny",
+   "type": "animals",
+   "brand": "Donna Wilson",
+   "line": "Wee Ones Plush, Bonnie Bunny (15 x 20 cm)",
+   "uses": [
+    "Outer: 100% organic cotton knit",
+    "Stuffing: 80% cotton"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Embroidery thread",
+    "Dyes"
+   ],
+   "outside": [
+    "Stuffing: 20% recycled polyester"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Embroidery thread",
+     "Dyes"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Outer 100% organic cotton, inner 80% cotton and 20% recycled polyester stuffing.",
+   "note": "Small knitted bunny embroidered by hand, with a passport and a drawstring cotton bag.",
+   "age": {
+    "min_months": 0,
+    "max_months": 60,
+    "text": "Suitable from age 0+"
+   },
+   "products": [
+    {
+     "name": "Wee Ones Plush - Bonnie Bunny",
+     "url": "https://woodlandmod.com/products/wee-ones-plush-bonnie-bunny",
+     "store": "Woodland Mod",
+     "price": "$60.00",
+     "ships_from": "US",
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-29",
+   "photos": [
+    {
+     "key": "donna-wilson-wee-ones-bonnie-bunny",
+     "src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/bonniebunny1.png?v=1740750018"
+    },
+    {
+     "key": "donna-wilson-wee-ones-bonnie-bunny_2",
+     "src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/bonniebunny3.png?v=1740750018"
+    },
+    {
+     "key": "donna-wilson-wee-ones-bonnie-bunny_3",
+     "src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/bonniebunny2.png?v=1740750018"
+    }
+   ],
+   "img": "donna-wilson-wee-ones-bonnie-bunny",
+   "img_src": "https://cdn.shopify.com/s/files/1/0563/8992/6982/files/bonniebunny1.png?v=1740750018"
+  },
+  {
+   "id": "himalayan-felt-co-earth-dragon-cave-playset",
+   "type": "mats",
+   "brand": "Himalayan Felt Co.",
+   "line": "Earth Dragon Cave Playset (felt cave, dragon, mat and 20 rocks)",
+   "uses": [
+    "Hand-felted wool"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Dyes",
+    "Stuffing or core of the cave and dragon",
+    "Thread"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "wool": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Stuffing or core of the cave and dragon"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Hand-felted from wool in Nepal.",
+   "note": "Felt playscape: a cave about 15.7 in tall, a dragon, a round felt mat about 15.7 in across with a felted river, and 20 loose felt rocks. Sold out when read.",
+   "age": {
+    "min_months": 36,
+    "max_months": 60,
+    "text": "Ages 3 and up"
+   },
+   "products": [
+    {
+     "name": "Earth Dragon Cave Playset",
+     "url": "https://mytoywagon.com/products/earth-dragon-cave-playmat",
+     "store": "My Toy Wagon",
+     "price": "$135.00",
+     "ships_from": "US",
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-29",
+   "photos": [
+    {
+     "key": "himalayan-felt-co-earth-dragon-cave-playset",
+     "src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/EarthDragonCavePlaymat.jpg?v=1791772637"
+    }
+   ],
+   "img": "himalayan-felt-co-earth-dragon-cave-playset",
+   "img_src": "https://cdn.shopify.com/s/files/1/0522/0882/8586/files/EarthDragonCavePlaymat.jpg?v=1791772637"
+  },
+  {
+   "id": "minikane-bath-baby-ballet-outfit",
+   "type": "dolls",
+   "brand": "Minikane",
+   "line": "Bath Baby Girl Doll in Ballet Outfit, 13 in",
+   "uses": [
+    "Cotton clothing"
+   ],
+   "free": [
+    "Phthalates in the vinyl"
+   ],
+   "unconfirmed": [
+    "Paint on the face",
+    "Material of the eyes",
+    "Scent"
+   ],
+   "outside": [
+    "Vinyl doll"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Paint on the face"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Phthalate-free vinyl doll and cotton clothing 13\" tall Doll made in Spain, clothing made in France",
+   "note": "Bath doll with hand-painted face, blinking eyes and a faint vanilla scent; limbs twist out to drain after bath time. Wears a ribbed wrap top and leggings. Sold out when read.",
+   "age": {
+    "min_months": 36,
+    "max_months": 60,
+    "text": "Ages 3+"
+   },
+   "products": [
+    {
+     "name": "Minikane Bath Baby Girl Doll in Ballet Outfit · Brown",
+     "url": "https://www.acorntoyshop.com/products/minikane-bath-baby-girl-doll-in-ballet-outfit-brown",
+     "store": "Acorn Toy Shop",
+     "price": "$92.00",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-29",
+   "photos": [
+    {
+     "key": "minikane-bath-baby-ballet-outfit",
+     "src": "https://cdn.shopify.com/s/files/1/0050/2048/3699/files/MinikaneBathBabyGirlDollinBalletOutfit_Brown.png?v=1793132587"
+    }
+   ],
+   "img": "minikane-bath-baby-ballet-outfit",
+   "img_src": "https://cdn.shopify.com/s/files/1/0050/2048/3699/files/MinikaneBathBabyGirlDollinBalletOutfit_Brown.png?v=1793132587"
+  },
+  {
+   "id": "moulin-roty-albert-the-sheep-small",
+   "type": "animals",
+   "brand": "Moulin Roty",
+   "line": "Albert the Sheep, small (The Big Family), 8 in",
+   "uses": [],
+   "free": [],
+   "unconfirmed": [
+    "Which parts are cotton and which polyester",
+    "Stuffing",
+    "Dyes"
+   ],
+   "outside": [
+    "Material: cotton, polyester"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Material: Cotton, polyester",
+   "note": "Small soft velvet sheep in a grey outfit, from The Big Family range, 8 in tall.",
+   "age": {
+    "min_months": 0,
+    "max_months": 60,
+    "text": "Recommended Age: 0+"
+   },
+   "products": [
+    {
+     "name": "Albert The Sheep (small) - Stuffed Toy - Moulin Roty",
+     "url": "https://enlightenedbaby.com/products/albert-the-sheep-small-stuffed-toy-moulin-roty",
+     "store": "Enlightened Baby",
+     "price": "$24.99",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-29",
+   "photos": [
+    {
+     "key": "moulin-roty-albert-the-sheep-small",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/47fda20ae01cf30a4921d6bad90ad71ff10684ec26c2ca42e19c527556576d84.jpg?v=1790273874"
+    },
+    {
+     "key": "moulin-roty-albert-the-sheep-small_2",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/8a0e53ddce346f8f530cbb54d0f6d0c9f8175aa4fc6a27a62837a9648ee86602.jpg?v=1790273878"
+    },
+    {
+     "key": "moulin-roty-albert-the-sheep-small_3",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/6c7d87f2fa8df40c70c5112eb2265efc3d6fea705be11a7186ea7ffe9cb4f1a2.jpg?v=1790273878"
+    }
+   ],
+   "img": "moulin-roty-albert-the-sheep-small",
+   "img_src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/47fda20ae01cf30a4921d6bad90ad71ff10684ec26c2ca42e19c527556576d84.jpg?v=1790273874"
+  },
+  {
+   "id": "mushie-silicone-animal-finger-puppets",
+   "type": "dolls",
+   "brand": "Mushie",
+   "line": "Silicone Animal Finger Puppets (set of 5)",
+   "uses": [
+    "100% food grade silicone"
+   ],
+   "free": [
+    "BPA",
+    "BPS",
+    "PVC",
+    "Phthalates"
+   ],
+   "unconfirmed": [
+    "Colourants in the silicone",
+    "Silicone test standard (LFGB or French Arrêté)"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Colourants in the silicone"
+    ],
+    "silicone": [
+     "Silicone test standard (LFGB or French Arrêté)"
+    ]
+   },
+   "standards": [
+    "us-toy"
+   ],
+   "contains": [],
+   "quote": "100% high-quality food grade silicone - Free of BPA, BPS, PVC and phthalates",
+   "note": "Five finger puppets (cat, lamb, bunny, bear and dog), 1.1 x 1.1 x 2.1 in each, sized to fit children and most adults.",
+   "age": {
+    "min_months": 18,
+    "max_months": 60,
+    "text": "18 months+"
+   },
+   "products": [
+    {
+     "name": "Silicone Animal Finger Puppets",
+     "url": "https://mushie.com/products/silicone-animal-finger-puppets",
+     "store": "Mushie",
+     "price": "$12.99",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-29",
+   "photos": [
+    {
+     "key": "mushie-silicone-animal-finger-puppets",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/SiliconeAnimalFingerPuppets_a7a1f31f-5927-4a69-996a-0b32c700197f.jpg?v=1757614998"
+    },
+    {
+     "key": "mushie-silicone-animal-finger-puppets_2",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Animal-Finger-Puppets-Info.jpg?v=1767913384"
+    },
+    {
+     "key": "mushie-silicone-animal-finger-puppets_3",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/PhotoAug082024_72409PM.jpg?v=1767913384"
+    },
+    {
+     "key": "mushie-silicone-animal-finger-puppets_4",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/03_twinsgirls-23_1.jpg?v=1767913384"
+    },
+    {
+     "key": "mushie-silicone-animal-finger-puppets_5",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/05_shoot_05_07-116_1.jpg?v=1767913384"
+    },
+    {
+     "key": "mushie-silicone-animal-finger-puppets_6",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/PhotoSep102024_42601PM.jpg?v=1767913384"
+    },
+    {
+     "key": "mushie-silicone-animal-finger-puppets_7",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/PhotoAug272024_43746PM.jpg?v=1767913384"
+    },
+    {
+     "key": "mushie-silicone-animal-finger-puppets_8",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Xmas2026-112.jpg?v=1790623986"
+    },
+    {
+     "key": "mushie-silicone-animal-finger-puppets_9",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/PhotoAug082024_72143PM.jpg?v=1767913384"
+    },
+    {
+     "key": "mushie-silicone-animal-finger-puppets_10",
+     "src": "http://mushie.com/cdn/shop/files/preview_images/bca434d776844c4f8c10d88b7a290b90.thumbnail.0000000000.jpg?v=1735850017"
+    }
+   ],
+   "img": "mushie-silicone-animal-finger-puppets",
+   "img_src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/SiliconeAnimalFingerPuppets_a7a1f31f-5927-4a69-996a-0b32c700197f.jpg?v=1757614998"
+  },
+  {
+   "id": "nivas-dinosaur-play-mat-toys",
+   "type": "mats",
+   "brand": "Nivas",
+   "line": "Dinosaur Play Mat + Toys (30 x 20 in mat, three dinosaurs, volcano)",
+   "uses": [
+    "Handmade natural wool felt"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Dyes",
+    "Stuffing of the dinosaurs and volcano",
+    "Thread"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "wool": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Stuffing of the dinosaurs and volcano"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Handmade from natural wool felt Includes a large play mat approximately 30 inches by 20 inches Comes with three felt dinosaurs Includes one felt volcano",
+   "note": "Felt play mat about 30 by 20 in with three felt dinosaurs and a felt volcano, handmade in Kathmandu.",
+   "products": [
+    {
+     "name": "Dinosaur Play Mat + Toys",
+     "url": "https://easytot.com/products/dinosaur-play-mat-toys",
+     "store": "EasyTot",
+     "price": "$135.00",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-29",
+   "photos": [
+    {
+     "key": "nivas-dinosaur-play-mat-toys",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/Dino_PlayMay_554908e2-913a-4f23-bc4f-b8e98ac1087b.jpg?v=1792367472"
+    },
+    {
+     "key": "nivas-dinosaur-play-mat-toys_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/Nivas_Feb_2026_WEB-7805.jpg?v=1792367470"
+    },
+    {
+     "key": "nivas-dinosaur-play-mat-toys_3",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/Nivas_dinosaur_Play_Set_3ed520de-f7d6-4eba-a15c-c11d7f1ac5e8.jpg?v=1792367470"
+    },
+    {
+     "key": "nivas-dinosaur-play-mat-toys_4",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/Nivasmats-5184_942bba52-ddce-48f4-b7fe-13b0d5356923.jpg?v=1792367488"
+    },
+    {
+     "key": "nivas-dinosaur-play-mat-toys_5",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/Nivas_Feb_2026_WEB--4.jpg?v=1792367470"
+    },
+    {
+     "key": "nivas-dinosaur-play-mat-toys_6",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/Nivas_Feb_2026_WEB-7815.jpg?v=1792367470"
+    }
+   ],
+   "img": "nivas-dinosaur-play-mat-toys",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/Dino_PlayMay_554908e2-913a-4f23-bc4f-b8e98ac1087b.jpg?v=1792367472"
+  },
+  {
+   "id": "play-and-go-jungle-toy-storage-bag",
+   "type": "mats",
+   "brand": "Play&Go",
+   "line": "Jungle Toy Storage Bag and play mat, 55 in",
+   "uses": [],
+   "free": [],
+   "unconfirmed": [
+    "Printing inks",
+    "Drawstring cord",
+    "Thread"
+   ],
+   "outside": [
+    "Fabric: 70% cotton, 30% polyester"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Drawstring cord",
+     "Thread"
+    ],
+    "color": [
+     "Printing inks"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Material: 70% cotton 30% polyester",
+   "note": "Round printed mat, 55 in across, that draws up into a toy storage bag; designed in Belgium, made in China. Backordered when read.",
+   "products": [
+    {
+     "name": "Play&Go Jungle Toy Storage Bag",
+     "url": "https://www.mysweetmuffin.com/products/play-go-jungle-toy-storage-bag",
+     "store": "My Sweet Muffin",
+     "price": "$42.00",
+     "ships_from": null,
+     "shipping": "Free standard shipping on orders over $75"
+    }
+   ],
+   "read": "2026-12-29",
+   "photos": [
+    {
+     "key": "play-and-go-jungle-toy-storage-bag",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Play_And_Go_Jungle_Toy_Storage_Bag_13.jpg?v=1671991902"
+    },
+    {
+     "key": "play-and-go-jungle-toy-storage-bag_2",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Play_And_Go_Jungle_Toy_Storage_Bag_1.jpg?v=1671991902"
+    },
+    {
+     "key": "play-and-go-jungle-toy-storage-bag_3",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Play_And_Go_Jungle_Toy_Storage_Bag_20.jpg?v=1671991902"
+    },
+    {
+     "key": "play-and-go-jungle-toy-storage-bag_4",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Play_And_Go_Jungle_Toy_Storage_Bag_14.jpg?v=1671991902"
+    },
+    {
+     "key": "play-and-go-jungle-toy-storage-bag_5",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Play_And_Go_Jungle_Toy_Storage_Bag_19.jpg?v=1671991902"
+    },
+    {
+     "key": "play-and-go-jungle-toy-storage-bag_6",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Play_And_Go_Jungle_Toy_Storage_Bag_15.jpg?v=1671991902"
+    },
+    {
+     "key": "play-and-go-jungle-toy-storage-bag_7",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Play_And_Go_Jungle_Toy_Storage_Bag_22.jpg?v=1671991902"
+    },
+    {
+     "key": "play-and-go-jungle-toy-storage-bag_8",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Play_And_Go_Jungle_Toy_Storage_Bag_21.jpg?v=1671991902"
+    },
+    {
+     "key": "play-and-go-jungle-toy-storage-bag_9",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Play_And_Go_Jungle_Toy_Storage_Bag_17.jpg?v=1671991902"
+    },
+    {
+     "key": "play-and-go-jungle-toy-storage-bag_10",
+     "src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Play_And_Go_Jungle_Toy_Storage_Bag_9.jpg?v=1671991902"
+    }
+   ],
+   "img": "play-and-go-jungle-toy-storage-bag",
+   "img_src": "https://cdn.shopify.com/s/files/1/0897/1230/products/Play_And_Go_Jungle_Toy_Storage_Bag_13.jpg?v=1671991902"
+  },
+  {
+   "id": "quincy-mae-ribbed-long-sleeve-dress",
+   "type": "clothes",
+   "brand": "Quincy Mae",
+   "line": "Ribbed Long Sleeve Dress, Dusty Rose Microstripe (with bloomers)",
+   "uses": [
+    "Organic cotton rib knit (95%)"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Dyes in the stripe",
+    "Thread",
+    "Elastic in the bloomers"
+   ],
+   "outside": [
+    "Elastane (5%)"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown",
+    "organic": "yes"
+   },
+   "unstated": {
+    "parts": [
+     "Thread",
+     "Elastic in the bloomers"
+    ],
+    "color": [
+     "Dyes in the stripe"
+    ]
+   },
+   "standards": [
+    "gots"
+   ],
+   "contains": [],
+   "quote": "Made from 95% organic cotton, 5% elastane for soft, stretchy comfort. GOTS certified.",
+   "note": "Long sleeve swing dress with a full skirt and scoop neckline; coordinating bloomers come with all sizes. Sizes 0-3M to 4-5Y; the 2-3Y and 4-5Y sizes were sold out when read.",
+   "products": [
+    {
+     "name": "Quincy Mae: Ribbed Long Sleeve Dress Dusty Rose Microstripe",
+     "url": "https://mushie.com/products/ribbed-long-sleeve-dress-dusty-rose-microstripe",
+     "store": "Mushie",
+     "price": "$25.20 (sale)",
+     "ships_from": null,
+     "shipping": "Shipping cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-29",
+   "photos": [
+    {
+     "key": "quincy-mae-ribbed-long-sleeve-dress",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/QM027KNIP-DUSTY-ROSE-1-G.jpg?v=1787768786"
+    },
+    {
+     "key": "quincy-mae-ribbed-long-sleeve-dress_2",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/QM-AW26-D1-OC-LIFESTYLE-WEB-090_3.jpg?v=1787768785"
+    },
+    {
+     "key": "quincy-mae-ribbed-long-sleeve-dress_3",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/QM-AW26-D1-OC-LIFESTYLE-WEB-089_3.jpg?v=1787768785"
+    },
+    {
+     "key": "quincy-mae-ribbed-long-sleeve-dress_4",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/QM027KNIP-DUSTY-ROSE-2-D.jpg?v=1787768786"
+    }
+   ],
+   "img": "quincy-mae-ribbed-long-sleeve-dress",
+   "img_src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/QM027KNIP-DUSTY-ROSE-1-G.jpg?v=1787768786"
+  },
+  {
+   "id": "rad-childrens-furniture-just-add-yet-toddler-tee",
+   "type": "clothes",
+   "brand": "RAD Children's Furniture",
+   "line": "Just Add Yet Toddler T-Shirt",
+   "uses": [
+    "100% combed and ring spun cotton"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Printing ink for the slogan",
+    "Dyes",
+    "Thread"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "yes",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Printing ink for the slogan",
+     "Dyes"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "100 percent combed and ring spun cotton • Fabric weight: 4.2 oz per square yard",
+   "note": "Printed slogan tee made to order, sizes 2T to 5T, in Black or Heather Columbia Blue; the blank shirt is sourced from the US or Honduras.",
+   "products": [
+    {
+     "name": "Just Add Yet - Toddler T-Shirt",
+     "url": "https://radchildrensfurniture.com/products/just-add-yet-toddler-short",
+     "store": "RAD Children's Furniture",
+     "price": "$23.00",
+     "ships_from": "US",
+     "shipping": "Shipped via UPS Ground; cost not shown on the product page"
+    }
+   ],
+   "read": "2026-12-29",
+   "photos": [
+    {
+     "key": "rad-childrens-furniture-just-add-yet-toddler-tee",
+     "src": "https://cdn.shopify.com/s/files/1/0087/4230/5892/files/toddler-staple-tee-black-front-66a03ddfe0e3e.jpg?v=1762458951"
+    },
+    {
+     "key": "rad-childrens-furniture-just-add-yet-toddler-tee_2",
+     "src": "https://cdn.shopify.com/s/files/1/0087/4230/5892/files/toddler-staple-tee-black-right-front-66a03ddfe3ced.jpg?v=1721777652"
+    },
+    {
+     "key": "rad-childrens-furniture-just-add-yet-toddler-tee_3",
+     "src": "https://cdn.shopify.com/s/files/1/0087/4230/5892/files/toddler-staple-tee-white-front-66a03ea97d573.jpg?v=1721777849"
+    }
+   ],
+   "img": "rad-childrens-furniture-just-add-yet-toddler-tee",
+   "img_src": "https://cdn.shopify.com/s/files/1/0087/4230/5892/files/toddler-staple-tee-black-front-66a03ddfe0e3e.jpg?v=1762458951"
+  },
+  {
+   "id": "sarahs-silks-blue-bunny",
+   "type": "animals",
+   "brand": "Sarah's Silks",
+   "line": "Blue Bunny, 10.5 in",
+   "uses": [
+    "Certified organic cotton"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Stuffing",
+    "Dyes in the blue details",
+    "Thread"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Stuffing"
+    ],
+    "color": [
+     "Dyes in the blue details"
+    ]
+   },
+   "standards": [
+    "organic-unnamed"
+   ],
+   "contains": [],
+   "quote": "Made of Certified Organic Cotton. Measures 10.5in tall.",
+   "note": "Soft bunny with long ears and blue details, 10.5 in tall. Sold out when read.",
+   "products": [
+    {
+     "name": "Blue Bunny",
+     "url": "https://www.sarahssilks.com/products/blue-bunny",
+     "store": "Sarah's Silks",
+     "price": "$24.00",
+     "ships_from": "US",
+     "shipping": "Free standard shipping on US orders $99+"
+    }
+   ],
+   "read": "2026-12-29",
+   "photos": [
+    {
+     "key": "sarahs-silks-blue-bunny",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Easter_Flatlays_34_1.jpg?v=1770226485"
+    },
+    {
+     "key": "sarahs-silks-blue-bunny_2",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Easter_Lifestyles_48.jpg?v=1770146124"
+    },
+    {
+     "key": "sarahs-silks-blue-bunny_3",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Easter_Flatlays_47.jpg?v=1770146124"
+    },
+    {
+     "key": "sarahs-silks-blue-bunny_4",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Easter_Lifestyles_24.jpg?v=1771459399"
+    }
+   ],
+   "img": "sarahs-silks-blue-bunny",
+   "img_src": "https://cdn.shopify.com/s/files/1/1196/3462/files/2026_Easter_Flatlays_34_1.jpg?v=1770226485"
+  },
+  {
+   "id": "tender-leaf-humming-bird-doll-family",
+   "type": "dolls",
+   "brand": "Tender Leaf",
+   "line": "Humming Bird Poseable Wooden Doll Family (4 dolls)",
+   "uses": [
+    "Wood"
+   ],
+   "free": [],
+   "unconfirmed": [
+    "Kind of wood",
+    "What makes the arms and legs flexible",
+    "Paint or finish"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "unknown",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "What makes the arms and legs flexible"
+    ],
+    "color": [
+     "Paint or finish"
+    ],
+    "wood": [
+     "Kind of wood"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Mother, father, girl and boy. Flexible arms and legs. Wooden dolls for everyday family stories. Product details Recommended age: 3 years+ Materials: Wood",
+   "note": "Four small poseable dollhouse dolls (mother, father, girl and boy), model TL8191.",
+   "age": {
+    "min_months": 36,
+    "max_months": 60,
+    "text": "3 years+"
+   },
+   "products": [
+    {
+     "name": "Tender Leaf Humming Bird Poseable Wooden Doll Family",
+     "url": "https://thebabypenguin.com/products/humming-bird-doll-family",
+     "store": "The Baby Penguin",
+     "price": "$31.99",
+     "ships_from": "US",
+     "shipping": "Free standard shipping on orders of $50 or more within the contiguous United States"
+    }
+   ],
+   "read": "2026-12-29",
+   "photos": [
+    {
+     "key": "tender-leaf-humming-bird-doll-family",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Humming-Bird-Doll-Family-Tender-Leaf-128334137.jpg?v=1781452958"
+    },
+    {
+     "key": "tender-leaf-humming-bird-doll-family_2",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Humming-Bird-Doll-Family-Tender-Leaf-128334454.jpg?v=1781452962"
+    },
+    {
+     "key": "tender-leaf-humming-bird-doll-family_3",
+     "src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Humming-Bird-Doll-Family-Tender-Leaf-128334590.jpg?v=1781452962"
+    }
+   ],
+   "img": "tender-leaf-humming-bird-doll-family",
+   "img_src": "https://cdn.shopify.com/s/files/1/0684/2295/9404/files/Humming-Bird-Doll-Family-Tender-Leaf-128334137.jpg?v=1781452958"
+  },
+  {
+   "id": "under-the-nile-boys-boxer-briefs",
+   "type": "clothes",
+   "brand": "Under the Nile",
+   "line": "Boys Boxer Briefs (2-3 years)",
+   "uses": [
+    "100% organic Egyptian cotton"
+   ],
+   "free": [
+    "Azo colorants",
+    "BPA",
+    "Flame retardants",
+    "Formaldehyde",
+    "Fragrance",
+    "PVC",
+    "Lead"
+   ],
+   "unconfirmed": [
+    "Waistband elastic",
+    "Dyes in the Navy Stripe colour",
+    "Thread"
+   ],
+   "outside": [],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "flame": "yes",
+    "organic": "yes"
+   },
+   "unstated": {
+    "parts": [
+     "Waistband elastic",
+     "Thread"
+    ],
+    "color": [
+     "Dyes in the Navy Stripe colour"
+    ]
+   },
+   "standards": [
+    "gots"
+   ],
+   "contains": [],
+   "quote": "Made of 100% organic Egyptian cotton | Certified by GOTS Global Organic Textile Standard Free of Azo colorants, BPA, flame retardants, formaldehyde, fragrance, PVC or lead",
+   "note": "Toddler boxer briefs sold individually, in Navy Stripe or White, size 2-3 years. Made in Egypt.",
+   "products": [
+    {
+     "name": "Under the Nile Boys Boxer Briefs",
+     "url": "https://www.greenmountaindiapers.com/products/under-the-nile-boys-boxer-briefs",
+     "store": "Green Mountain Diapers",
+     "price": "$11.00",
+     "ships_from": null,
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2026-12-29",
+   "photos": [
+    {
+     "key": "under-the-nile-boys-boxer-briefs",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/utnboysnavy2048.jpg?v=1771439471"
+    },
+    {
+     "key": "under-the-nile-boys-boxer-briefs_2",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/utnbriefswhite3.jpg?v=1771439471"
+    }
+   ],
+   "img": "under-the-nile-boys-boxer-briefs",
+   "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/files/utnboysnavy2048.jpg?v=1771439471"
   }
  ]
 }
