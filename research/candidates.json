@@ -11418,7 +11418,8 @@
    "type": "clothes",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "rad-childrens-furniture-just-add-yet-toddler-tee"
   },
   {
    "url": "https://radchildrensfurniture.com/products/youth-baseball-cap",
@@ -21289,7 +21290,8 @@
    "type": "clothes",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "quincy-mae-ribbed-long-sleeve-dress"
   },
   {
    "url": "https://mushie.com/products/long-sleeve-tee-cloud-stripe",
@@ -21650,7 +21652,8 @@
    "type": "dolls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "mushie-silicone-animal-finger-puppets"
   },
   {
    "url": "https://mushie.com/products/silicone-tea-play-set",
@@ -23467,7 +23470,8 @@
    "type": "clothes",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "under-the-nile-boys-boxer-briefs"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/under-the-nile-drop-needle-knotted-baby-gown",
@@ -46872,7 +46876,8 @@
    "type": "balls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Miniland Big ECO Sensory Ball is already listed (miniland-big-eco-sensory-ball)"
   },
   {
    "url": "https://www.bellalunatoys.com/products/maileg-mouse-sized-toothbrush-and-daily-care-set",
@@ -50342,7 +50347,8 @@
    "type": "pillows",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Senger Naturwelt cuddly whale warming pillow is already listed (senger-naturwelt-small-cuddly-whale-warming-pillow); this page sells the same whale in several sizes"
   },
   {
    "url": "https://www.bellalunatoys.com/products/bella-luna-toys-wooden-star-wand",
@@ -53651,7 +53657,8 @@
    "type": "animals",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "moulin-roty-albert-the-sheep-small"
   },
   {
    "url": "https://enlightenedbaby.com/products/large-hippopotamus-all-around-the-world",
@@ -54719,7 +54726,8 @@
    "type": "carriers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "bumpsuit-armadillo-infant-insert"
   },
   {
    "url": "https://enlightenedbaby.com/products/muslin-cotton-baby-washcloths-6-pack",
@@ -76134,7 +76142,8 @@
    "type": "dolls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "sarahs-silks-blue-bunny"
   },
   {
    "url": "https://www.sarahssilks.com/products/pink-bunny",
@@ -83513,7 +83522,8 @@
    "type": "pillows",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "coral-and-tusk-graveyard-pocket-pillow"
   },
   {
    "url": "https://odinparker.com/products/coral-tusk-spooky-forest-pocket-pillow",
@@ -89058,7 +89068,8 @@
    "type": "dolls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "tender-leaf-humming-bird-doll-family"
   },
   {
    "url": "https://thebabypenguin.com/products/the-leaf-family",
@@ -99293,7 +99304,8 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "himalayan-felt-co-earth-dragon-cave-playset"
   },
   {
    "url": "https://mytoywagon.com/products/rockpool-mat",
@@ -121696,7 +121708,8 @@
    "type": "dolls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Cuddle + Kind My First Baby is already listed (cuddle-kind-my-first-baby); Peach is another colour"
   },
   {
    "url": "https://pacifierkids.com/products/my-first-baby-lavender-by-cuddle-kind",
@@ -128099,7 +128112,8 @@
    "type": "animals",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "donna-wilson-wee-ones-bonnie-bunny"
   },
   {
    "url": "https://woodlandmod.com/products/cotton-ankle-sock",
@@ -130632,7 +130646,8 @@
    "type": "dolls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "minikane-bath-baby-ballet-outfit"
   },
   {
    "url": "https://www.acorntoyshop.com/products/sarahs-silks-playsilk-orchid-bloom",
@@ -131461,7 +131476,8 @@
    "type": "pillows",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "coral-and-tusk-haunted-house-pocket-pillow"
   },
   {
    "url": "https://www.acorntoyshop.com/products/maileg-mouse-hole-farmhouse-puzzle",
@@ -136614,7 +136630,8 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "nivas-dinosaur-play-mat-toys"
   },
   {
    "url": "https://easytot.com/products/wool-rug-net",
@@ -229449,7 +229466,8 @@
    "type": "mats",
    "source": "watchlist",
    "first_seen": "2026-12-03",
-   "status": "new"
+   "status": "listed",
+   "listing": "play-and-go-jungle-toy-storage-bag"
   },
   {
    "url": "https://www.mysweetmuffin.com/products/play-go-dinosaur-toy-storage-bag",
