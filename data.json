@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -86696,6 +86696,1041 @@
    ],
    "img": "under-the-nile-boys-boxer-briefs",
    "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/files/utnboysnavy2048.jpg?v=1771439471"
+  },
+  {
+   "id": "auris-wooden-mallets",
+   "type": "instruments",
+   "brand": "Auris",
+   "line": "Wooden Mallets for Glockenspiel (pair)",
+   "uses": [
+    "Maple wood"
+   ],
+   "unconfirmed": [
+    "Kind of rubber in the heads (natural or synthetic not stated)",
+    "Finish on the wood"
+   ],
+   "facts": {
+    "main": "yes",
+    "rubber": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "rubber": [
+     "Kind of rubber in the heads (natural or synthetic not stated)"
+    ],
+    "wood": [
+     "Finish on the wood"
+    ]
+   },
+   "quote": "Dimensions: 6\" long Rubber Head: 1/2\" thick, 3/4\" diameter Materials: Maple wood and rubber",
+   "note": "Spare pair of 6-inch mallets for Auris glockenspiels. Sold by Camden Rose.",
+   "products": [
+    {
+     "name": "Auris Wooden Mallets for Glockenspiel",
+     "url": "https://camdenrose.com/products/auris-wooden-mallets-for-glockenspiel",
+     "store": "Camden Rose",
+     "price": "$12.00",
+     "ships_from": "US"
+    }
+   ],
+   "contains": [],
+   "standards": [],
+   "free": [],
+   "outside": [],
+   "read": "2026-12-30",
+   "photos": [
+    {
+     "key": "auris-wooden-mallets",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/5540-mallet-3132.jpg?v=1763751549"
+    },
+    {
+     "key": "auris-wooden-mallets_2",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/5540-mallet-3133.jpg?v=1763751549"
+    }
+   ],
+   "img": "auris-wooden-mallets",
+   "img_src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/5540-mallet-3132.jpg?v=1763751549"
+  },
+  {
+   "id": "avocado-eco-organic-mini-crib-mattress",
+   "type": "mattresses",
+   "brand": "Avocado",
+   "line": "Eco Organic Mini Crib Mattress (dual-sided)",
+   "uses": [
+    "GOTS-certified organic cotton cover fabric",
+    "GOTS-certified organic wool batting",
+    "GOLS-certified organic coconut husk pad infused with latex",
+    "160 individually wrapped upcycled steel coils"
+   ],
+   "outside": [
+    "3% elastane blended into the cover cotton",
+    "Food-grade polypropylene fabric around the coils",
+    "Coil adhesive containing EVA polymer"
+   ],
+   "free": [
+    "Vinyl",
+    "Polyurethane foam",
+    "PLA foam",
+    "Antimicrobial treatments",
+    "Water-resistant chemicals",
+    "Chemical flame retardants",
+    "Fiberglass",
+    "PFAS (tested: none detected)",
+    "Rayon, polyester or flame retarding chemicals blended with the wool"
+   ],
+   "unconfirmed": [
+    "Fibre of the thin non-woven backing",
+    "Thread"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "no",
+    "flame": "yes",
+    "finish": "yes",
+    "organic": "yes",
+    "wool": "yes"
+   },
+   "contains": [
+    "latex"
+   ],
+   "standards": [
+    "gots",
+    "gols",
+    "oeko-tex"
+   ],
+   "quote": "we use GOTS-certified organic cotton (CU863637) in a soft, natural color blended with 3% elastane for functional stretch and enhanced durability",
+   "note": "Mini crib size with an extra-firm newborn side and a softer toddler side. Made in Los Angeles; the page says it is EWG Verified and “MADE SAFE” certified.",
+   "products": [
+    {
+     "name": "Eco Organic Mini Crib Mattress",
+     "url": "https://www.avocadogreenmattress.com/products/eco-organic-mini-crib-mattress",
+     "store": "Avocado",
+     "price": "$269.00",
+     "ships_from": "US"
+    }
+   ],
+   "read": "2026-12-30",
+   "photos": [
+    {
+     "key": "avocado-eco-organic-mini-crib-mattress",
+     "src": "https://cdn.shopify.com/s/files/1/0444/9488/0918/files/Avocado_Eco_Organic_Mini_Crib_Mattress_0192_75304701-7a63-4289-908b-d0ec68e54b65.jpg?v=1757683312"
+    },
+    {
+     "key": "avocado-eco-organic-mini-crib-mattress_2",
+     "src": "https://cdn.shopify.com/s/files/1/0444/9488/0918/files/Avocado_Eco_Organic_Mini_Crib_Mattress_0273.jpg?v=1757683312"
+    },
+    {
+     "key": "avocado-eco-organic-mini-crib-mattress_3",
+     "src": "https://cdn.shopify.com/s/files/1/0444/9488/0918/files/Avocado_Eco_Organic_Mini_Crib_Mattress_0293.jpg?v=1757683312"
+    },
+    {
+     "key": "avocado-eco-organic-mini-crib-mattress_4",
+     "src": "https://cdn.shopify.com/s/files/1/0444/9488/0918/files/Avocado_Eco_Organic_Mini_Crib_Mattress_0154.jpg?v=1757683312"
+    },
+    {
+     "key": "avocado-eco-organic-mini-crib-mattress_5",
+     "src": "https://cdn.shopify.com/s/files/1/0444/9488/0918/files/Avocado_Eco_Organic_Mini_Crib_Mattress_0323.jpg?v=1757683312"
+    },
+    {
+     "key": "avocado-eco-organic-mini-crib-mattress_6",
+     "src": "https://cdn.shopify.com/s/files/1/0444/9488/0918/files/Avocado_Eco_Organic_Mini_Crib_Mattress_0320.jpg?v=1757683312"
+    },
+    {
+     "key": "avocado-eco-organic-mini-crib-mattress_7",
+     "src": "https://cdn.shopify.com/s/files/1/0444/9488/0918/files/Avocado_Eco_Organic_Mini_Crib_Mattress_0080.jpg?v=1757683312"
+    }
+   ],
+   "img": "avocado-eco-organic-mini-crib-mattress",
+   "img_src": "https://cdn.shopify.com/s/files/1/0444/9488/0918/files/Avocado_Eco_Organic_Mini_Crib_Mattress_0192_75304701-7a63-4289-908b-d0ec68e54b65.jpg?v=1757683312"
+  },
+  {
+   "id": "camden-rose-cherry-wood-play-clip",
+   "type": "silks",
+   "brand": "Camden Rose",
+   "line": "Cherry Wood Play Clip (with two spare natural rubber bands)",
+   "uses": [
+    "Cherry hardwood",
+    "Natural rubber spare bands",
+    "Beeswax polish"
+   ],
+   "unconfirmed": [
+    "Rubber of the colourful bands on the clip",
+    "Colourants in the bands",
+    "Solid cherry or glued pieces"
+   ],
+   "facts": {
+    "main": "yes",
+    "rubber": "unknown",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "rubber": [
+     "Rubber of the colourful bands on the clip"
+    ],
+    "color": [
+     "Colourants in the bands"
+    ],
+    "wood": [
+     "Solid cherry or glued pieces"
+    ]
+   },
+   "contains": [
+    "latex"
+   ],
+   "quote": "Our Play Clips are sized perfectly for children's hands and feature colorful rubber bands; each clip comes with two additional natural rubber bands. Purchase a set of 4 and save! Material: Cherry hardwood",
+   "note": "A wooden clip for holding play silks, sheets and blankets to tables and chair legs when building forts; 4 1/2 in long. Made in the USA.",
+   "products": [
+    {
+     "name": "Cherry Wood Play Clip",
+     "url": "https://camdenrose.com/products/cherry-wood-play-clip",
+     "store": "Camden Rose",
+     "price": "$8.75",
+     "ships_from": "US"
+    }
+   ],
+   "standards": [],
+   "free": [],
+   "outside": [],
+   "read": "2026-12-30",
+   "photos": [
+    {
+     "key": "camden-rose-cherry-wood-play-clip",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/2030-cherry-1993.jpg?v=1734967545"
+    },
+    {
+     "key": "camden-rose-cherry-wood-play-clip_2",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/2030-cherry-1992.jpg?v=1734967545"
+    },
+    {
+     "key": "camden-rose-cherry-wood-play-clip_3",
+     "src": "https://camdenrose.com/cdn/shop/files/preview_images/Screenshot_2025-09-25_at_2.26.12_PM.png?v=1758825453"
+    }
+   ],
+   "img": "camden-rose-cherry-wood-play-clip",
+   "img_src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/2030-cherry-1993.jpg?v=1734967545"
+  },
+  {
+   "id": "camden-rose-organic-cotton-globe-ball",
+   "type": "balls",
+   "brand": "Camden Rose",
+   "line": "Organic Cotton Canvas Globe Balls (8 1/2 in or 11 1/2 in)",
+   "uses": [
+    "Organic cotton canvas shell",
+    "Wool roving stuffing"
+   ],
+   "unconfirmed": [
+    "Printing inks of the map",
+    "Thread",
+    "Certificate for the organic cotton",
+    "Wool treatment (superwash or not)"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "parts": "unknown",
+    "wool": "unknown",
+    "organic": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Printing inks of the map"
+    ],
+    "parts": [
+     "Thread"
+    ],
+    "organic": [
+     "Certificate for the organic cotton"
+    ],
+    "wool": [
+     "Wool treatment (superwash or not)"
+    ]
+   },
+   "quote": "Materials: 100% Organic Cotton Canvas Shell and Wool Roving Innards Made in USA",
+   "note": "Soft stuffed globes: the large ball has a topographical map on blue, the small one countries and cities on a natural background. Handmade in the USA.",
+   "products": [
+    {
+     "name": "Organic Cotton Canvas Globe Balls - 2 sizes",
+     "url": "https://camdenrose.com/products/globe-ball",
+     "store": "Camden Rose",
+     "price": "$32.00 (Small); $50.00 (Large)",
+     "ships_from": "US"
+    }
+   ],
+   "contains": [],
+   "standards": [],
+   "free": [],
+   "outside": [],
+   "read": "2026-12-30",
+   "photos": [
+    {
+     "key": "camden-rose-organic-cotton-globe-ball",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/DSF9225.jpg?v=1784663776"
+    },
+    {
+     "key": "camden-rose-organic-cotton-globe-ball_2",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/DSF9227.jpg?v=1784663776"
+    },
+    {
+     "key": "camden-rose-organic-cotton-globe-ball_3",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/DSF9235.jpg?v=1784663776"
+    },
+    {
+     "key": "camden-rose-organic-cotton-globe-ball_4",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/DSF9237.jpg?v=1784663776"
+    }
+   ],
+   "img": "camden-rose-organic-cotton-globe-ball",
+   "img_src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/DSF9225.jpg?v=1784663776"
+  },
+  {
+   "id": "camden-rose-wool-felt-balls-set-of-70",
+   "type": "balls",
+   "brand": "Camden Rose",
+   "line": "Handmade Wool Felt Balls, multi-size, set of 70",
+   "uses": [
+    "100% wool felt balls"
+   ],
+   "unconfirmed": [
+    "Dyes (“Colors will vary”, not named)",
+    "Wool treatment (superwash or not)"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "wool": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes (“Colors will vary”, not named)"
+    ],
+    "wool": [
+     "Wool treatment (superwash or not)"
+    ]
+   },
+   "age": {
+    "min_months": 36,
+    "text": "Not for children under 3 years old."
+   },
+   "quote": "Material: 100% wool Colors will vary Made in Nepal",
+   "note": "Seventy hand-felted balls in three sizes (1 cm, 1.5 cm and 2 cm), made in Nepal. The page also suggests them for crafts and dollhouses.",
+   "products": [
+    {
+     "name": "Handmade Wool Felt Balls - Multi-Size - Multi-Color - Set of 70",
+     "url": "https://camdenrose.com/products/handmade-wool-felt-balls-multi-size-multi-color-set-of-70",
+     "store": "Camden Rose",
+     "price": "$10.00",
+     "ships_from": "US"
+    }
+   ],
+   "contains": [],
+   "standards": [],
+   "free": [],
+   "outside": [],
+   "read": "2026-12-30",
+   "photos": [
+    {
+     "key": "camden-rose-wool-felt-balls-set-of-70",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/3915-70Set-3908.jpg?v=1782921572"
+    },
+    {
+     "key": "camden-rose-wool-felt-balls-set-of-70_2",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/3915-70Set-3909.jpg?v=1782921572"
+    }
+   ],
+   "img": "camden-rose-wool-felt-balls-set-of-70",
+   "img_src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/3915-70Set-3908.jpg?v=1782921572"
+  },
+  {
+   "id": "freshly-picked-rainbows-blanket-sleeper",
+   "type": "sleep-sacks",
+   "brand": "Freshly Picked",
+   "line": "Rainbows Blanket Sleeper (sleep sack, 1 TOG)",
+   "uses": [
+    "93% rayon exterior fabric",
+    "100% cotton interior lining"
+   ],
+   "outside": [
+    "7% spandex in the exterior fabric",
+    "100% polyester filling"
+   ],
+   "unconfirmed": [
+    "2-way zipper",
+    "Dyes",
+    "Thread",
+    "What the rayon is made from"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "2-way zipper",
+     "Thread"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "age": {
+    "min_months": 6,
+    "max_months": 18,
+    "text": "M: 6 - 12 Months L: 12- 18 Months"
+   },
+   "quote": "Materials Exterior fabric (93% rayon, 7% spandex) Interior lining (100% cotton) 100% Polyester filling 1 TOG Rating",
+   "note": "Sizes M (6-12 months) and L (12-18 months). Final sale when read.",
+   "products": [
+    {
+     "name": "Rainbows Blanket Sleeper",
+     "url": "https://freshlypicked.com/products/rainbows-blanket-sleeper",
+     "store": "Freshly Picked",
+     "price": "$15.00 on sale (was $29.00)",
+     "ships_from": null,
+     "shipping": "Free shipping on orders over $75"
+    }
+   ],
+   "contains": [],
+   "standards": [],
+   "free": [],
+   "read": "2026-12-30",
+   "photos": [
+    {
+     "key": "freshly-picked-rainbows-blanket-sleeper",
+     "src": "https://cdn.shopify.com/s/files/1/0204/2258/products/RainbowSwaddle_1.jpg?v=1642199513"
+    },
+    {
+     "key": "freshly-picked-rainbows-blanket-sleeper_2",
+     "src": "https://cdn.shopify.com/s/files/1/0204/2258/products/RainbowSwaddle_3.jpg?v=1642199632"
+    },
+    {
+     "key": "freshly-picked-rainbows-blanket-sleeper_3",
+     "src": "https://cdn.shopify.com/s/files/1/0204/2258/products/RainbowSwaddle_4.jpg?v=1642199583"
+    },
+    {
+     "key": "freshly-picked-rainbows-blanket-sleeper_4",
+     "src": "https://cdn.shopify.com/s/files/1/0204/2258/products/RainbowSwaddle_5.jpg?v=1642199614"
+    },
+    {
+     "key": "freshly-picked-rainbows-blanket-sleeper_5",
+     "src": "https://cdn.shopify.com/s/files/1/0204/2258/products/RainbowSwaddle_8.jpg?v=1642796559"
+    },
+    {
+     "key": "freshly-picked-rainbows-blanket-sleeper_6",
+     "src": "https://cdn.shopify.com/s/files/1/0204/2258/products/RainbowSwaddle_7.jpg?v=1642796586"
+    },
+    {
+     "key": "freshly-picked-rainbows-blanket-sleeper_7",
+     "src": "https://review-images.judgeme.com/freshly-picked/1758212539__0__oUGgmAZd__ifUTnvQyy__original.jpg?quality=80&width=1024"
+    }
+   ],
+   "img": "freshly-picked-rainbows-blanket-sleeper",
+   "img_src": "https://cdn.shopify.com/s/files/1/0204/2258/products/RainbowSwaddle_1.jpg?v=1642199513"
+  },
+  {
+   "id": "haba-kullerbu-traffic-jam-ball-track",
+   "type": "cars",
+   "brand": "HABA",
+   "line": "Kullerbu Traffic Jam Ball Track Set",
+   "uses": [
+    "PEFC certified beech wood"
+   ],
+   "outside": [
+    "ABS plastic"
+   ],
+   "unconfirmed": [
+    "Which parts are plastic and which are wood",
+    "Stains and colours on the wooden parts"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Stains and colours on the wooden parts"
+    ],
+    "wood": [
+     "Which parts are plastic and which are wood"
+    ]
+   },
+   "quote": "MATERIALS : Made from PEFC certified beech wood and plastic.",
+   "note": "Ball track with a ball collector, hopper, swing ramp, 6 dominoes and 3 balls; joins other Kullerbu sets. Made in Germany. Sold by Bella Luna Toys, which ships from New York.",
+   "products": [
+    {
+     "name": "HABA Kullerbu Traffic Jam Ball Track Set",
+     "url": "https://www.bellalunatoys.com/products/haba-kullerbu-traffic-jam-ball-track-set",
+     "store": "Bella Luna Toys",
+     "price": "$129.99",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $99"
+    }
+   ],
+   "contains": [],
+   "standards": [],
+   "free": [],
+   "read": "2026-12-30",
+   "photos": [
+    {
+     "key": "haba-kullerbu-traffic-jam-ball-track",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/kullerbu-traffic-jam-306704-1.jpg?v=1753192115"
+    },
+    {
+     "key": "haba-kullerbu-traffic-jam-ball-track_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/kullerbu-traffic-jam-306704-ls9.jpg?v=1753192115"
+    },
+    {
+     "key": "haba-kullerbu-traffic-jam-ball-track_3",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/kullerbu-traffic-jam-306704-4.jpg?v=1753192115"
+    },
+    {
+     "key": "haba-kullerbu-traffic-jam-ball-track_4",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/kullerbu-traffic-jam-306704-2.jpg?v=1753192115"
+    },
+    {
+     "key": "haba-kullerbu-traffic-jam-ball-track_5",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/kullerbu-traffic-jam-306704-3.jpg?v=1753192115"
+    },
+    {
+     "key": "haba-kullerbu-traffic-jam-ball-track_6",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/kullerbu-traffic-jam-306704-ls5.jpg?v=1753192115"
+    },
+    {
+     "key": "haba-kullerbu-traffic-jam-ball-track_7",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/kullerbu-traffic-jam-306704-ls6.jpg?v=1753192115"
+    },
+    {
+     "key": "haba-kullerbu-traffic-jam-ball-track_8",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/kullerbu-traffic-jam-306704-ls14.jpg?v=1753192115"
+    },
+    {
+     "key": "haba-kullerbu-traffic-jam-ball-track_9",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/kullerbu-traffic-jam-306704-pkg.jpg?v=1753192115"
+    }
+   ],
+   "img": "haba-kullerbu-traffic-jam-ball-track",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/files/kullerbu-traffic-jam-306704-1.jpg?v=1753192115"
+  },
+  {
+   "id": "little-green-radicals-hazel-rainbow-knitted-jumper",
+   "type": "clothes",
+   "brand": "Little Green Radicals",
+   "line": "Hazel Rainbow Snuggly Knitted Jumper",
+   "uses": [
+    "Organic cotton knit"
+   ],
+   "unconfirmed": [
+    "Dyes",
+    "Thread",
+    "Fibre of the brand label"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "organic": "yes"
+   },
+   "unstated": {
+    "parts": [
+     "Thread"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [
+    "gots"
+   ],
+   "quote": "This cosy jumper is made from a super soft organic cotton knit fabric to keep little ones warm on their winter adventures.",
+   "note": "Multicoloured knit jumper with a round neck and ribbed cuffs, sizes 6-12 months to 7-8 years. Made in India. US orders carry no duty or sales tax, the store says.",
+   "products": [
+    {
+     "name": "Organic Hazel Rainbow Snuggly Knitted Jumper",
+     "url": "https://littlegreenradicals.com/products/hazel-rainbow-snuggly-knitted-jumper",
+     "store": "Little Green Radicals",
+     "price": "$34.20 on sale (was $68.40)",
+     "ships_from": null,
+     "shipping": "Free delivery over $125"
+    }
+   ],
+   "contains": [],
+   "free": [],
+   "outside": [],
+   "read": "2026-12-30",
+   "photos": [
+    {
+     "key": "little-green-radicals-hazel-rainbow-knitted-jumper",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-426-RAI_5056890001110_1_2000x2000_7c74df4e-bdd4-40e1-bcd1-78141a30fef8.jpg?v=1785426886"
+    },
+    {
+     "key": "little-green-radicals-hazel-rainbow-knitted-jumper_2",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-426-RAI_5056890001110_7_2000x2000_da32d1ed-ec39-40a1-9814-4473c6facf1d.jpg?v=1785426887"
+    },
+    {
+     "key": "little-green-radicals-hazel-rainbow-knitted-jumper_3",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-426-RAI_5056890001110_2.._2000x2000_61ee4e92-8069-4c84-9e24-c63fcf643849.jpg?v=1785426887"
+    },
+    {
+     "key": "little-green-radicals-hazel-rainbow-knitted-jumper_4",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-426-RAI_5056890001110_6_2000x2000_19acd5c5-58ea-4e46-8c94-6dab140eb2ae.jpg?v=1785426887"
+    },
+    {
+     "key": "little-green-radicals-hazel-rainbow-knitted-jumper_5",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-426-RAI_5056890001110_4_2000x2000_e07c2a4c-ee1b-46a8-bf3d-9a194db1fcf6.jpg?v=1785426887"
+    },
+    {
+     "key": "little-green-radicals-hazel-rainbow-knitted-jumper_6",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-426-RAI_5056890001110_5_2000x2000_de19e1f6-59e0-4091-89fd-01be87c1e9e5.jpg?v=1785426887"
+    },
+    {
+     "key": "little-green-radicals-hazel-rainbow-knitted-jumper_7",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-426-RAI_5056890001110_3_2000x2000_be68e9a1-77c8-4cac-bba3-46901620999c.jpg?v=1785426887"
+    },
+    {
+     "key": "little-green-radicals-hazel-rainbow-knitted-jumper_8",
+     "src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-426-RAI_5056890001110_8_2000x2000_396db57a-408e-4b5c-81df-30a8c5bb0469.jpg?v=1785426887"
+    }
+   ],
+   "img": "little-green-radicals-hazel-rainbow-knitted-jumper",
+   "img_src": "https://cdn.shopify.com/s/files/1/0258/8147/7195/files/A26-426-RAI_5056890001110_1_2000x2000_7c74df4e-bdd4-40e1-bcd1-78141a30fef8.jpg?v=1785426886"
+  },
+  {
+   "id": "miniland-eco-rackets-ball-set",
+   "type": "balls",
+   "brand": "Miniland",
+   "line": "ECO Rackets and Ball Set (2 rackets and a foam ball)",
+   "outside": [
+    "Recycled plastic"
+   ],
+   "unconfirmed": [
+    "Material of the foam ball",
+    "Grips"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Material of the foam ball",
+     "Grips"
+    ]
+   },
+   "quote": "MATERIALS : Made from recycled plastic INCLUDES : 2 rackets and foam ball",
+   "note": "Lightweight rackets with a soft ball for indoor or outdoor play. Made in Spain. Sold by Bella Luna Toys, which ships from New York.",
+   "products": [
+    {
+     "name": "Miniland ECO Rackets and Ball Set",
+     "url": "https://www.bellalunatoys.com/products/miniland-eco-rackets-with-ball",
+     "store": "Bella Luna Toys",
+     "price": "$29.99",
+     "ships_from": "US",
+     "shipping": "Free shipping on orders over $99"
+    }
+   ],
+   "contains": [],
+   "standards": [],
+   "uses": [],
+   "free": [],
+   "read": "2026-12-30",
+   "photos": [
+    {
+     "key": "miniland-eco-rackets-ball-set",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/miniland-eco-racket-ball-set.jpg?v=1776216446"
+    },
+    {
+     "key": "miniland-eco-rackets-ball-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/miniland-eco-racket-ball-set-3.jpg?v=1776216446"
+    },
+    {
+     "key": "miniland-eco-rackets-ball-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/miniland-eco-racket-ball-set-6.jpg?v=1776216446"
+    },
+    {
+     "key": "miniland-eco-rackets-ball-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/miniland-eco-racket-ball-set-4.jpg?v=1776216446"
+    },
+    {
+     "key": "miniland-eco-rackets-ball-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/1114/2810/files/miniland-eco-racket-ball-set-2.jpg?v=1776216446"
+    }
+   ],
+   "img": "miniland-eco-rackets-ball-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/1114/2810/files/miniland-eco-racket-ball-set.jpg?v=1776216446"
+  },
+  {
+   "id": "mother-ease-big-kid-training-pants",
+   "type": "diapers",
+   "brand": "Mother-ease",
+   "line": "Big Kid Training Pants (25 to 48 lb)",
+   "uses": [
+    "Natural cotton terry inner (cotton side next to skin)"
+   ],
+   "outside": [
+    "18% polyester knit into the inner fabric (82% cotton, 18% polyester)",
+    "100% polyester/polyurethane laminate outer"
+   ],
+   "unconfirmed": [
+    "Elastics",
+    "Binding",
+    "Thread",
+    "Dyes of the prints"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Elastics",
+     "Binding",
+     "Thread"
+    ],
+    "color": [
+     "Dyes of the prints"
+    ]
+   },
+   "quote": "Fabric content: Outer: 100% polyester/polyurethane laminate Inner: 82% cotton, 18% polyester",
+   "note": "Pull-up training pants in sizes Small (25-33 lb), Medium (33-40 lb) and Large (40-48 lb); the cotton is unbleached. Made in Canada.",
+   "products": [
+    {
+     "name": "Mother-ease Big Kid Training Pants",
+     "url": "https://www.greenmountaindiapers.com/products/mother-ease-big-kid-training-pants",
+     "store": "Green Mountain Diapers",
+     "price": "$23.50",
+     "ships_from": "US",
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "contains": [],
+   "standards": [],
+   "free": [],
+   "read": "2026-12-30",
+   "photos": [
+    {
+     "key": "mother-ease-big-kid-training-pants",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/moth-trainer-flight1080.jpg?v=1763502492"
+    },
+    {
+     "key": "mother-ease-big-kid-training-pants_2",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/moth-bk-littledinos.jpg?v=1782870705"
+    },
+    {
+     "key": "mother-ease-big-kid-training-pants_3",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/moth-BK-bear.jpg?v=1763502338"
+    },
+    {
+     "key": "mother-ease-big-kid-training-pants_4",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/moth-bk-child-bear.jpg?v=1763502492"
+    },
+    {
+     "key": "mother-ease-big-kid-training-pants_5",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/moth-trainer-navychild2000.jpg?v=1763502492"
+    },
+    {
+     "key": "mother-ease-big-kid-training-pants_6",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/mothtrainernavy1800.jpg?v=1763502492"
+    },
+    {
+     "key": "mother-ease-big-kid-training-pants_7",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/moth-trainer-beekind.jpg?v=1763502492"
+    },
+    {
+     "key": "mother-ease-big-kid-training-pants_8",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/moth-bkid-peri.jpg?v=1767550934"
+    },
+    {
+     "key": "mother-ease-big-kid-training-pants_9",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/moth-bkid-sage1024.jpg?v=1767551045"
+    },
+    {
+     "key": "mother-ease-big-kid-training-pants_10",
+     "src": "https://cdn.shopify.com/s/files/1/1583/5087/files/moth-bigkid-all.jpg?v=1763563981"
+    }
+   ],
+   "img": "mother-ease-big-kid-training-pants",
+   "img_src": "https://cdn.shopify.com/s/files/1/1583/5087/files/moth-trainer-flight1080.jpg?v=1763502492"
+  },
+  {
+   "id": "mushie-coin-tube-sorting-set",
+   "type": "stacking",
+   "brand": "Mushie",
+   "line": "Coin & Tube Sorting Set (box, lid, 10 coins, 10 tubes)",
+   "outside": [
+    "Food grade PP plastic (box, lid, coins and tubes)"
+   ],
+   "free": [
+    "BPA",
+    "BPS",
+    "PVC",
+    "Phthalates"
+   ],
+   "unconfirmed": [
+    "Colourants in the plastic"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "lead": "yes"
+   },
+   "unstated": {
+    "color": [
+     "Colourants in the plastic"
+    ]
+   },
+   "standards": [
+    "us-toy"
+   ],
+   "age": {
+    "min_months": 10,
+    "text": "Recommended age: 10 months+"
+   },
+   "quote": "100% high-quality food grade PP plastic - Free of BPA, BPS, PVC and phthalates",
+   "note": "Sorting box whose lid has openings for coins and tubes; the box doubles as storage. 4.4 x 4.4 x 5 in.",
+   "products": [
+    {
+     "name": "Coin & Tube Sorting Set",
+     "url": "https://mushie.com/products/coin-tube-sorting-set",
+     "store": "Mushie",
+     "price": "$19.99",
+     "ships_from": null
+    }
+   ],
+   "contains": [],
+   "uses": [],
+   "read": "2026-12-30",
+   "photos": [
+    {
+     "key": "mushie-coin-tube-sorting-set",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Coin_TubeSortingSet_0c797f85-8e91-47b6-af0f-b2e67efa906f.jpg?v=1765230895"
+    },
+    {
+     "key": "mushie-coin-tube-sorting-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/B56C815C-4D78-4B4C-8B47-3874F0510F6A.jpg?v=1765304588"
+    },
+    {
+     "key": "mushie-coin-tube-sorting-set_3",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/FLATLays_feb26-12-2.jpg?v=1771881121"
+    },
+    {
+     "key": "mushie-coin-tube-sorting-set_4",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/leon_eliese-100.jpg?v=1797028391"
+    },
+    {
+     "key": "mushie-coin-tube-sorting-set_5",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/CA_shoot-29.jpg?v=1781021577"
+    },
+    {
+     "key": "mushie-coin-tube-sorting-set_6",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/picknickshoot-28_edit.jpg?v=1779214952"
+    },
+    {
+     "key": "mushie-coin-tube-sorting-set_7",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/midnatt-14.jpg?v=1782838054"
+    },
+    {
+     "key": "mushie-coin-tube-sorting-set_8",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/04_copenhagen1-84_edit.jpg?v=1771881121"
+    },
+    {
+     "key": "mushie-coin-tube-sorting-set_9",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/flatlay_sep19-47_edit.jpg?v=1771881121"
+    },
+    {
+     "key": "mushie-coin-tube-sorting-set_10",
+     "src": "http://mushie.com/cdn/shop/files/preview_images/05c6dd71eb5346358b562494c1bcbb3b.thumbnail.0000000000.jpg?v=1767891587"
+    }
+   ],
+   "img": "mushie-coin-tube-sorting-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Coin_TubeSortingSet_0c797f85-8e91-47b6-af0f-b2e67efa906f.jpg?v=1765230895"
+  },
+  {
+   "id": "mushie-rainbow-teething-mitten",
+   "type": "teethers",
+   "brand": "Mushie",
+   "line": "Rainbow Teething Mitten",
+   "uses": [
+    "Food grade silicone cover over the fingers",
+    "Cotton mitten fabric"
+   ],
+   "free": [
+    "BPA",
+    "BPS",
+    "PVC",
+    "Phthalates"
+   ],
+   "unconfirmed": [
+    "Adjustable strap and its fastening",
+    "Crinkle insert",
+    "Pigments",
+    "Thread",
+    "Silicone testing (no LFGB or French test named)"
+   ],
+   "facts": {
+    "main": "yes",
+    "parts": "unknown",
+    "color": "unknown",
+    "silicone": "unknown",
+    "lead": "yes"
+   },
+   "unstated": {
+    "parts": [
+     "Adjustable strap and its fastening",
+     "Crinkle insert",
+     "Thread"
+    ],
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Silicone testing (no LFGB or French test named)"
+    ]
+   },
+   "standards": [
+    "us-toy"
+   ],
+   "age": {
+    "min_months": 3,
+    "text": "Recommended age: 3 months+"
+   },
+   "quote": "Made with high-quality food grade silicone and cotton - Free of BPA, BPS, PVC and phthalates",
+   "note": "A mitten for babies who cannot yet grip a teether, worn on either hand; 3.2 x 0.6 x 4.3 in, with a crinkle sound inside.",
+   "products": [
+    {
+     "name": "Rainbow Teething Mitten",
+     "url": "https://mushie.com/products/teething-mitten-rainbow",
+     "store": "Mushie",
+     "price": "$11.99",
+     "ships_from": null
+    }
+   ],
+   "contains": [],
+   "outside": [],
+   "read": "2026-12-30",
+   "photos": [
+    {
+     "key": "mushie-rainbow-teething-mitten",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/TeethingMitten_Rainbow_1494a52b-a3fa-4366-a8a7-28476c0e140a.jpg?v=1752248366"
+    },
+    {
+     "key": "mushie-rainbow-teething-mitten_2",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Mitten-Teether-infographic.jpg?v=1768517905"
+    },
+    {
+     "key": "mushie-rainbow-teething-mitten_3",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/PhotoJun202024_71111PM.jpg?v=1768517905"
+    },
+    {
+     "key": "mushie-rainbow-teething-mitten_4",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/PhotoJun192024_62309PM.jpg?v=1768517905"
+    },
+    {
+     "key": "mushie-rainbow-teething-mitten_5",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/Astrid_flat_lays_may23-179.jpg?v=1768517905"
+    },
+    {
+     "key": "mushie-rainbow-teething-mitten_6",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/06_flatlay16.04-2.jpg?v=1768517905"
+    },
+    {
+     "key": "mushie-rainbow-teething-mitten_7",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/02_Rainbow_2024_06_20_9999_8.jpg?v=1768517905"
+    },
+    {
+     "key": "mushie-rainbow-teething-mitten_8",
+     "src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/PhotoJun202024_71555PM.jpg?v=1768517905"
+    },
+    {
+     "key": "mushie-rainbow-teething-mitten_9",
+     "src": "http://mushie.com/cdn/shop/files/preview_images/aa5021b7ab50422abb48a84e050103dc.thumbnail.0000000000.jpg?v=1757614665"
+    }
+   ],
+   "img": "mushie-rainbow-teething-mitten",
+   "img_src": "https://cdn.shopify.com/s/files/1/0125/6131/7945/files/TeethingMitten_Rainbow_1494a52b-a3fa-4366-a8a7-28476c0e140a.jpg?v=1752248366"
+  },
+  {
+   "id": "sarahs-silks-outer-space-seek-find",
+   "type": "silks",
+   "brand": "Sarah’s Silks",
+   "line": "Outer Space Seek & Find Playsilk, 21 x 29 in",
+   "uses": [
+    "100% mulberry silk"
+   ],
+   "unconfirmed": [
+    "Dyes and printed artwork"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes and printed artwork"
+    ]
+   },
+   "quote": "Material: 100% mulberry silk Dimensions: approximately 21.3\" wide x 29.1\" long",
+   "note": "Printed space scene with an activity card, artwork by Katrina Pete. Sold out when read. The page says the silks are dyed with “non-toxic, eco-friendly dyes”.",
+   "products": [
+    {
+     "name": "Outer Space Seek & Find",
+     "url": "https://www.sarahssilks.com/products/playsilk-seek-and-find-outer-space",
+     "store": "Sarah’s Silks",
+     "price": "$24.00",
+     "ships_from": null
+    }
+   ],
+   "contains": [],
+   "standards": [],
+   "free": [],
+   "outside": [],
+   "read": "2026-12-30",
+   "photos": [
+    {
+     "key": "sarahs-silks-outer-space-seek-find",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/spaceflatlays10.jpg?v=1759342475"
+    },
+    {
+     "key": "sarahs-silks-outer-space-seek-find_2",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/spacelifestyles10.jpg?v=1719513665"
+    },
+    {
+     "key": "sarahs-silks-outer-space-seek-find_3",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/spacelifestyles11.jpg?v=1719513667"
+    },
+    {
+     "key": "sarahs-silks-outer-space-seek-find_4",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/spaceflatlays24.jpg?v=1759342475"
+    },
+    {
+     "key": "sarahs-silks-outer-space-seek-find_5",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/spacelifestyles12.jpg?v=1719513670"
+    },
+    {
+     "key": "sarahs-silks-outer-space-seek-find_6",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/spacelifestyles32.jpg?v=1719513674"
+    },
+    {
+     "key": "sarahs-silks-outer-space-seek-find_7",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/spacelifestyles13.jpg?v=1719513672"
+    },
+    {
+     "key": "sarahs-silks-outer-space-seek-find_8",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/spacelifestyles33.jpg?v=1719513677"
+    },
+    {
+     "key": "sarahs-silks-outer-space-seek-find_9",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/spacelifestyles35.jpg?v=1719513682"
+    },
+    {
+     "key": "sarahs-silks-outer-space-seek-find_10",
+     "src": "https://cdn.shopify.com/s/files/1/1196/3462/files/spacelifestyles34.jpg?v=1719513679"
+    }
+   ],
+   "img": "sarahs-silks-outer-space-seek-find",
+   "img_src": "https://cdn.shopify.com/s/files/1/1196/3462/files/spaceflatlays10.jpg?v=1759342475"
   }
  ]
 }
