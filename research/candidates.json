@@ -2958,7 +2958,8 @@
    "type": "utensils",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Béaba 2nd Stage silicone spoons are already listed (beaba-second-stage-silicone-spoons)"
   },
   {
    "url": "https://beaba.us/products/ergonomic-silicone-suction-bowl",
@@ -3014,7 +3015,8 @@
    "type": "utensils",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Béaba Easy-Grip 1st Stage silicone spoons are already listed (beaba-easy-grip-1st-stage-silicone-spoons-4); another pack or colour"
   },
   {
    "url": "https://beaba.us/products/set-of-2-easy-grip-1st-stage-single-tone-silicone-spoons-storage-case",
@@ -3023,7 +3025,8 @@
    "type": "utensils",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Béaba Easy-Grip 1st Stage silicone spoons are already listed (beaba-easy-grip-1st-stage-silicone-spoons-4); another pack or colour"
   },
   {
    "url": "https://beaba.us/products/sleeping-bag-6-24m",
@@ -3206,7 +3209,8 @@
    "type": "utensils",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Béaba Easy-Grip 1st Stage silicone spoons are already listed (beaba-easy-grip-1st-stage-silicone-spoons-4); another pack or colour"
   },
   {
    "url": "https://beaba.us/products/set-of-2-silicone-pre-spoons",
@@ -4615,7 +4619,8 @@
    "type": "mattresses",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "avocado-eco-organic-mini-crib-mattress"
   },
   {
    "url": "https://www.avocadogreenmattress.com/products/coyuchi-avocado-mattress-organic-print-percale-sheet-set-praline-meadow",
@@ -7050,7 +7055,8 @@
    "type": "stacking",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "little-green-radicals-hazel-rainbow-knitted-jumper"
   },
   {
    "url": "https://littlegreenradicals.com/products/tulips-knitted-knitted-jumper",
@@ -19049,7 +19055,8 @@
    "type": "stacking",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "freshly-picked-rainbows-blanket-sleeper"
   },
   {
    "url": "https://freshlypicked.com/products/charcoal-stripes-blanket-sleeper",
@@ -19520,7 +19527,8 @@
    "type": "freezer-trays",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Souper Cubes MyMilk trays are already listed (souper-cubes-mymilk-trays); this is one colour"
   },
   {
    "url": "https://www.soupercubes.com/products/mymilk-breast-milk-trays-mint",
@@ -19529,7 +19537,8 @@
    "type": "freezer-trays",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Souper Cubes MyMilk trays are already listed (souper-cubes-mymilk-trays); this is one colour"
   },
   {
    "url": "https://www.soupercubes.com/products/mymilk-breast-milk-trays-gray",
@@ -19538,7 +19547,8 @@
    "type": "freezer-trays",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Souper Cubes MyMilk trays are already listed (souper-cubes-mymilk-trays); this is one colour"
   },
   {
    "url": "https://www.soupercubes.com/products/silicone-food-freezer-trays",
@@ -21604,7 +21614,8 @@
    "type": "stacking",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "mushie-coin-tube-sorting-set"
   },
   {
    "url": "https://mushie.com/products/frigg-silicone-pacifier-4-pack",
@@ -21707,7 +21718,8 @@
    "type": "teethers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "mushie-rainbow-teething-mitten"
   },
   {
    "url": "https://mushie.com/products/ribbed-knotted-baby-gown-beanie",
@@ -22319,7 +22331,8 @@
    "type": "teethers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same material set as mushie-sun-teether (100% food grade silicone; free of BPA, BPS, PVC and phthalates); another shape"
   },
   {
    "url": "https://mushie.com/products/ball-teether",
@@ -23977,7 +23990,8 @@
    "type": "diapers",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "mother-ease-big-kid-training-pants"
   },
   {
    "url": "https://www.greenmountaindiapers.com/products/under-the-nile-organic-knotted-gown-and-beanie-set",
@@ -46949,7 +46963,8 @@
    "type": "balls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "miniland-eco-rackets-ball-set"
   },
   {
    "url": "https://www.bellalunatoys.com/products/miniland-eco-sand-roller-train-tracks",
@@ -48919,7 +48934,8 @@
    "type": "balls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "haba-kullerbu-traffic-jam-ball-track"
   },
   {
    "url": "https://www.bellalunatoys.com/products/haba-kullerbu-melody-dominoes-set",
@@ -60124,7 +60140,8 @@
    "type": "balls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "camden-rose-organic-cotton-globe-ball"
   },
   {
    "url": "https://camdenrose.com/products/14-inch-waldorf-boy-dolls",
@@ -60180,7 +60197,8 @@
    "type": "balls",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "camden-rose-wool-felt-balls-set-of-70"
   },
   {
    "url": "https://camdenrose.com/products/unfinished-birch-wood-balls-set-of-10",
@@ -61184,7 +61202,8 @@
    "type": "instruments",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "auris-wooden-mallets"
   },
   {
    "url": "https://camdenrose.com/products/11-inch-waldorf-baby-doll-outfit",
@@ -65395,7 +65414,8 @@
    "type": "silks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same 8mm habotai silk as camden-rose-35-inch-play-silks, sold as a set"
   },
   {
    "url": "https://camdenrose.com/products/large-sheet-kite-paper-100-sheets-full-roll",
@@ -66714,7 +66734,8 @@
    "type": "silks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "camden-rose-cherry-wood-play-clip"
   },
   {
    "url": "https://www.kids2.com/products/18037-091-swaddleme-by-ingenuity-compression-swaddle-pod-scribble-elephant",
@@ -74690,7 +74711,8 @@
    "type": "silks",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "sarahs-silks-outer-space-seek-find"
   },
   {
    "url": "https://www.sarahssilks.com/products/wooden-moon-stacker",
@@ -136276,7 +136298,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Lorena Canals Handloom Area Rug is already listed (lorena-canals-handloom-rug-natural); another colour"
   },
   {
    "url": "https://easytot.com/products/handloom-placemats-natural-set",
@@ -136457,7 +136480,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Lorena Canals Handloom Area Rug is already listed (lorena-canals-handloom-rug-natural); another colour"
   },
   {
    "url": "https://easytot.com/products/handloom-rug-ochre",
@@ -189146,7 +189170,8 @@
    "type": "nursing-pillows",
    "source": "watchlist",
    "first_seen": "2026-11-07",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Little Mae & Co nursing pillow and lounger covers share one material set (100% cotton), already listed (little-mae-gingham-ruffle-nursing-pillow-cover, little-mae-co-anywhere-ruffle-travel-nursing-pillow-cover)"
   },
   {
    "url": "https://easytot.com/products/lavender-sleep-sack",
@@ -189173,7 +189198,8 @@
    "type": "nursing-pillows",
    "source": "watchlist",
    "first_seen": "2026-11-07",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Little Mae & Co nursing pillow and lounger covers share one material set (100% cotton), already listed (little-mae-gingham-ruffle-nursing-pillow-cover, little-mae-co-anywhere-ruffle-travel-nursing-pillow-cover)"
   },
   {
    "url": "https://easytot.com/products/lavender-ruffle-dress",
@@ -211910,7 +211936,8 @@
    "type": "nursing-pillows",
    "source": "watchlist",
    "first_seen": "2026-11-19",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Little Mae & Co nursing pillow and lounger covers share one material set (100% cotton), already listed (little-mae-gingham-ruffle-nursing-pillow-cover, little-mae-co-anywhere-ruffle-travel-nursing-pillow-cover)"
   },
   {
    "url": "https://easytot.com/products/ivory-eyelet-lace-wave-lounger-ruffle-cover",
@@ -211919,7 +211946,8 @@
    "type": "nursing-pillows",
    "source": "watchlist",
    "first_seen": "2026-11-19",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Little Mae & Co nursing pillow and lounger covers share one material set (100% cotton), already listed (little-mae-gingham-ruffle-nursing-pillow-cover, little-mae-co-anywhere-ruffle-travel-nursing-pillow-cover)"
   },
   {
    "url": "https://easytot.com/products/noahs-ark-coloring-books-with-crayons-12-pc-set",
@@ -211937,7 +211965,8 @@
    "type": "nursing-pillows",
    "source": "watchlist",
    "first_seen": "2026-11-19",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Little Mae & Co nursing pillow and lounger covers share one material set (100% cotton), already listed (little-mae-gingham-ruffle-nursing-pillow-cover, little-mae-co-anywhere-ruffle-travel-nursing-pillow-cover)"
   },
   {
    "url": "https://easytot.com/products/gingham-ivory-eyelet-lace-original-curve-lounger-ruffle-cover",
@@ -211946,7 +211975,8 @@
    "type": "nursing-pillows",
    "source": "watchlist",
    "first_seen": "2026-11-19",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Little Mae & Co nursing pillow and lounger covers share one material set (100% cotton), already listed (little-mae-gingham-ruffle-nursing-pillow-cover, little-mae-co-anywhere-ruffle-travel-nursing-pillow-cover)"
   },
   {
    "url": "https://easytot.com/products/books-1-to-8-smart-money-cards-pre-order-for-christmas-delivery",
@@ -243534,7 +243564,8 @@
    "type": "nursing-pillows",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Little Mae & Co nursing pillow and lounger covers share one material set (100% cotton), already listed (little-mae-gingham-ruffle-nursing-pillow-cover, little-mae-co-anywhere-ruffle-travel-nursing-pillow-cover)"
   },
   {
    "url": "https://easytot.com/products/gather-roll-bib",
@@ -243561,7 +243592,8 @@
    "type": "nursing-pillows",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Little Mae & Co nursing pillow and lounger covers share one material set (100% cotton), already listed (little-mae-gingham-ruffle-nursing-pillow-cover, little-mae-co-anywhere-ruffle-travel-nursing-pillow-cover)"
   },
   {
    "url": "https://easytot.com/products/extra-feeder-tops",
@@ -243579,7 +243611,8 @@
    "type": "nursing-pillows",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Little Mae & Co nursing pillow and lounger covers share one material set (100% cotton), already listed (little-mae-gingham-ruffle-nursing-pillow-cover, little-mae-co-anywhere-ruffle-travel-nursing-pillow-cover)"
   },
   {
    "url": "https://easytot.com/products/the-original-baby-food-feeder",
