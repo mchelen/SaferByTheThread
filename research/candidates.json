@@ -239085,7 +239085,8 @@
    "type": "push",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same text and materials as the Easy Grasp Penguin Push Toy (rad-easy-grasp-penguin-push-toy)"
   },
   {
    "url": "https://radchildrensfurniture.com/products/pull-toy-the-3-bears-maple-wood-made-in-the-usa",
@@ -239094,7 +239095,8 @@
    "type": "push",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same text and materials as Pull Toy - The 3 Dogs (rad-pull-toy-the-3-dogs)"
   },
   {
    "url": "https://radchildrensfurniture.com/products/easy-grasp-kangaroo-push-toy-made-in-the-usa",
@@ -239103,7 +239105,8 @@
    "type": "push",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same text and materials as the Easy Grasp Penguin Push Toy (rad-easy-grasp-penguin-push-toy)"
   },
   {
    "url": "https://radchildrensfurniture.com/products/roly-poly-elephant-push-toy-made-in-the-usa",
@@ -239112,7 +239115,8 @@
    "type": "push",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same wording and materials as the listed Roly Poly Turtle Push Toy (rad-childrens-furniture-roly-poly-turtle-push-toy)"
   },
   {
    "url": "https://radchildrensfurniture.com/products/indy-special-race-car-5-6-long-beech-wood-made-in-the-usa",
@@ -249612,7 +249616,8 @@
    "type": "protectors",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: twin size of the listed Mavy Protect+ crib mattress protector (keababies-mavy-waterproof-crib-mattress-protector)"
   },
   {
    "url": "https://keababies.com/products/2-pack-mavy-protect-waterproof-bassinet-mattress-protectors",
@@ -258210,7 +258215,8 @@
    "type": "puzzles",
    "source": "watchlist",
    "first_seen": "2026-12-21",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same materials as the listed Wee Gallery Wild Life Floor Puzzle (wee-gallery-wild-life-floor-puzzle)"
   },
   {
    "url": "https://thebabypenguin.com/products/ocean-life-floor-puzzle",
@@ -259761,7 +259767,8 @@
    "type": "sheets",
    "source": "watchlist",
    "first_seen": "2026-12-23",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: print of Nellapima crib sheets (nellapima-blue-gingham-crib-sheets)"
   },
   {
    "url": "https://easytot.com/products/nella-pima-pima-cotton-pink-bears-trellace-zipper-footie",
@@ -259779,7 +259786,8 @@
    "type": "sheets",
    "source": "watchlist",
    "first_seen": "2026-12-23",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: colour of Nellapima Blue Gingham Crib Sheets (nellapima-blue-gingham-crib-sheets)"
   },
   {
    "url": "https://easytot.com/products/nella-pima-pima-cotton-milano-towel",
@@ -259815,7 +259823,8 @@
    "type": "sheets",
    "source": "watchlist",
    "first_seen": "2026-12-23",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: print of Nellapima crib sheets (nellapima-blue-gingham-crib-sheets)"
   },
   {
    "url": "https://easytot.com/products/nella-pima-pima-cotton-blue-gingham-crib-sheets",
