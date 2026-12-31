@@ -264770,6 +264770,699 @@
    "source": "watchlist",
    "first_seen": "2026-12-30",
    "status": "new"
+  },
+  {
+   "url": "https://www.hunterboots.com/products/womens-original-tall-rain-boots-in-ivory-pink-floral-w-t1000rma-ivo02",
+   "brand": "Hunter",
+   "title": "Women's Original Tall Rain Boots",
+   "type": "rain-boots",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://www.hunterboots.com/products/womens-play-short-rain-boots-in-light-gray-w-s2120rma-lgr01",
+   "brand": "Hunter",
+   "title": "Women's PLAY™ Short Rain Boots",
+   "type": "rain-boots",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://www.hunterboots.com/products/women-s-wales-rain-booties-in-medium-blue-fhl-w-wales-mbl01",
+   "brand": "Hunter",
+   "title": "Women's Wales Rain Booties",
+   "type": "rain-boots",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://www.hunterboots.com/products/women-s-wales-rain-booties-in-light-purple-fhl-w-wales-lpu01",
+   "brand": "Hunter",
+   "title": "Women's Wales Rain Booties",
+   "type": "rain-boots",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://www.hunterboots.com/products/women-s-original-tall-rain-boots-in-light-blue-floral-print-fhl-w-t1000rma-lbl03",
+   "brand": "Hunter",
+   "title": "Women's Original Tall Rain Boots",
+   "type": "rain-boots",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://www.hunterboots.com/products/women-s-original-tall-rain-boots-in-ivory-fhl-w-t1000rma-ivo03",
+   "brand": "Hunter",
+   "title": "Women's Original Tall Rain Boots",
+   "type": "rain-boots",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://www.hunterboots.com/products/women-s-original-tall-gloss-rain-boots-in-light-purple-fhl-w-t1000rgl-lpu02",
+   "brand": "Hunter",
+   "title": "Women's Original Tall Gloss Rain Boots",
+   "type": "rain-boots",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://welovefrugi.com/products/laurie-applique-shorts",
+   "brand": "Frugi",
+   "title": "Laurie Applique Shorts",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/pepper-pointelle-pjs",
+   "brand": "Frugi",
+   "title": "Pepper Pointelle PJs",
+   "type": "pajamas",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/bryn-embroidered-shorts",
+   "brand": "Frugi",
+   "title": "Bryn Embroidered Shorts",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/rain-or-shine-printed-trousers",
+   "brand": "Frugi",
+   "title": "Rain Or Shine Printed Trousers",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/rose-pocket-cardigan",
+   "brand": "Frugi",
+   "title": "Rose Pocket Cardigan",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/casey-colour-block-fleece",
+   "brand": "Frugi",
+   "title": "Casey Colour Block Fleece",
+   "type": "blocks",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/kimberley-shirt-dress",
+   "brand": "Frugi",
+   "title": "Kimberley Shirt Dress",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/bonny-baby-cardigan",
+   "brand": "Frugi",
+   "title": "Bonny Baby Cardigan",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/little-cord-patch-trousers",
+   "brand": "Frugi",
+   "title": "Little Cord Patch Trousers",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/dougie-dungarees",
+   "brand": "Frugi",
+   "title": "Dougie Dungarees",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/dede-jumper",
+   "brand": "Frugi",
+   "title": "Dede Jumper",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/contrast-raglan-top",
+   "brand": "Frugi",
+   "title": "Contrast Raglan Top",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/carmen-applique-top",
+   "brand": "Frugi",
+   "title": "Carmen Applique Top",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/farrah-skirt-to-top",
+   "brand": "Frugi",
+   "title": "Farrah Skirt to Top",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/tessa-top",
+   "brand": "Frugi",
+   "title": "Tessa Top",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/owen-top",
+   "brand": "Frugi",
+   "title": "Owen Top",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://welovefrugi.com/products/amelia-dress",
+   "brand": "Frugi",
+   "title": "Amelia Dress",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://www.deltachildren.com/products/sierra-full-size-bedroom-set-with-bed-headboard-nightstand-and-underbed-storage",
+   "brand": "Delta Children",
+   "title": "Sierra Full Size Bedroom Set - Bed, Nightstand and Underbed Storage",
+   "type": "floor-beds",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://www.deltachildren.com/products/sierra-twin-3-piece-bedroom-furniture-set",
+   "brand": "Delta Children",
+   "title": "Sierra Twin Size Bedroom Set - Bed with Headboard, Nightstand & Underbed Storage",
+   "type": "floor-beds",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://camdenrose.com/products/childs-wooden-spoon-cherry-wood",
+   "brand": "Camden Rose",
+   "title": "Child's Wooden Spoon - Cherry Wood - 5.25\" L",
+   "type": "utensils",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://camdenrose.com/products/dollhouse-riser-with-drawer-cherry-wood-24-x-13-x-6",
+   "brand": "Camden Rose",
+   "title": "Dollhouse Riser with Drawer - Cherry Wood - 24\" x 13\" x 6\"",
+   "type": "pretend",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://camdenrose.com/products/set-of-5-seasonal-felt-mats",
+   "brand": "Camden Rose",
+   "title": "Set of 5 Seasonal Felt Mats",
+   "type": "mats",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://odinparker.com/products/jellycat-amuseables-camembert",
+   "brand": "Odin Parker",
+   "title": "Jellycat Amuseables Camembert",
+   "type": "animals",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://odinparker.com/products/jellycat-tumblie-sheep-dog",
+   "brand": "Odin Parker",
+   "title": "Jellycat Tumblie Sheep Dog",
+   "type": "animals",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://odinparker.com/products/jellycat-clyde-capybara",
+   "brand": "Odin Parker",
+   "title": "Jellycat Clyde Capybara",
+   "type": "animals",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://odinparker.com/products/jellycat-peanut-penguin",
+   "brand": "Odin Parker",
+   "title": "Jellycat Peanut Penguin",
+   "type": "animals",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://odinparker.com/products/minikane-doll-clothing-leonore-ruffled-romper-in-cotton-nordic-floral",
+   "brand": "Odin Parker",
+   "title": "Minikane 13\" Doll Clothing | Leonore Ruffled Romper in Cotton - Nordic Floral",
+   "type": "bodysuits",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://odinparker.com/products/minikane-baby-doll-with-sleeping-eyes-13-elisa-clothing-sold-separately-copy",
+   "brand": "Odin Parker",
+   "title": "Minikane Baby Doll With Sleeping Eyes (13\") - Elisa (Clothing Sold Separately)",
+   "type": "dolls",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://odinparker.com/products/minikane-vintage-baby-doll-13-lily-clothing-sold-separately",
+   "brand": "Odin Parker",
+   "title": "Minikane Vintage Baby Doll (13\") - Lily  (Clothing Sold Separately)",
+   "type": "dolls",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://odinparker.com/products/minikane-baby-doll-13-jade",
+   "brand": "Odin Parker",
+   "title": "Minikane Baby Doll (13\") - Jade (Clothing Sold Separately)",
+   "type": "dolls",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://www.mysweetmuffin.com/products/mrs-panda-lunch-box",
+   "brand": "My Sweet Muffin",
+   "title": "Petit Monkey Panda Lunch Box",
+   "type": "food-storage",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://www.mysweetmuffin.com/products/bear-triangle-melamine-tableware",
+   "brand": "My Sweet Muffin",
+   "title": "Petit Monkey Bear Triangle Melamine Tableware",
+   "type": "plates",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://www.mysweetmuffin.com/products/rabbit-drops-melamine-plate",
+   "brand": "My Sweet Muffin",
+   "title": "Petit Monkey Rabbit Drops Melamine Tableware",
+   "type": "plates",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://www.acorntoyshop.com/products/le-puzz-20-piece-mini-puzzle-howdy-pawtner",
+   "brand": "Acorn Toy Shop",
+   "title": "Le Puzz 20 Piece Mini Puzzle · Howdy Pawtner",
+   "type": "puzzles",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://www.acorntoyshop.com/products/le-puzz-20-piece-mini-puzzle-juicy",
+   "brand": "Acorn Toy Shop",
+   "title": "Le Puzz 20 Piece Mini Puzzle · Juicy",
+   "type": "puzzles",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://mytoywagon.com/products/stick-man-family-felt-set-educator",
+   "brand": "My Toy Wagon",
+   "title": "Stick Man Family Felt Set",
+   "type": "dolls",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://www.thenaturalbabyco.com/products/jellycat-bashful-black-cream-puppy-gigantic",
+   "brand": "The Natural Baby Co",
+   "title": "Jellycat Bashful Black & Cream Puppy Gigantic",
+   "type": "dolls",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://pacifierkids.com/products/little-brother-mouse-in-matchbox-bluewhite-polka-dot-pajamas",
+   "brand": "Pacifier",
+   "title": "Little Brother Mouse in Matchbox - Blue/White Polka Dot Pajamas",
+   "type": "pajamas",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/tiny-land®-sweetwood-evergreen-dollhouse-wooden-dollhouse-dolls",
+   "brand": "EasyTot",
+   "title": "® Sweetwood Evergreen Dollhouse & Wooden Dollhouse Dolls",
+   "type": "pretend",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "unavailable"
+  },
+  {
+   "url": "https://easytot.com/products/blue-character-embroidery-stripe-ruffle-pants-set",
+   "brand": "EasyTot",
+   "title": "Blue Character Embroidery Stripe Ruffle Pants Set",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/blue-character-embroidery-bow-ruffle-romper",
+   "brand": "EasyTot",
+   "title": "Blue Character Embroidery Bow Ruffle Romper",
+   "type": "bodysuits",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/blue-character-embroidery-romper-1",
+   "brand": "EasyTot",
+   "title": "Blue Character Embroidery Romper",
+   "type": "bodysuits",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/blue-character-embroidery-stripe-pants-set-1",
+   "brand": "EasyTot",
+   "title": "Blue Character Embroidery Stripe Pants Set",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/yellow-blue-character-embroidery-gingham-shorts-set",
+   "brand": "EasyTot",
+   "title": "Yellow&blue Character Embroidery Gingham Shorts Set",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/blue-gingham-character-embroidery-ruffle-dress",
+   "brand": "EasyTot",
+   "title": "Blue Gingham Character Embroidery Ruffle Dress",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/western-horse-patchwork-scalloped-hem-girls-pants-set",
+   "brand": "EasyTot",
+   "title": "Western Horse Patchwork Scalloped Hem Girls Pants Set",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/blue-gingham-character-embroidery-ruffle-shorts-set",
+   "brand": "EasyTot",
+   "title": "Blue Gingham Character Embroidery Ruffle Shorts Set",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/western-horse-patchwork-ruffle-zip-baby-footed-romper",
+   "brand": "EasyTot",
+   "title": "Western Horse Patchwork Ruffle Zip Baby Footed Romper",
+   "type": "pajamas",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/western-horse-patchwork-ruffle-bell-bottom-pants-set",
+   "brand": "EasyTot",
+   "title": "Western Horse Patchwork Ruffle Bell Bottom Pants Set",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/forest-ruffle-pants-set",
+   "brand": "EasyTot",
+   "title": "Forest Ruffle Pants Set",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/western-horse-patchwork-print-baby-boy-polo-romper",
+   "brand": "EasyTot",
+   "title": "Western Horse Patchwork Print Baby Boy Polo Romper",
+   "type": "bodysuits",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/red-monster-french-knot-romper",
+   "brand": "EasyTot",
+   "title": "Red Monster French Knot Romper",
+   "type": "bodysuits",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/baby-bowl-storage-lid-spoon-stainless-steel-silicone",
+   "brand": "EasyTot",
+   "title": "Baby Bowl + Storage Lid + Spoon | Stainless Steel & Silicone",
+   "type": "utensils",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/red-monster-french-knot-shorts-set",
+   "brand": "EasyTot",
+   "title": "Red Monster French Knot Shorts Set",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/red-blue-monster-french-knot-ruffle-shorts-set",
+   "brand": "EasyTot",
+   "title": "Red&blue Monster French Knot Ruffle Shorts Set",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/blue-character-embroidery-stripe-ruffle-dress",
+   "brand": "EasyTot",
+   "title": "Blue Character Embroidery Stripe Ruffle Dress",
+   "type": "clothes",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/tiny-land®-popjoy-play-kitchen",
+   "brand": "EasyTot",
+   "title": "® Popjoy Play Kitchen",
+   "type": "pretend",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/bamboo-zip-pajamas-forest-stripe-ribbed",
+   "brand": "EasyTot",
+   "title": "Bamboo Zip Pajamas | Forest Stripe Ribbed",
+   "type": "pajamas",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/christmas-dogs-uni-adult-long-sleeve-coat-style-and-pant-with-pockets",
+   "brand": "EasyTot",
+   "title": "Christmas Dogs Uni - Adult Long Sleeve Coat Style And Pant With Pockets",
+   "type": "pajamas",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/christmas-dogs-pink-convertible-romper",
+   "brand": "EasyTot",
+   "title": "Christmas Dogs Pink - Convertible Romper",
+   "type": "bodysuits",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/christmas-teddy-bears-uni-swaddle-blanket",
+   "brand": "EasyTot",
+   "title": "Christmas Teddy Bears Uni - Swaddle Blanket",
+   "type": "sleep-sacks",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/angeline-floral-smocked-long-sleeve-romper",
+   "brand": "EasyTot",
+   "title": "Angeline Floral - Smocked Long Sleeve Romper",
+   "type": "bodysuits",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/black-sheep-2-way-zipper-footie",
+   "brand": "EasyTot",
+   "title": "Black Sheep - 2 Way Zipper Footie",
+   "type": "pajamas",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/pepper-knee-high-cable-knit-socks",
+   "brand": "EasyTot",
+   "title": "Pepper Knee-high Cable Knit Socks",
+   "type": "accessories",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/martha-bow-front-midi-socks",
+   "brand": "EasyTot",
+   "title": "Martha Bow Front Midi Socks",
+   "type": "accessories",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/futura-rainbow",
+   "brand": "EasyTot",
+   "title": "Futura | Rainbow.",
+   "type": "stacking",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/muslin-quilt-charcoal-ff-smile-white-bolt",
+   "brand": "EasyTot",
+   "title": "Muslin Quilt | Charcoal Ff Smile & White Bolt",
+   "type": "blankets",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/muslin-quilt-black-white-checkerboard",
+   "brand": "EasyTot",
+   "title": "Muslin Quilt | Black & White Checkerboard",
+   "type": "blankets",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/the-tree-of-goodness-growing-childrens-self-belief-in-their-natural-goodness",
+   "brand": "EasyTot",
+   "title": "The Tree Of Goodness: Growing Children's Self Belief In Their Natural Goodness",
+   "type": "books",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
+  },
+  {
+   "url": "https://easytot.com/products/bamboo-zip-romper-checkered-santa",
+   "brand": "EasyTot",
+   "title": "Bamboo Zip Romper | Checkered Santa",
+   "type": "bodysuits",
+   "source": "watchlist",
+   "first_seen": "2026-12-31",
+   "status": "new"
   }
  ]
 }
