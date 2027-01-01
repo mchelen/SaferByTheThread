@@ -4491,7 +4491,8 @@
    "type": "toddler-beds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same material set as the listed Babyletto Liberty crib (solid New Zealand pine, GREENGUARD Gold)"
   },
   {
    "url": "https://www.avocadogreenmattress.com/products/babyletto-mini-crib-sheet-in-gots-certified-organic-muslin-cotton",
@@ -4509,7 +4510,8 @@
    "type": "toddler-beds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "babyletto-gelato-4-in-1-crib"
   },
   {
    "url": "https://www.avocadogreenmattress.com/products/babyletto-crib-sheet-in-gots-certified-organic-muslin-cotton",
@@ -33615,7 +33617,8 @@
    "type": "ice-trays",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Adult barware: page describes cocktail and New Year’s Eve toasts"
   },
   {
    "url": "https://www.tovolo.com/products/diamond-ice-mold",
@@ -33734,7 +33737,8 @@
    "type": "ice-trays",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Adult barware: 2 qt sphere molds for bourbon, rye and punch bowls"
   },
   {
    "url": "https://www.tovolo.com/products/double-rocks-ice-molds",
@@ -33859,7 +33863,8 @@
    "type": "pop-molds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "listed",
+   "listing": "tovolo-gem-pop-molds"
   },
   {
    "url": "https://www.tovolo.com/products/pop-molds-copy-2",
@@ -136664,7 +136669,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same material set as the listed Lorena Canals Wool Area Rug Bliss (WOOLABLE wool, cotton tote, underlay)"
   },
   {
    "url": "https://easytot.com/products/woodland-camping-play-mat-toys",
@@ -138011,7 +138017,8 @@
    "type": "floor-beds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same material set as the listed Bush Acres Avi floor bed (Baltic birch plywood, veneer core)"
   },
   {
    "url": "https://easytot.com/products/womens-bamboo-sleeping-dress-christmas-plaid",
@@ -139761,7 +139768,8 @@
    "type": "floor-beds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same material set as the listed Bush Acres Avi floor bed (Baltic birch plywood, veneer core)"
   },
   {
    "url": "https://easytot.com/products/christmas-plaid-dress-shirt",
@@ -197037,7 +197045,8 @@
    "type": "instruments",
    "source": "watchlist",
    "first_seen": "2026-11-11",
-   "status": "new"
+   "status": "listed",
+   "listing": "le-toy-van-wooden-guitar"
   },
   {
    "url": "https://odinparker.com/products/paddington™-figure",
@@ -198176,7 +198185,8 @@
    "type": "instruments",
    "source": "watchlist",
    "first_seen": "2026-11-13",
-   "status": "new"
+   "status": "listed",
+   "listing": "konges-sloejd-music-set-elephant"
   },
   {
    "url": "https://odinparker.com/products/cuddly-animal-goose-xl-white",
@@ -199708,7 +199718,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-11-13",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same material set as the listed Sage & Wild Playfield rug (100% GOTS organic cotton flatweave)"
   },
   {
    "url": "https://easytot.com/products/horse-girl-pink-striped-t-shirt-and-shorts-set",
@@ -241371,7 +241382,8 @@
    "type": "instruments",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "listed",
+   "listing": "djeco-animambo-metallophone"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/djeco-planes-origami-paper-craft-kit",
@@ -253966,7 +253978,8 @@
    "type": "towels",
    "source": "watchlist",
    "first_seen": "2026-12-17",
-   "status": "new"
+   "status": "listed",
+   "listing": "nellapima-blue-toile-hooded-towel"
   },
   {
    "url": "https://easytot.com/products/nella-pima-pima-cotton-blue-toile-blanket",
@@ -254210,7 +254223,8 @@
    "type": "puzzles",
    "source": "watchlist",
    "first_seen": "2026-12-18",
-   "status": "new"
+   "status": "listed",
+   "listing": "acorn-toy-shop-puzzle-ball-tan-stars"
   },
   {
    "url": "https://www.acorntoyshop.com/products/puzzle-ball-clutching-toy-red-ducks",
@@ -258044,7 +258058,8 @@
    "type": "food-storage",
    "source": "watchlist",
    "first_seen": "2026-12-21",
-   "status": "new"
+   "status": "listed",
+   "listing": "petit-monkey-drinking-bottle-hedgehog"
   },
   {
    "url": "https://www.mysweetmuffin.com/products/celebrate-guest-book",
@@ -258206,7 +258221,8 @@
    "type": "puzzles",
    "source": "watchlist",
    "first_seen": "2026-12-21",
-   "status": "new"
+   "status": "listed",
+   "listing": "wee-gallery-beginner-puzzles-pets"
   },
   {
    "url": "https://thebabypenguin.com/products/night-life-floor-puzzle",
@@ -258243,7 +258259,8 @@
    "type": "blocks",
    "source": "watchlist",
    "first_seen": "2026-12-21",
-   "status": "new"
+   "status": "listed",
+   "listing": "wee-gallery-nesting-blocks-woodland-numbers"
   },
   {
    "url": "https://thebabypenguin.com/products/taggy-ball-with-rattle-jungle-leaves",
@@ -260771,7 +260788,8 @@
    "type": "carriers",
    "source": "watchlist",
    "first_seen": "2026-12-25",
-   "status": "new"
+   "status": "listed",
+   "listing": "wewildy-joey-wrap"
   },
   {
    "url": "https://easytot.com/products/donut-love-ruffle-convertible-romper",
@@ -261204,7 +261222,8 @@
    "type": "pajamas",
    "source": "watchlist",
    "first_seen": "2026-12-25",
-   "status": "new"
+   "status": "listed",
+   "listing": "little-joy-co-puppy-love-bamboo-zippy-pajamas"
   },
   {
    "url": "https://easytot.com/products/sale-adult-rainbow-eyes-t-shirt",
@@ -262950,7 +262969,8 @@
    "type": "pajamas",
    "source": "watchlist",
    "first_seen": "2026-12-26",
-   "status": "new"
+   "status": "listed",
+   "listing": "monkeeroos-short-stack-toddler-pjs"
   },
   {
    "url": "https://easytot.com/products/blue-rabbit-embroidery-plaid-baby-collar-dress",
@@ -263229,7 +263249,8 @@
    "type": "stacking",
    "source": "watchlist",
    "first_seen": "2026-12-29",
-   "status": "new"
+   "status": "listed",
+   "listing": "grimms-wooden-rainbow"
   },
   {
    "url": "https://odinparker.com/products/grimms-fabuto-stacker",
@@ -263274,7 +263295,8 @@
    "type": "stacking",
    "source": "watchlist",
    "first_seen": "2026-12-29",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same material line as the Grimm’s Wooden Rainbow listed the same day (lime wood, water-based colour stain); sold out"
   },
   {
    "url": "https://odinparker.com/products/grimms-pastel-sorting-helper-for-building-rings",
@@ -263373,7 +263395,8 @@
    "type": "stacking",
    "source": "watchlist",
    "first_seen": "2026-12-29",
-   "status": "new"
+   "status": "listed",
+   "listing": "maison-rue-lucid-rainbow"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/jellycat-clyde-capybara",
