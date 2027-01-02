@@ -1,6 +1,6 @@
 {
  "schema": 4,
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "ask": [
   "Thread on any sewn item (cotton or polyester).",
   "Wheels and axles on push toys and cars.",
@@ -89803,6 +89803,914 @@
    ],
    "img": "wewildy-joey-wrap",
    "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/WrapsOutOfPackageAlt2-0225_Pixelz.jpg?v=1797972174"
+  },
+  {
+   "id": "anelia-co-christmas-cake-teether",
+   "type": "teethers",
+   "brand": "Anelia Co.",
+   "line": "Christmas Cake Teether",
+   "uses": [
+    "Silicone"
+   ],
+   "free": [
+    "BPA",
+    "Phthalates",
+    "PVC",
+    "BPS",
+    "Latex"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Pigments",
+    "Test of the finished teether to LFGB or the French Arrêté"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Test of the finished teether to LFGB or the French Arrêté"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Made from high quality silicone BPA, Phthalate, PVC, BPS, and latex free",
+   "note": "Cake-shaped teether with a textured back (stars, hearts, ridges) and a hole for a pacifier clip. Sold by EasyTot.",
+   "products": [
+    {
+     "name": "Christmas Cake Teether",
+     "url": "https://easytot.com/products/christmas-cake-teether",
+     "store": "EasyTot",
+     "price": "$12.99",
+     "ships_from": null,
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2027-01-02",
+   "photos": [
+    {
+     "key": "anelia-co-christmas-cake-teether",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/IMG_3537.jpg?v=1796346704"
+    },
+    {
+     "key": "anelia-co-christmas-cake-teether_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/IMG_3538.jpg?v=1796346704"
+    }
+   ],
+   "img": "anelia-co-christmas-cake-teether",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/IMG_3537.jpg?v=1796346704"
+  },
+  {
+   "id": "birdie-bean-bamboo-crib-sheet",
+   "type": "sheets",
+   "brand": "Birdie Bean",
+   "line": "Bamboo Crib Sheet (Pink Tree Camo)",
+   "uses": [
+    "Viscose from bamboo (95%)"
+   ],
+   "free": [],
+   "outside": [
+    "Spandex (5%)"
+   ],
+   "unconfirmed": [
+    "Dyes in the print",
+    "Elastic"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes in the print"
+    ],
+    "parts": [
+     "Elastic"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "95% Viscose from bamboo 5% Spandex for a snug fit",
+   "note": "Fitted crib sheet for standard crib mattresses, comes with a drawstring pouch. Sold by EasyTot.",
+   "products": [
+    {
+     "name": "Pink Tree Camo Crib Sheet",
+     "url": "https://easytot.com/products/pink-tree-camo-crib-sheet",
+     "store": "EasyTot",
+     "price": "$40.00",
+     "ships_from": null,
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2027-01-02",
+   "photos": [
+    {
+     "key": "birdie-bean-bamboo-crib-sheet",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/327_67b38bb7-b178-4640-92bb-4f29f714d219.jpg?v=1797983510"
+    },
+    {
+     "key": "birdie-bean-bamboo-crib-sheet_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/333_bce2be96-4291-4ced-98ff-679b7d173132.jpg?v=1797983506"
+    },
+    {
+     "key": "birdie-bean-bamboo-crib-sheet_3",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/329_396dc27a-0248-4967-9410-a9bc02099bc0.jpg?v=1797983506"
+    },
+    {
+     "key": "birdie-bean-bamboo-crib-sheet_4",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/335_b6e0bef6-4880-4fd9-a5ba-ef205322153f.jpg?v=1797983509"
+    },
+    {
+     "key": "birdie-bean-bamboo-crib-sheet_5",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/328_622192ad-91af-46fd-88b0-e56140f409f1.jpg?v=1797983507"
+    },
+    {
+     "key": "birdie-bean-bamboo-crib-sheet_6",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/334_23a361ca-7ac5-41ed-92a6-28eea841cadf.jpg?v=1797983510"
+    }
+   ],
+   "img": "birdie-bean-bamboo-crib-sheet",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/327_67b38bb7-b178-4640-92bb-4f29f714d219.jpg?v=1797983510"
+  },
+  {
+   "id": "camden-rose-glass-painting-jars",
+   "type": "art",
+   "brand": "Camden Rose",
+   "line": "Glass Jars for Painting (2 oz and 8 oz)",
+   "uses": [
+    "Glass jars, metal lid on the 8 oz jar"
+   ],
+   "free": [],
+   "outside": [
+    "Plastic, part not named"
+   ],
+   "unconfirmed": [
+    "Which part is plastic",
+    "Lid of the 2 oz jars"
+   ],
+   "facts": {
+    "main": "yes",
+    "accessory": "unknown"
+   },
+   "unstated": {
+    "accessory": [
+     "Which part is plastic"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 36,
+    "text": "Ages 3 and up"
+   },
+   "quote": "Materials: Glass, metal and plastic",
+   "note": "Flat-bottomed water and paint jars for watercolour painting, sold individually; 2 oz jars with lids, 8 oz jar with metal lid. Made in India.",
+   "products": [
+    {
+     "name": "Glass Jars for Painting - Select Individually",
+     "url": "https://camdenrose.com/products/glass-jars-for-painting-select-individually",
+     "store": "Camden Rose",
+     "price": "$1.90",
+     "ships_from": null
+    }
+   ],
+   "read": "2027-01-02",
+   "photos": [
+    {
+     "key": "camden-rose-glass-painting-jars",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/5615-all-3691.jpg?v=1774037469"
+    },
+    {
+     "key": "camden-rose-glass-painting-jars_2",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/5615-MetalLid-3689.jpg?v=1774037469"
+    },
+    {
+     "key": "camden-rose-glass-painting-jars_3",
+     "src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/5616-MetalLid-3688.jpg?v=1774037469"
+    }
+   ],
+   "img": "camden-rose-glass-painting-jars",
+   "img_src": "https://cdn.shopify.com/s/files/1/0658/7164/2856/files/5615-all-3691.jpg?v=1774037469"
+  },
+  {
+   "id": "djeco-animambo-synthesizer",
+   "type": "instruments",
+   "brand": "Djeco",
+   "line": "Animambo Synthesizer (battery keyboard)",
+   "uses": [
+    "Wood synthesizer body and stand"
+   ],
+   "free": [],
+   "outside": [
+    "Plastic case and keyboard"
+   ],
+   "unconfirmed": [
+    "Kind of wood",
+    "Electronics and speaker",
+    "Paint on the artwork"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown",
+    "wood": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Paint on the artwork"
+    ],
+    "wood": [
+     "Kind of wood"
+    ]
+   },
+   "standards": [
+    "fsc"
+   ],
+   "contains": [],
+   "age": {
+    "min_months": 36,
+    "text": "Ages 3 years +"
+   },
+   "quote": "1 synthesizer (wood), case and keyboard (plastic), 1 score (card), and 1 little stand (wood)",
+   "note": "Battery-operated keyboard (4 AA, not included) that plays 4 songs or single colour-coded notes, with a card score and stand; 14.3 x 7.4 x 1.9 in. Designed in France. Sold out when read.",
+   "products": [
+    {
+     "name": "Djeco Animambo Synthesizer Musical Instrument",
+     "url": "https://www.thenaturalbabyco.com/products/djeco-animambo-synthesizer-musical-instrument",
+     "store": "The Natural Baby Co",
+     "price": "$83.90 (sold out when read)",
+     "ships_from": null
+    }
+   ],
+   "read": "2027-01-02",
+   "photos": [
+    {
+     "key": "djeco-animambo-synthesizer",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/ani.png?v=1699992451"
+    },
+    {
+     "key": "djeco-animambo-synthesizer_2",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/ani5.png?v=1699992452"
+    },
+    {
+     "key": "djeco-animambo-synthesizer_3",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/ani4.png?v=1699992452"
+    },
+    {
+     "key": "djeco-animambo-synthesizer_4",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/ani3.png?v=1699992454"
+    },
+    {
+     "key": "djeco-animambo-synthesizer_5",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/ani2.png?v=1699992451"
+    }
+   ],
+   "img": "djeco-animambo-synthesizer",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/files/ani.png?v=1699992451"
+  },
+  {
+   "id": "ezpz-tummy-time-teether-ball",
+   "type": "teethers",
+   "brand": "ezpz",
+   "line": "Tummy Time Teether Ball",
+   "uses": [],
+   "free": [
+    "No plastic (“Made without plastic”)"
+   ],
+   "outside": [],
+   "unconfirmed": [
+    "Material of the ball"
+   ],
+   "facts": {
+    "main": "unknown"
+   },
+   "unstated": {
+    "main": [
+     "Material of the ball"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Made without plastic",
+   "note": "Teether, sensory toy and activity ball in one, designed by a pediatric speech-language pathologist. Sold by EasyTot.",
+   "products": [
+    {
+     "name": "Tummy Time Teether Ball",
+     "url": "https://easytot.com/products/tummy-time-teether-ball",
+     "store": "EasyTot",
+     "price": "$12.99",
+     "ships_from": null,
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2027-01-02",
+   "photos": [
+    {
+     "key": "ezpz-tummy-time-teether-ball",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/ezpz-TummyTimeBall-coral.jpg?v=1797534574"
+    },
+    {
+     "key": "ezpz-tummy-time-teether-ball_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/ezpz-TummyTimeBall-coral-front.jpg?v=1797534574"
+    },
+    {
+     "key": "ezpz-tummy-time-teether-ball_3",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/ezpz-TummyTimeBall-Packaging-coral-front.jpg?v=1797534574"
+    },
+    {
+     "key": "ezpz-tummy-time-teether-ball_4",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/TTTB---Coral---Alt-2.jpg?v=1797534574"
+    },
+    {
+     "key": "ezpz-tummy-time-teether-ball_5",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/TTTeetherBall-MultipleColors-Lifestyle-2.jpg?v=1797534574"
+    },
+    {
+     "key": "ezpz-tummy-time-teether-ball_6",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/TTTeetherBall-Blush-Lifestyle-1.jpg?v=1797534574"
+    },
+    {
+     "key": "ezpz-tummy-time-teether-ball_7",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/TTTeetherBall-Indigo-Lifestyle-10.jpg?v=1797534574"
+    },
+    {
+     "key": "ezpz-tummy-time-teether-ball_8",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/TTTeetherBall-MultipleColors-Lifestyle-3.jpg?v=1797534574"
+    },
+    {
+     "key": "ezpz-tummy-time-teether-ball_9",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/TTTeetherBall-Blush-Lifestyle-7.jpg?v=1797534574"
+    },
+    {
+     "key": "ezpz-tummy-time-teether-ball_10",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/TTTeetherBall-MultipleColors-Lifestyle-5.jpg?v=1797534574"
+    }
+   ],
+   "img": "ezpz-tummy-time-teether-ball",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/ezpz-TummyTimeBall-coral.jpg?v=1797534574"
+  },
+  {
+   "id": "forever-french-baby-muslin-quilt",
+   "type": "blankets",
+   "brand": "forever french baby",
+   "line": "Muslin Quilt, Black and White Checkerboard",
+   "uses": [
+    "Cotton muslin (100%), six layers"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Dyes in the checkerboard print",
+    "Thread"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes in the checkerboard print"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Crafted from six layers of 100% muslin cotton",
+   "note": "Reversible quilt, checkerboard on one side and plain white on the other; 47 x 47 in. Sold by EasyTot.",
+   "products": [
+    {
+     "name": "Muslin Quilt | Black & White Checkerboard",
+     "url": "https://easytot.com/products/muslin-quilt-black-white-checkerboard",
+     "store": "EasyTot",
+     "price": "$56.00",
+     "ships_from": null,
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2027-01-02",
+   "photos": [
+    {
+     "key": "forever-french-baby-muslin-quilt",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/image_5cdb04cb-d844-4856-ae8f-770acd5a258a.jpg?v=1763439718"
+    },
+    {
+     "key": "forever-french-baby-muslin-quilt_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/image_f8cc0edc-6ebd-4b7d-ab53-0251ecf35d70.jpg?v=1763439719"
+    }
+   ],
+   "img": "forever-french-baby-muslin-quilt",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/image_5cdb04cb-d844-4856-ae8f-770acd5a258a.jpg?v=1763439718"
+  },
+  {
+   "id": "glo-pals-light-up-cubes",
+   "type": "bath",
+   "brand": "Glo Pals",
+   "line": "Light-Up Cubes 4 Pack (Blue Blair)",
+   "uses": [],
+   "free": [],
+   "outside": [
+    "Recycled plastic (100%)"
+   ],
+   "unconfirmed": [
+    "Light and battery inside each cube"
+   ],
+   "facts": {
+    "main": "no"
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 36,
+    "text": "AGES: 3 years old +"
+   },
+   "quote": "Now made with 100% recycled plastic!",
+   "note": "Four water-activated light-up bath cubes; each lasts about 4 weeks by the page’s count. Made in China. Sold out when read.",
+   "products": [
+    {
+     "name": "Glo Pals 4 Pack - Blue Blair",
+     "url": "https://www.thenaturalbabyco.com/products/glo-pals-4-pack-blue-blair",
+     "store": "The Natural Baby Co",
+     "price": "$12.00 (sold out when read)",
+     "ships_from": null
+    }
+   ],
+   "read": "2027-01-02",
+   "photos": [
+    {
+     "key": "glo-pals-light-up-cubes",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/blair4_afb4d5ec-f215-4be6-8a26-5aec17e00e89.png?v=1696958770"
+    },
+    {
+     "key": "glo-pals-light-up-cubes_2",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/blair3_27f768c7-5c6c-4071-943a-e1bc5794ee4a.png?v=1696958771"
+    },
+    {
+     "key": "glo-pals-light-up-cubes_3",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/blair2_7f33de42-3707-4477-8e50-43b87113e3f0.png?v=1696958771"
+    },
+    {
+     "key": "glo-pals-light-up-cubes_4",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/blair5_6352d57c-20dc-4f20-b23e-9b761d9ca20b.png?v=1696958771"
+    },
+    {
+     "key": "glo-pals-light-up-cubes_5",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/blair6.png?v=1696958771"
+    },
+    {
+     "key": "glo-pals-light-up-cubes_6",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/files/blair7.png?v=1696958772"
+    },
+    {
+     "key": "glo-pals-light-up-cubes_7",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/products/IMG_6477_3e8b3656-ab35-4aac-90f7-449dd510b805.jpg?v=1696903590"
+    },
+    {
+     "key": "glo-pals-light-up-cubes_8",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/products/IMG_6583_ed8970bb-1f5b-41d2-b61b-d6c49eabf2aa.jpg?v=1696903590"
+    },
+    {
+     "key": "glo-pals-light-up-cubes_9",
+     "src": "https://cdn.shopify.com/s/files/1/2386/1081/products/IMG_1176_ddbfd1e2-eb2b-4302-859e-6fe9c35ed8ed.jpg?v=1696903590"
+    }
+   ],
+   "img": "glo-pals-light-up-cubes",
+   "img_src": "https://cdn.shopify.com/s/files/1/2386/1081/files/blair4_afb4d5ec-f215-4be6-8a26-5aec17e00e89.png?v=1696958770"
+  },
+  {
+   "id": "kinder-cloth-essential-pocket-diaper",
+   "type": "diapers",
+   "brand": "Kinder Cloth Diaper Co.",
+   "line": "Essential Pocket Diaper, One Size (Floral Buzz)",
+   "uses": [],
+   "free": [],
+   "outside": [
+    "Polyester outer shell (100%)",
+    "Thermoplastic polyurethane water-resistant lining",
+    "Polyester athletic wicking jersey mesh inner layer (100%)"
+   ],
+   "unconfirmed": [
+    "Snaps",
+    "Elastic"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Snaps",
+     "Elastic"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Outer shell 100% polyester with thermoplastic polyurethane water-resistant lining",
+   "note": "One-size pocket diaper with hip and crossover snaps, from about 7 lb to potty training; inserts sold separately. Final sale. Sold by EasyTot.",
+   "products": [
+    {
+     "name": "Floral Buzz - Essential Pocket Diaper - Animals - One Size",
+     "url": "https://easytot.com/products/floral-buzz-essential-pocket-diaper-animals-one-size",
+     "store": "EasyTot",
+     "price": "$15.00",
+     "ships_from": null,
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2027-01-02",
+   "photos": [
+    {
+     "key": "kinder-cloth-essential-pocket-diaper",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/floral-buzz-essential-pocket-diaper-animals-one-size-best-cloth-diaper-kinder-cloth-diaper-co-6687991.jpg?v=1796669458"
+    },
+    {
+     "key": "kinder-cloth-essential-pocket-diaper_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/floral-buzz-essential-pocket-diaper-animals-one-size-best-cloth-diaper-kinder-cloth-diaper-co-1996405_b7d01b68-9408-4706-965a-6a84efc5482d.jpg?v=1796669458"
+    },
+    {
+     "key": "kinder-cloth-essential-pocket-diaper_3",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/dandelion-solid-color-essentials-pocket-cloth-diaper-with-athletic-wicking-jersey-grows-with-your-baby-best-cloth-diaper-kinder-cloth-diaper-co-9770337.jpg?v=1796669458"
+    },
+    {
+     "key": "kinder-cloth-essential-pocket-diaper_4",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/interior_features_f011afe2-5960-484d-8de5-4f659dbe671d.jpg?v=1796669462"
+    }
+   ],
+   "img": "kinder-cloth-essential-pocket-diaper",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/floral-buzz-essential-pocket-diaper-animals-one-size-best-cloth-diaper-kinder-cloth-diaper-co-6687991.jpg?v=1796669458"
+  },
+  {
+   "id": "kinder-cloth-heavy-bookfold-insert",
+   "type": "diapers",
+   "brand": "Kinder Cloth Diaper Co.",
+   "line": "Heavy Bookfold Essential Cloth Diaper Insert, bamboo viscose and cotton",
+   "uses": [
+    "Viscose from bamboo (70%) and cotton (30%), three layers"
+   ],
+   "free": [],
+   "outside": [
+    "Polyester athletic wicking jersey layer (100%)"
+   ],
+   "unconfirmed": [
+    "Thread"
+   ],
+   "facts": {
+    "main": "no"
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Three layers of 70% viscose from bamboo and 30% cotton for absorbency One layer of 100% polyester athletic wicking jersey (AWJ) for moisture control",
+   "note": "Folded (not sewn) insert, about 13 x 5.5 in folded; one bamboo-cotton side and one wicking polyester side. Final sale. Sold by EasyTot.",
+   "products": [
+    {
+     "name": "Heavy - Bookfold - Essential Cloth Diaper Insert - Bamboo Viscose Cotton",
+     "url": "https://easytot.com/products/heavy-bookfold-essential-cloth-diaper-insert-bamboo-viscose-cotton",
+     "store": "EasyTot",
+     "price": "$8.00",
+     "ships_from": null,
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2027-01-02",
+   "photos": [
+    {
+     "key": "kinder-cloth-heavy-bookfold-insert",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/single-bamboo-cotton-bookfold-cloth-diaper-insert-with-athletic-wicking-jersey-best-cloth-diaper-kinder-cloth-diaper-co-748244.jpg?v=1796669458"
+    },
+    {
+     "key": "kinder-cloth-heavy-bookfold-insert_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/single-bamboo-cotton-bookfold-cloth-diaper-insert-with-athletic-wicking-jersey-best-cloth-diaper-kinder-cloth-diaper-co-602580.jpg?v=1796669458"
+    },
+    {
+     "key": "kinder-cloth-heavy-bookfold-insert_3",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/single-bamboo-cotton-bookfold-cloth-diaper-insert-with-athletic-wicking-jersey-best-cloth-diaper-kinder-cloth-diaper-co-741680.jpg?v=1796669458"
+    }
+   ],
+   "img": "kinder-cloth-heavy-bookfold-insert",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/single-bamboo-cotton-bookfold-cloth-diaper-insert-with-athletic-wicking-jersey-best-cloth-diaper-kinder-cloth-diaper-co-748244.jpg?v=1796669458"
+  },
+  {
+   "id": "lindquist-lane-bunny-carrot-eco-cutter-set",
+   "type": "art",
+   "brand": "Lindquist Lane",
+   "line": "Mini Bunny + Carrot Eco Cutter Set (play dough or cookie dough)",
+   "uses": [],
+   "free": [],
+   "outside": [
+    "Recycled sawdust and plant-based PLA"
+   ],
+   "unconfirmed": [],
+   "facts": {
+    "main": "no"
+   },
+   "standards": [],
+   "contains": [],
+   "age": {
+    "min_months": 36,
+    "text": "Ages 3 and up"
+   },
+   "quote": "Made From Recycled Sawdust And Plant-Based PLA",
+   "note": "Two-piece bunny and carrot cutter set for play dough or cookie dough. The page says the material wears faster than traditional plastic. Made in Australia. Sold by EasyTot.",
+   "products": [
+    {
+     "name": "Mini Bunny + Carrot Eco Cutter Play Doh Or Cookie Dough Cutter Set",
+     "url": "https://easytot.com/products/mini-bunny-carrot-eco-cutter™-play-doh-or-cookie-dough-cutter-set",
+     "store": "EasyTot",
+     "price": "$5.00",
+     "ships_from": null,
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2027-01-02",
+   "photos": [
+    {
+     "key": "lindquist-lane-bunny-carrot-eco-cutter-set",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/991d4f619e80c4dc0f326c4578f6b62274faf9efeb5de2df6ce8751fbae880ec.jpg?v=1797628116"
+    },
+    {
+     "key": "lindquist-lane-bunny-carrot-eco-cutter-set_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/387adeaf0e7c048c910f7ba93a4787f0f23cf74347ff13126e59699e2ac870b6.jpg?v=1797628116"
+    }
+   ],
+   "img": "lindquist-lane-bunny-carrot-eco-cutter-set",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/991d4f619e80c4dc0f326c4578f6b62274faf9efeb5de2df6ce8751fbae880ec.jpg?v=1797628116"
+  },
+  {
+   "id": "maison-pimpim-vichy-fisherman-coat",
+   "type": "clothes",
+   "brand": "Maison Pimpim",
+   "line": "The Vichy Fisherman Coat",
+   "uses": [
+    "Cotton collar lining (100%)"
+   ],
+   "free": [],
+   "outside": [
+    "Shell of 63% polyester and 37% cotton"
+   ],
+   "unconfirmed": [
+    "Snap hardware",
+    "Dyes"
+   ],
+   "facts": {
+    "main": "no",
+    "parts": "unknown",
+    "color": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Snap hardware"
+    ],
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Shell composed of 63% polyester and 37% cotton Collar lining made from 100% cotton",
+   "note": "Yellow coat styled after fishermen’s oilskins, with an oversized sailor collar lined in gingham and snap closures; sizes 1Y to 6Y. Made in Portugal. Sold by EasyTot.",
+   "products": [
+    {
+     "name": "The Vichy Fisherman Coat",
+     "url": "https://easytot.com/products/the-vichy-fisherman-coat",
+     "store": "EasyTot",
+     "price": "$165.00",
+     "ships_from": null,
+     "shipping": "Shipping calculated at checkout"
+    }
+   ],
+   "read": "2027-01-02",
+   "photos": [
+    {
+     "key": "maison-pimpim-vichy-fisherman-coat",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/TVFR_MP_new-product-cards_vertical.jpg?v=1796235839"
+    },
+    {
+     "key": "maison-pimpim-vichy-fisherman-coat_2",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/backTVFR_MP_new-product-cards_vertical.jpg?v=1796235839"
+    },
+    {
+     "key": "maison-pimpim-vichy-fisherman-coat_3",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/125993040035.jpg?v=1796235839"
+    },
+    {
+     "key": "maison-pimpim-vichy-fisherman-coat_4",
+     "src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/125993010003.jpg?v=1796235841"
+    }
+   ],
+   "img": "maison-pimpim-vichy-fisherman-coat",
+   "img_src": "https://cdn.shopify.com/s/files/1/0556/0519/8922/files/TVFR_MP_new-product-cards_vertical.jpg?v=1796235839"
+  },
+  {
+   "id": "romina-karisma-double-dresser",
+   "type": "furniture",
+   "brand": "Romina",
+   "line": "Karisma Double Dresser",
+   "uses": [
+    "100% solid hardwood, tree-sap based glues"
+   ],
+   "free": [
+    "No formaldehyde and VOC emissions"
+   ],
+   "outside": [
+    "Water-based finishes, type not named"
+   ],
+   "unconfirmed": [
+    "Kind of hardwood",
+    "Drawer glides",
+    "Metal of the optional bronze, pewter, gold or black handles"
+   ],
+   "facts": {
+    "main": "yes",
+    "wood": "yes",
+    "color": "no",
+    "parts": "unknown"
+   },
+   "unstated": {
+    "parts": [
+     "Drawer glides"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "Made in Europe 100% Solid hardwood Organic tree-sap based glues",
+   "note": "Wide six-drawer dresser with dovetailed drawer boxes, over 10 finishes and several handle choices (wooden diamond handles standard). Stated: Greenguard Gold certified; made in Europe. Sold by Enlightened Baby.",
+   "products": [
+    {
+     "name": "Romina Karisma Double Dresser",
+     "url": "https://enlightenedbaby.com/products/romina-karisma-double-dresser",
+     "store": "Enlightened Baby",
+     "price": "$2,365.00 to $2,695.00 depending on finish and handles",
+     "ships_from": null
+    }
+   ],
+   "read": "2027-01-02",
+   "photos": [
+    {
+     "key": "romina-karisma-double-dresser",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/5000_AlberoPuro_H1_06.jpg?v=1785598970"
+    },
+    {
+     "key": "romina-karisma-double-dresser_2",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/5000_Harvest_A206.jpg?v=1785598970"
+    },
+    {
+     "key": "romina-karisma-double-dresser_3",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/Karisma_Double_Dresser-4_54fad76b-6aa6-457c-9257-3ce4cab5913d.jpg?v=1785598970"
+    },
+    {
+     "key": "romina-karisma-double-dresser_4",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/Sandstone_organic_nursery_furniture_finish_499a0c61-0d65-43bf-a4a3-be5f8bc9c093.webp?v=1785598970"
+    },
+    {
+     "key": "romina-karisma-double-dresser_5",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/Rosemary_organic_water_based_nursery_furniture_finish_87a1c9d3-49c2-4ee3-8d6c-37129dbf3c69.webp?v=1785598970"
+    },
+    {
+     "key": "romina-karisma-double-dresser_6",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/Organic_nursery_furniture_finish__Washed_White_139c3926-3e52-4bfc-a110-b54074624852.jpg?v=1785598970"
+    }
+   ],
+   "img": "romina-karisma-double-dresser",
+   "img_src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/5000_AlberoPuro_H1_06.jpg?v=1785598970"
+  },
+  {
+   "id": "simply-sori-cloud-cushion-covers",
+   "type": "pillows",
+   "brand": "Simply Sori",
+   "line": "Cloud Cushion Covers (Twin, Full or Queen set)",
+   "uses": [
+    "Cotton (100%), diamond-quilted"
+   ],
+   "free": [],
+   "outside": [
+    "Polyester fill"
+   ],
+   "unconfirmed": [
+    "Dyes",
+    "Closures"
+   ],
+   "facts": {
+    "main": "no",
+    "color": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Dyes"
+    ]
+   },
+   "standards": [
+    "oeko-tex"
+   ],
+   "contains": [],
+   "quote": "Materials 100% Cotton Polyester Fill",
+   "note": "Set of quilted cushion covers that turn bed pillows into a backrest along the side rails of a Simply Sori bed; pillows sold separately. The page says the covers are not intended for infant use and to wait until 3 years old or older. Sold out when read.",
+   "products": [
+    {
+     "name": "Cloud Cushion Covers",
+     "url": "https://www.simplysori.com/products/cloud-cushion-covers",
+     "store": "Simply Sori",
+     "price": "$305.00 (Twin set; Full $345, Queen $385; sold out when read)",
+     "ships_from": null
+    }
+   ],
+   "read": "2027-01-02",
+   "photos": [
+    {
+     "key": "simply-sori-cloud-cushion-covers",
+     "src": "https://cdn.shopify.com/s/files/1/0648/2483/6323/files/simply-sori-410_693a56a2-2fd3-4722-b99f-816c19c23cac.png?v=1794463916"
+    },
+    {
+     "key": "simply-sori-cloud-cushion-covers_2",
+     "src": "https://cdn.shopify.com/s/files/1/0648/2483/6323/files/simply-sori-327_copy.jpg?v=1794347267"
+    },
+    {
+     "key": "simply-sori-cloud-cushion-covers_3",
+     "src": "https://cdn.shopify.com/s/files/1/0648/2483/6323/files/simply-sori-102_640c6307-c71c-409a-aac7-6835bc61fc92.jpg?v=1794369801"
+    },
+    {
+     "key": "simply-sori-cloud-cushion-covers_4",
+     "src": "https://cdn.shopify.com/s/files/1/0648/2483/6323/files/Sage_Green_Nails_on_Quilted_Zipper.png?v=1794499302"
+    },
+    {
+     "key": "simply-sori-cloud-cushion-covers_5",
+     "src": "https://cdn.shopify.com/s/files/1/0648/2483/6323/files/simply-sori-294_copy_cfe24ece-c524-4cf7-90ff-e3eac952cdac.jpg?v=1794369853"
+    },
+    {
+     "key": "simply-sori-cloud-cushion-covers_6",
+     "src": "https://cdn.shopify.com/s/files/1/0648/2483/6323/files/simply-sori-202_7741df65-cf12-499c-b684-73fb3212cc60.jpg?v=1794369801"
+    },
+    {
+     "key": "simply-sori-cloud-cushion-covers_7",
+     "src": "https://cdn.shopify.com/s/files/1/0648/2483/6323/files/simply-sori-112_28e560a5-c67c-41bc-b3a1-d7ce7a5b7006.jpg?v=1794369801"
+    },
+    {
+     "key": "simply-sori-cloud-cushion-covers_8",
+     "src": "https://cdn.shopify.com/s/files/1/0648/2483/6323/files/simply-sori-403_791d9c84-fd78-4045-965d-e8d5c4891f94.jpg?v=1794370496"
+    },
+    {
+     "key": "simply-sori-cloud-cushion-covers_9",
+     "src": "https://cdn.shopify.com/s/files/1/0648/2483/6323/files/simply-sori-396_341296c0-5ee2-4004-9623-b85a29830987.jpg?v=1794369853"
+    },
+    {
+     "key": "simply-sori-cloud-cushion-covers_10",
+     "src": "https://cdn.shopify.com/s/files/1/0648/2483/6323/files/simply-sori-319_6d58740c-6d02-4d85-92de-10792e3b54c3.jpg?v=1794370253"
+    }
+   ],
+   "img": "simply-sori-cloud-cushion-covers",
+   "img_src": "https://cdn.shopify.com/s/files/1/0648/2483/6323/files/simply-sori-410_693a56a2-2fd3-4722-b99f-816c19c23cac.png?v=1794463916"
+  },
+  {
+   "id": "sugar-and-maple-owl-ball-teether",
+   "type": "teethers",
+   "brand": "Sugar + Maple",
+   "line": "Owl Ball Silicone Teether",
+   "uses": [
+    "Silicone (100%)"
+   ],
+   "free": [],
+   "outside": [],
+   "unconfirmed": [
+    "Pigments",
+    "Test of the finished teether to LFGB or the French Arrêté"
+   ],
+   "facts": {
+    "main": "yes",
+    "color": "unknown",
+    "silicone": "unknown"
+   },
+   "unstated": {
+    "color": [
+     "Pigments"
+    ],
+    "silicone": [
+     "Test of the finished teether to LFGB or the French Arrêté"
+    ]
+   },
+   "standards": [],
+   "contains": [],
+   "quote": "100% silicone",
+   "note": "Owl-shaped ball teether. Sold by Enlightened Baby.",
+   "products": [
+    {
+     "name": "Sugar + Maple Owl Ball Silicone Teether",
+     "url": "https://enlightenedbaby.com/products/sugar-and-maple-owl-ball-teether",
+     "store": "Enlightened Baby",
+     "price": "$9.99",
+     "ships_from": null
+    }
+   ],
+   "read": "2027-01-02",
+   "photos": [
+    {
+     "key": "sugar-and-maple-owl-ball-teether",
+     "src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/owl-ball-teether.jpg?v=1797004294"
+    }
+   ],
+   "img": "sugar-and-maple-owl-ball-teether",
+   "img_src": "https://cdn.shopify.com/s/files/1/0707/4850/4296/files/owl-ball-teether.jpg?v=1797004294"
   }
  ]
 }
