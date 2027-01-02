@@ -139905,7 +139905,8 @@
    "type": "floor-beds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Bush Acres Baltic birch plywood bed, same material set as the listed Avi floor bed"
   },
   {
    "url": "https://easytot.com/products/set-of-4-handloom-placemats-la-merced",
@@ -140743,7 +140744,8 @@
    "type": "floor-beds",
    "source": "watchlist",
    "first_seen": "2026-10-20",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Bush Acres Baltic birch plywood bed, same material set as the listed Avi floor bed"
   },
   {
    "url": "https://easytot.com/products/pistachio-green-mallard-duck-smocked-bishop-dress",
@@ -197725,7 +197727,8 @@
    "type": "floor-beds",
    "source": "watchlist",
    "first_seen": "2026-11-13",
-   "status": "new"
+   "status": "listed",
+   "listing": "simply-sori-cloud-cushion-covers"
   },
   {
    "url": "https://www.bellalunatoys.com/products/camelot-castle-blocks-set-35-pieces",
@@ -199764,7 +199767,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-11-13",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Sage & Wild GOTS organic cotton rug, same material set as the listed Playfield rug"
   },
   {
    "url": "https://easytot.com/products/baby-girls-pink-plaid-horse-smocked-bubble-romper-with-bows",
@@ -199855,7 +199859,8 @@
    "type": "rugs",
    "source": "watchlist",
    "first_seen": "2026-11-13",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: Sage & Wild GOTS organic cotton flatweave, same material set as the listed Playfield rug"
   },
   {
    "url": "https://easytot.com/products/lemon-long-sleeve-bamboo-sleep-set",
@@ -205330,7 +205335,8 @@
    "type": "mattresses",
    "source": "watchlist",
    "first_seen": "2026-11-16",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Page names no material (3D-mesh cover, open-strand core); only Greenguard Gold"
   },
   {
    "url": "https://easytot.com/products/swaddle-100-cotton-tog-1-15",
@@ -223360,7 +223366,8 @@
    "type": "toddler-beds",
    "source": "watchlist",
    "first_seen": "2026-11-26",
-   "status": "new"
+   "status": "listed",
+   "listing": "romina-karisma-double-dresser"
   },
   {
    "url": "https://enlightenedbaby.com/products/romina-karisma-full-bed",
@@ -230761,7 +230768,8 @@
    "type": "rainwear",
    "source": "watchlist",
    "first_seen": "2026-12-03",
-   "status": "new"
+   "status": "listed",
+   "listing": "maison-pimpim-vichy-fisherman-coat"
   },
   {
    "url": "https://easytot.com/products/pink-long-sleeve-bodysuit-100-pima-cotton",
@@ -237889,7 +237897,8 @@
    "type": "teethers",
    "source": "watchlist",
    "first_seen": "2026-12-06",
-   "status": "new"
+   "status": "listed",
+   "listing": "anelia-co-christmas-cake-teether"
   },
   {
    "url": "https://easytot.com/products/st-patricks-day-baby-bamboo-zipper-romper",
@@ -241401,7 +241410,8 @@
    "type": "instruments",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "listed",
+   "listing": "djeco-animambo-synthesizer"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/djeco-tropics-origami-paper-craft-kit",
@@ -247395,7 +247405,8 @@
    "type": "diapers",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "listed",
+   "listing": "kinder-cloth-essential-pocket-diaper"
   },
   {
    "url": "https://easytot.com/products/lavender-lullaby-no-rinse-cloth-wipe-spray-cloth-diaper-safe",
@@ -247467,7 +247478,8 @@
    "type": "diapers",
    "source": "watchlist",
    "first_seen": "2026-12-11",
-   "status": "new"
+   "status": "listed",
+   "listing": "kinder-cloth-heavy-bookfold-insert"
   },
   {
    "url": "https://easytot.com/products/valentines-day-child-of-god-smocked-embroidery-girls-dress-with-bow",
@@ -249182,7 +249194,8 @@
    "type": "teethers",
    "source": "watchlist",
    "first_seen": "2026-12-13",
-   "status": "new"
+   "status": "listed",
+   "listing": "sugar-and-maple-owl-ball-teether"
   },
   {
    "url": "https://enlightenedbaby.com/products/sugar-and-maple-4-piece-bowl-set",
@@ -250389,7 +250402,8 @@
    "type": "pillows",
    "source": "watchlist",
    "first_seen": "2026-12-15",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: larger size of the listed KeaBabies Toddler Pillow with Pillowcase (same cotton text)"
   },
   {
    "url": "https://keababies.com/products/muslin-baby-burp-cloth-organic-white",
@@ -251823,7 +251837,8 @@
    "type": "pillows",
    "source": "watchlist",
    "first_seen": "2026-12-17",
-   "status": "new"
+   "status": "skipped",
+   "reason": "Duplicate: same eco wool in organic cotton sateen as the listed Holy Lamb toddler pillow; clearance stock"
   },
   {
    "url": "https://camdenrose.com/products/children-of-the-forest-rhyming-translation-by-elsa-beskow-hardcover",
@@ -256660,7 +256675,8 @@
    "type": "teethers",
    "source": "watchlist",
    "first_seen": "2026-12-19",
-   "status": "new"
+   "status": "listed",
+   "listing": "ezpz-tummy-time-teether-ball"
   },
   {
    "url": "https://easytot.com/products/snow-kissed-sweater-pants",
@@ -257724,7 +257740,8 @@
    "type": "art",
    "source": "watchlist",
    "first_seen": "2026-12-21",
-   "status": "new"
+   "status": "listed",
+   "listing": "camden-rose-glass-painting-jars"
   },
   {
    "url": "https://camdenrose.com/products/dollhouse-riser-with-drawer-maple-wood-24x13x6",
@@ -259316,7 +259333,8 @@
    "type": "bath",
    "source": "watchlist",
    "first_seen": "2026-12-23",
-   "status": "new"
+   "status": "listed",
+   "listing": "glo-pals-light-up-cubes"
   },
   {
    "url": "https://www.thenaturalbabyco.com/products/glo-pals-4-pack-party-pack",
@@ -259388,7 +259406,8 @@
    "type": "art",
    "source": "watchlist",
    "first_seen": "2026-12-23",
-   "status": "new"
+   "status": "listed",
+   "listing": "lindquist-lane-bunny-carrot-eco-cutter-set"
   },
   {
    "url": "https://easytot.com/products/school-books-blue-glitter-bow",
@@ -260446,7 +260465,8 @@
    "type": "sheets",
    "source": "watchlist",
    "first_seen": "2026-12-25",
-   "status": "new"
+   "status": "listed",
+   "listing": "birdie-bean-bamboo-crib-sheet"
   },
   {
    "url": "https://easytot.com/products/love-in-colorblock-bamboo-dress",
@@ -265467,7 +265487,8 @@
    "type": "blankets",
    "source": "watchlist",
    "first_seen": "2026-12-31",
-   "status": "new"
+   "status": "listed",
+   "listing": "forever-french-baby-muslin-quilt"
   },
   {
    "url": "https://easytot.com/products/the-tree-of-goodness-growing-childrens-self-belief-in-their-natural-goodness",
